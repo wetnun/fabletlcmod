@@ -1,0 +1,101 @@
+12243-NULL
+12295-Birthday Gift
+12296-Protect Orchard Farm
+12297-Attack Orchard Farm
+12298-Wasp Menace
+12299-White Balverine
+12300-The Arena
+12301-The Oracle of Snowspire
+12302-Trader Escort
+12303-The Prophets of the Fire Heart
+12304-Hobbe Killing Contest
+12305-Combat Melee(GUILD)
+12306-Combat Skill(GUILD)
+12307-Combat Will(GUILD)
+12308-Witchwood Trader Escort
+12309-Combat Melee Evil
+12310-Bounty Hunt
+12311-Mad Blaster
+12312-Break The Siege
+12313-Talentless Bard
+12314-Find The Bandit Seeress
+12315-Find The Bandit Seeress(2)
+12316-Rescue the Archaeologist
+12317-Maze's Information
+12318-Maze's New Information
+12319-The Oracle's Knowledge
+12320-Maze's Request
+12321-Find the Archaeologist
+12322-Nightmare in the Old Kingdom Graveyard
+12323-Bandit Spy Extraction
+12324-The Arena Revisited
+12325-Activate The Bandit Camp Cullis Gate
+12326-Execution Tree Rescue
+12327-Darkwood Disturbance
+12328-Execution Tree
+12329-The Souls of Heroes
+12330-Killing Briar Rose
+12331-Collecting your Mother's Soul
+12332-Killing the Guildmaster
+12333-Collecting Nostro's Soul
+12334-Collecting an Arena Soul
+12335-Killing Thunder
+12336-Treasure Of The Ghost Pirate
+12337-Hobbe Cave
+12338-Lost Trader
+12339-Gateway To Hook Coast
+12340-The Graveyard Path
+12341-Rescue Scarlet Robe
+12342-The Ransom Victim
+12343-Try to Stop Jack of Blades(FOCAL SITES)
+12344-Trader Massacre
+12345-Trader Rescue
+12346-The Ship of the Drowned
+12347-Book Collection(BOWERSTONE SCHOOL)
+12348-Fishing Competition
+12349-Snow Troll Attack(DUMMY)
+12350-Suppress Uprising(DUMMY)
+12351-Minion Camp(DUMMY)
+12352-Guild Training(COMPLETION)
+12353-Advanced Melee Training
+12354-Advance to the next stage of your training
+12355-Skill Training
+12356-Will Training
+12357-Woods Departure
+12358-Woods Departure(2)
+12359-Woods Departure(3)
+12360-Melee Combat Test
+12361-Will Combat Test
+12362-The Sword In The Stone
+12363-Collect the Hero Dolls
+12364-Bandit Toll
+12365-Bowerstone Punch Club
+12366-Bandit Camp Punch Club
+12367-Knothole Glade Punch Club
+12368-Oakvale Punch Club
+12369-Archery Competition
+12370-Beardy Baldy
+12371-Chapel Of Skorm
+12372-The Final Battle(DRAGON JACK)
+12373-Easy Pickings
+12374-Fishing Lessons
+12375-Ghost Granny Necklace
+12376-Assassin Attacks
+12377-Temple Of Light
+12378-Hidden Booty Hunt
+12379-Battle Jack of Blades
+12380-Mayor's Invitation
+12381-Investigating the Mayor
+12382-Orchard Farm Escort
+12383-The Hidden Sword
+12384-Prison Escape
+12385-Return To Hook Coast(MAZE FIGHT)
+12386-Travelling Bully
+12387-Travelling Beggar
+12388-Finding Theresa Again(GREY HOUSE)
+12389-Murder with a Twist
+12390-The Sick Child(BLUE MUSHROOMS)
+12391-Chicken Kicking Competition
+41-NULLDEF
+9196-NULL
+9198-NULL

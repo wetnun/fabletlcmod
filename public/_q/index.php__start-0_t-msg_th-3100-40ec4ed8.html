@@ -22,7 +22,7 @@
       <br /><label accesskey="f" title="Forum Search">Forum Search:<br />
       <input type="search" name="srch" value="" size="20" placeholder="Forum Search" /></label>
       <input type="hidden" name="t" value="search" />
-      <input type="image" src="/forum/theme/default/images/search.png" alt="Search" name="btn_submit">&nbsp;
+      <input type="image" src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/forum/theme/default/images/search.png" alt="Search" name="btn_submit">&nbsp;
     </form>
   </div>
     <a href="/forum/index.php" title="Home">

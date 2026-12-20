@@ -1,0 +1,109 @@
+---SMITHING/BOW MAKING SKILL---
+
+MELEE WEAPON CREATION REQUIREMENTS
+
+ANY WEAPONS:
+Longsword - Weapon Designs (Longsword)
+Katana - Weapon Designs (Katana)
+Cleaver - Weapon Designs (Cleaver)
+Axe - Weapon Designs (Axe)
+Mace - Weapon Designs (Mace)
+Pickhammer - Weapon Designs (Pickhammer)
+Greathammer - Weapon Designs (Greathammer)
+Greataxe - Weapon Designs (Greataxe)
+Greatsword - Weapon Designs (Greatsword)
+Greatmace - Weapon Designs (Greatmace)
+
+BRONZE WEAPONS:
+Longsword - 2 Bronze Chunks, 1 Yew Chunk
+Katana - 2 Bronze Chunks, 1 Yew Chunk
+Cleaver - 2 Bronze Chunks, 1 Yew Chunk
+Axe - 1 Bronze Chunk, 2 Yew Chunks
+Mace - 2 Bronze Chunks, 2 Yew Chunks
+Pickhammer - 2 Bronze Chunks, 2 Yew Chunk
+Greathammer - 5 Bronze Chunks, 3 Yew Chunks
+Greataxe - 3 Bronze Chunks, 3 Yew Chunks
+Greatsword - 7 Bronze Chunks, 2 Yew Chunks
+Greatmace - 6 Bronze Chunks, 2 Yew Chunks
+
+IRON WEAPONS:
+Longsword - 2 Iron Chunks, 1 Oak Chunk, 1 Silver Chunk, 1 Sapphire
+Katana - 2 Iron Chunks, 1 Oak Chunk, 2 Silver Chunks, 3 Sapphires
+Cleaver - 2 Iron Chunks, 1 Oak Chunk, 3 Silver Chunks, 2 Sapphires
+Axe - 1 Iron Chunk, 2 Oak Chunks, 1 Silver Chunk, 1 Sapphire
+Mace - 2 Iron Chunks, 2 Oak Chunks, 2 Silver Chunks, 2 Sapphires
+Pickhammer - 2 Iron Chunks, 2 Oak Chunks, 1 Silver Chunk, 1 Sapphire
+Greathammer - 5 Iron Chunks, 3 Oak Chunks, 3 Silver Chunks, 3 Sapphires
+Greataxe - 3 Iron Chunks, 3 Oak Chunks, 3 Silver Chunks, 3 Sapphires
+Greatsword - 7 Iron Chunks, 2 Oak Chunks, 4 Silver Chunks, 5 Sapphires
+Greatmace - 6 Iron Chunks, 2 Oak Chunks, 6 Silver Chunks, 4 Sapphires
+
+STEEL WEAPONS:
+Longsword - 2 Steel Chunks, 1 Maple Chunk, 1 Gold Chunk, 1 Emerald
+Katana - 2 Steel Chunks, 1 Maple Chunk, 2 Gold Chunks, 3 Emeralds
+Cleaver - 2 Steel Chunks, 1 Maple Chunk, 3 Gold Chunks, 2 Emeralds
+Axe - 1 Steel Chunk, 2 Maple Chunks, 1 Gold Chunk, 1 Emerald
+Mace - 2 Steel Chunks, 2 Maple Chunks, 2 Gold Chunks, 2 Emeralds
+Pickhammer - 2 Steel Chunks, 2 Maple Chunks, 1 Gold Chunk, 1 Emerald
+Greathammer - 5 Steel Chunks, 3 Maple Chunks, 3 Gold Chunks, 3 Emeralds
+Greataxe - 3 Steel Chunks, 3 Maple Chunks, 3 Gold Chunks, 3 Emeralds
+Greatsword - 7 Steel Chunks, 2 Maple Chunks, 4 Gold Chunks, 5 Emeralds
+Greatmace - 6 Steel Chunks, 2 Maple Chunks, 6 Gold Chunks, 4 Emeralds
+
+OBSIDIAN WEAPONS:
+Longsword - 2 Obsidian Chunks, 1 Ebony Chunk, 1 Tarnished Chunk, 1 Ruby
+Katana - 2 Obsidian Chunks, 1 Ebony Chunk, 2 Tarnished Chunks, 3 Rubies
+Cleaver - 2 Obsidian Chunks, 1 Ebony Chunk, 3 Tarnished Chunks, 2 Rubies
+Axe - 1 Obsidian Chunk, 2 Ebony Chunks, 1 Tarnished Chunk, 1 Ruby
+Mace - 2 Obsidian Chunks, 2 Ebony Chunks, 2 Tarnished Chunks, 2 Rubies
+Pickhammer - 2 Obsidian Chunks, 2 Ebony Chunks, 1 Tarnished Chunk, 1 Ruby
+Greathammer - 5 Obsidian Chunks, 3 Ebony Chunks, 3 Tarnished Chunks, 3 Rubies
+Greataxe - 3 Obsidian Chunks, 3 Ebony Chunks, 3 Tarnished Chunks, 3 Rubies
+Greatsword - 7 Obsidian Chunks, 2 Ebony Chunks, 4 Tarnished Chunks, 5 Rubies
+Greatmace - 6 Obsidian Chunks, 2 Ebony Chunks, 6 Tarnished Chunks, 4 Rubies
+
+LEGENDARY WEAPONS:
+Longsword - 1 Crystal Chunk, 1 Willow Chunk, 1 Platinum Chunk, 1 Amethyst
+Katana - 1 Crystal Chunk, 1 Willow Chunk, 1 Platinum Chunk, 1 Amethyst
+Cleaver - 1 Crystal Chunk, 1 Willow Chunk, 1 Platinum Chunk, 1 Amethyst
+Axe - 1 Crystal Chunk, 1 Willow Chunk, 1 Platinum Chunk, 1 Amethyst
+Mace - 1 Crystal Chunk, 1 Willow Chunk, 1 Platinum Chunk, 1 Amethyst
+Pickhammer - 1 Crystal Chunk, 1 Willow Chunk, 1 Platinum Chunk, 1 Amethyst
+Greathammer - 1 Crystal Chunk, 1 Willow Chunk, 1 Platinum Chunk, 1 Amethyst
+Greataxe - 1 Crystal Chunk, 1 Willow Chunk, 1 Platinum Chunk, 1 Amethyst
+Greatsword - 1 Crystal Chunk, 1 Willow Chunk, 1 Platinum Chunk, 1 Amethyst
+Greatmace - 1 Crystal Chunk, 1 Willow Chunk, 1 Platinum Chunk, 1 Amethyst
+
+
+
+RANGED WEAPON CREATION REQUIREMENTS
+
+ANY BOWS:
+Longbow - Bow Designs (Longbow)
+Crossbow - Bow Designs (Crossbow)
+Repeater Crossbow - Bow Designs (Repeater)
+
+YEW BOWS:
+Longbow - 8 Yew Chunks, 2 Bronze Chunks, 1 Flax
+Crossbow - 5 Yew Chunks, 4 Bronze Chunks, 1 Sinew
+Repeater Crossbow - 6 Yew Chunks, 4 Bronze Chunks, 1 Compressor
+
+OAK BOWS:
+Longbow - 8 Oak Chunks, 2 Iron Chunks, 2 Silver Chunks, 4 Sapphires, 1 Flax
+Crossbow - 5 Oak Chunks, 4 Iron Chunks, 2 Silver Chunks, 3 Sapphires, 1 Sinew
+Repeater Crossbow - 6 Oak Chunks, 4 Iron Chunks, 3 Silver Chunks, 2 Sapphires, 1 Compressor
+
+MAPLE BOWS:
+Longbow - 8 Maple Chunks, 2 Steel Chunks, 2 Gold Chunks, 4 Emeralds, 1 Flax
+Crossbow - 5 Maple Chunks, 4 Steel Chunks, 2 Gold Chunks, 3 Emeralds, 1 Sinew
+Repeater Crossbow - 6 Maple Chunks, 4 Steel Chunks, 3 Gold Chunks, 2 Emeralds, 1 Compressor
+
+EBONY BOWS:
+Longbow - 8 Ebony Chunks, 2 Obsidian Chunks, 2 Tarnished Chunks, 4 Rubies, 1 Flax
+Crossbow - 5 Ebony Chunks, 4 Obsidian Chunks, 2 Tarnished Chunks, 3 Rubies, 1 Sinew
+Repeater Crossbow - 6 Ebony Chunks, 4 Obsidian Chunks, 3 Tarnished Chunks, 2 Rubies, 1 Compressor
+
+LEGENDARY BOWS:
+Longbow - 8 Ash Chunks, 2 Crystal Chunks, 2 Platinum Chunks, 1 Flax
+Crossbow - 5 Ash Chunks, 4 Crystal Chunks, 2 Platinum Chunks, 1 Sinew
+Repeater Crossbow - 6 Ash Chunks, 4 Crystal Chunks, 3 Platinum Chunks, 1 Compressor

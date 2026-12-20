@@ -1,0 +1,139 @@
+
+5545: Stick
+5546: Shortsword
+5547: Longsword (First Longsword)
+5548: Greatsword
+
+5549-5553: Bandit Weapons
+5554-5557: Bandit King Weapons
+
+5558,5559: Villager Weapons
+
+5560: Orkon's Club
+
+5561-5567: Undead Weapons
+
+5567,5568: Ice Horde Weapons
+
+5569,5570: Nostro Sword and Shield
+
+5571,5572: Guard Weapons
+
+5573-5582: Hobbe Weapons
+
+5583: Scythe's Scythe
+5584: Whisper's Staff
+5585: Maze's Staff
+5586: Thunder's Sword (200dmg)
+5587: Thunder's Sword (400dmg)
+5588: Thunder's Shield
+5589: Briar Rose's Sword (520dmg)
+5590: Briar Rose's Sword (300dmg)
+
+5591: Frying Pan (Lute)
+5592: Frying Pan (100dmg)
+5593: Frying Pan (0dmg)
+5594: Frying Pan (Shovel)
+
+5595,5596: Bandit Bows
+
+5597: Minion Bow
+
+5598,5599: Guard Bows
+
+5600: Crossbow
+5607: Bow
+5608: Bow
+5609: Bow
+5616: Crowwbow
+5617: Bow
+5618: Crossbow
+
+5619: Greatsword
+5620: Slayer
+5621: Sword
+5622: Longsword
+5623: Sword
+5624: Sword
+
+5474: Iron Longsword
+5475: Iron Katana
+5476: Iron Cleaver
+5477: Iron Axe
+5478: Iron Mace
+5479: Iron Pickhammer
+5480: Iron Greathammer
+5481: Iron Greataxe
+5482: Iron Greatsword
+5483: Iron Greatamace
+
+
+5484: Steel Longsword
+5485: Steel Katana
+5486: Steel Cleaver
+5487: Steel Axe
+5488: Steel Mace
+5489: Steel Pickhammer
+5490: Steel Greathammer
+5491: Steel Greataxe
+5492: Steel Greatsword
+5493: Steel Greatamace
+
+5494: Obsidian Longsword
+5495: Obsidian Katana
+5496: Obsidian Cleaver
+5497: Obsidian Axe
+5498: Obsidian Mace
+5499: Obsidian Pickhammer
+5500: Obsidian Greathammer
+5501: Obsidian Greataxe
+5502: Obsidian Greatsword
+5503: Obsidian Greatamace
+
+5504: Master Longsword
+5505: Master Katana
+5506: Master Cleaver
+5507: Master Axe
+5508: Master Mace
+5509: Master Pickhammer
+5500: Master Greathammer
+5511: Master Greataxe
+5512: Master Greatsword
+5513: Master Greatamace
+
+5514: The Harbinger
+5515: The Avenger
+5516: The Katana Hiryu
+5517: The Cutlass Bluetane
+5518: Ronok the Axe
+5519: The Dollmaster's Mace
+5520: Wellow's Peckhammer
+5521: The Murren Greathammer
+5522: The Murren Greataxe
+5523: Solus Greatsword
+5524: The Bereaver
+5525: The Sentinus
+5526: Sword of Aeons
+5527: Sword of Aeons (Jack - Crashes when Used)
+5528: Avo's Tear
+
+5529: Yew Longbow
+5530: Yew Crossbow
+5531: Yew Repeater Crossbow
+
+5532: Oak Longbow
+5533: Oak Crossbow
+5534: Oak Repeater Crossbow
+
+5535: Ebony Longbow
+5536: Ebony Crossbow
+5537: Ebony Repeater
+
+5538: Master Longbow
+5539: Master Crossbow
+5540: Master Repeater 
+
+5541: Skorm's Bow
+5542: Arken's Crossbow
+5543: The Harvester
+

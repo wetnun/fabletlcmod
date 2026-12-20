@@ -1,0 +1,656 @@
+2858: Force Push
+2859: Slow Time
+2860: Enflame
+2861: Physical Shield
+2862: Turncoat
+2863: Drain Life
+2864: Raise Dead
+2865: Berserk
+2866: Multi Strike
+2867: Burning Hands
+2868: Lightning
+2869: Battle Charge
+2870: Assassin Rush
+2871: Heal Life
+2872: Ghost Sword
+2873: Fireball
+2874: Multi Arrow
+2875: Fireball
+2876: Fireball
+2877: Sharpening Augmentation
+2878: Piercing Augmentation
+2879: Silver Augmentation
+2880: Flame Augmentation
+2881: Flame Augmentation (False - Meant to be Hobbe Killer Augmentation)
+2882: Lightning Augmentation
+2883: Experience Augmentation
+2884: Health Augmentation 
+2885: Mana Augmentation
+2886: Mana Augmentation (False - Meant to be Bandit Slayer Augmentation)
+
+3379 - 3403: Hair/Beards/Mustaches (Crashes)
+
+3404: Villager Boots
+3405: Bright Villager Boots
+3406: Dark Villager Boots
+3407: Assassin Boots
+3408: Fire Assassin Boots
+3409: Archon's Battle Boots
+3410: Plate Boots
+3411: Bandit Boots
+3412: Dark Plate Boots
+3413: Bright Plate Boots
+3414: Will User's Boots
+3415: Will User's Bright Boots
+3416: Will User's Dark Boots
+3417: Leather Boots
+3418: Bright Leather Boots
+3419: Dark Leather Boots
+3420: Guard Boots
+3421: Apprentice Boots
+3422: Chainmail Boots
+3423: Bright Chainmail Boots
+3424: Dark Chainmail Boots
+3425: No Boots
+3426: Villager Trousers
+3427: Bright Villager Trousers
+3428: Dark Villager Trousers
+3429: Assassin Trousers
+3430: Fire Assassin Trousers
+3431: Archon's Battle Leggings
+3432: Plate Leggings
+3433: Bandit Trousers
+3434: Dark Plate Leggings
+3435: Bright Plate Leggings
+3436: Will Lower Robe
+3437: Will Bright Lower Robe
+3438: Will Dark Lower Robe
+3439: Leather Leggings
+3440: Bright Leather Leggings
+3441: Dark Leather Leggings
+3442: Guard Trousers
+3443: Apprentice Lower Robes
+3444: Chainmail Leggings
+3445: Bright Chainmail Leggings
+3446: Dark CHainmail Leggings
+3447: Lower Dress
+3448: Bright Lower Dress
+3449: Dark Lower Dress
+3450: No Trousers
+3451: Villager Shirt
+3452: Bright Villager Shirt
+3453: Dark Villager Shirt
+3454: Assassin Shirt
+3455: Fire Assassin Shirt
+3456: Archon's Battle Chest Piece
+3457: Plate Chest Piece
+3458: Bandit Shirt
+3459: Dark Plate Chest Piece
+3460: Bright Plate Chest Piece
+3461: Will Upper Robe
+3462: Will Bright Upper Robe
+3463: Will Dark Upper Robe
+3464: Leather Chest Piece
+3465: Bright Leather Chest Piece
+3466: Dark Leather Chest Piece
+3467: Guard Shirt
+3468: Hooded Apprentice Upper Robe
+3469: Apprentice Upper Robe
+3470: Chainmail Shirt
+3471: Bright Chainmail Shirt
+3472: Dark Chainmail Shirt
+3473: Upper Dress
+3474: Bright Upper Dress
+3475: Dark Upper Dress
+3476: No Shirt
+3477: Villager Gloves
+3478: Bright Villager Gloves
+3479: Dark Villager Gloves
+3480: Assassin Gloves
+3481: Fire Assassin Gloves
+3482: Archon's Battle Gauntlets
+3483: Plate Gauntlets
+3484: Bandit Gauntlets
+3485: Dark Plate Gauntlets
+3486: Bright Plate Gauntlets
+3487: Will User's Gloves
+3488: Will User's Bright Gloves
+3489: Will User's Dark Gloves
+3490: Leather Gauntlets
+3491: Bright Leather Gauntlets
+3492: Dark Leather Gauntlets
+3493: Guard Gloves
+3494: Apprentice Gloves
+3495: Chainmail Gauntlets
+3496: Bright Chainmail Gauntlets
+3497: Dark Chainmail Gauntlets
+3498: Dress Gloves
+3499: Bright Dress Gloves
+3500: Dark Dress Gloves
+3501: No Gloves
+3502: Bandit Bandana
+3503: Pimp Hat
+3504: Jack of Blade's Mask
+3505: Wizard's Hat
+3506: Dark Wizard's Hat
+3507: Bright Wizard's Hat
+3508: Chicken Hat
+3509: Fisherman Hat
+3510: Redhead Wig
+3511: Guard Hat
+3512: Archon's Battle Helmet
+3513: Daemon Warrior Helm
+3514: Holy Warrior Helm
+3515: Chainmail Helmet
+3516: Bright Chainmail Helmet
+3517: Dark Chainmail Helmet
+3518: No Hat
+
+3621: Follow
+3622: Wait
+3623: Bandit Wave
+3624: Bandit Wave
+3625: Insult
+3626: Insult 
+3627: Insult 
+3628: Insult
+3629: Sexy Hero Pose
+3630: Flirt
+3631: Apologise
+3632: Sneer
+3633: Evil Laugh
+3634: Bloodlust Roar
+3635: Vulgar Thrust
+3636: Middle Finger
+3637: Belch
+3638: Fart
+3639: Manly Arm Pump
+3640: Giggle
+3641: Insult
+3642: Thanks
+3643: Cock-A-Doodle-Doo
+3644: Crotch Grab
+3645: Kiss My Ass
+3646: Flamenco Dance
+3647: Cossack Dance
+3648: Air Guitar
+3649: Ballet Dance
+3650: Disco Dance
+3651: Tap Dance
+3652: Yeron
+3653: Moryk
+3654: Calran
+3655: Avisto
+3656: Pickpocket
+3657: Lockpick
+3658: Steal
+
+3672: Fire Heart
+3673: Fire Heart
+3674: Fire Heart
+
+3710-3808: Quest Cards (Crashes)
+
+3853: Gravekeeper's Key
+
+3907: Nostro's Armour
+3908: Nostro's Helmet
+3909: Nostro's Shield
+3910: Nostro's Sword
+
+3970: Reaper
+3971: Shadow Hunter
+3972: Maleficus
+3973: Deathbringer
+3974: Assassin
+3975: Necromancer
+3976: Avatar
+3977: Pilgrim
+3978: Liberator
+3979: Paladin
+3980: Druid
+3981: Ranger
+3982: Runemaster
+3983: Hood
+3984: Gladiator
+3985: Sabre
+3986: Arrowdodger
+3987: Piemaster
+3988: Chicken Chaser
+3989: Arseface
+3990: Jack of Blades
+3991: Maze
+3992: Scarlet Robe
+3993: Scythe
+3994: Thunder
+3995: Whisper
+3996: Twinblade
+3997: Briar Rose
+3998: Lady Grey
+3999: Guild Master
+
+4274: Green Apple
+4275: Cooking Apple
+4276: Apple Pie
+4277: Blueberry Pie
+4279: Fish
+4280: Fish
+4281: Fish
+4282: Fish
+4283: Carrot
+4284: Red Meat
+4286: Moonfish
+4287: Golden Carrot
+4288: Tofu
+4289: Crunchy Chick
+4292: Health Potion
+4293: Will Potion
+4294: Elixir of Life
+4295: Will Master's Elixir
+4296: Ages of the Will Potion
+4297: Ages of Might Potion
+4298: Ages of Skill Potion
+4299: Adrenaline Potion
+
+4300: Amnesia
+4301: Lightning
+4302: Enflame
+4303: Blastbox
+4304: Slow Time
+
+4305: Guild Seal
+4306: Money Bag
+4307: Lamp
+4308: Pocket Watch
+4309: Fishing Rod
+4310: Rod of Champions
+4311: Spade
+
+4312: Resurrection Potion
+
+4313: Silver Keys
+4314: Perfume
+4315: Rose
+4316: Chocolates (Sister's Gift Quest)
+4317: Chocolates
+4318: Wedding Ring
+4319: Fake Wedding Ring
+
+4320: The Sock Method
+4321: Making Friends
+4322: Eyes of a Killer
+4323: The Ugly Guide
+4324: Windbreaker Rule Book
+4325: You are Not a Bad Person
+
+4326-4427: Haircut/Beard/Mustache/Tattoo Cards (CRASHES)
+
+4429: Iron Chunk
+4430: Steel Chunk
+4431: Yew Chunk
+4432: Oak Chunk
+4433: Ebony Chunk
+4434: Crystal Chunk
+4435: Crystal Chunk (A)
+4436: Crystal Chunk (B)
+4437: Crystal Chunk (C)
+4438: Crystal Chunk (D)
+4439: -=CRASHES=-
+4440: Amethyst
+4441: Diamond
+4442: Emerald
+4443: Ruby
+4444: Sapphire
+4445: Jet
+
+4446: Grain Sack
+4447: Flour Sack
+4448: Beer Keg
+4449: Beer (?)
+4450: Cider Crate
+
+4451: Balverine Pelt (Balverine Claw)
+4452: Nymph Wings
+4453: Lump of Troll
+4454: Bandit Ears
+4455: Wasp Sting
+4456: Skeleton Bones
+4457: Hobbe Teeth
+
+4458: Briar Rose Hero Doll
+4459: Doll of You
+4460: Jack Hero Doll
+4461: Maze Hero Doll
+4462: Scarlet Robe Hero Doll
+4463: Scythe Hero Doll
+4464: Thunder Hero Doll
+4465: Twinblade Hero Doll
+4466: Whisper Hero Doll
+
+4467: Fishing Rod
+4468: Old Boot
+4469: Rusty Bucket
+4470: Stick
+4471: Map Piece
+4472: Oak Vale Pass
+4473: Treasure Clue 1
+4474: Treasure Clue 2
+4475: Treasure Clue 3
+4476: Treasure Clue 4
+4477: Treasure Clue 5
+4478: Treasure Clue 6
+4479: Jewel Box
+4480: Champion's Seal
+4481: Sister's Locket
+4485: House Deeds
+4486: Lady Grey's House Deeds
+4487: Deeds to Your Old House
+4488: Letter from Cyril
+4489: Reply from Myra
+4490: Letter from Myra
+4491: This is Placeholder
+4492: Beggar's Hat
+4493: Hobbe Tooth Bag
+
+4494: Secret Map
+4495: Bandit Seal
+4496: Wasp Queen's Head
+4497: Evil Wasp Queen Head
+4498: King Scorpion Sting
+4499: Balverine's Head
+4500: Claw
+4501: Hero's Axe
+4502: Hero's Belt
+4503: Lobster's Claw
+4504: Hobbe Tooth Trophy
+4505: Trader's Head
+4506: Scrumpy Crate
+4507: Fist Fighter's Trophy (Knothole)
+4508: Thunder's Helmet
+4509: Kracken Tooth
+4510: Archaeologist's Map
+4511: Dragon Scale
+4512: White Balverine Head
+4513: Golden Fish
+4514: Hobbe Head
+4515: Maze's Clasp
+4516: Minion's Helmet
+4517: Fist Fighter's Trophy
+4518: Scorpion Sting
+4519: Silver Arrow Trophy
+4520: Trader's Feather
+4521: Undead Hand
+4522: Whisper's Brooch
+4523: Jack's Mask (Not Wearable)
+4524: Archon's Circle
+4525: Map to Lost Bay
+4526: Summoner's Gauntlet
+4527: Fire Heart Band
+4528: Fist Fight Level 1 Passed
+4529: Fist Fight Level 2 Passed
+4530: Fist Fight Level 3 Passed
+
+4531: Bandit Camp Pass
+4532: Oak Vale Pass
+4533: Deeds to Bowerstone's Clothing Shop
+4534: Deeds to Bowerstone's Clothing Shop
+4535: Map Piece
+4536: Granny's Special Pie
+4537: Map Piece
+4538: Scrawled Parchment
+
+4539: Sutter Family History
+4540: The Repentant Alchemist
+4541: The Rotton Apple
+4542: A Hero's Journey II
+4543: Avo Nice Day
+4544: A Hero's Journey III
+4545: The Oakvale Raid
+4546: The Trails of Aarkan
+4547: The Bargate Poems
+4548: A Hero's Journey I
+4549: The Story of 'x'
+4550: The Guild of Zeroes
+4551: The Balverine Slayer
+4552: The Tailor's Tragedy
+4553: The Trigamist
+4554: A Hero's Journey IV
+4555: The Arena
+4556: Creatures of Albion Book I
+4557: Creatures of Albion Book II
+4558: Creatures of Albion Book III
+4559: Creatures of the North
+4560: The Dragons
+4561: Three Haikus by Miko the Bard
+4562: A History of the Guild
+4563: Jack of Blades
+4564: A Love Story
+4565: The Tale of Maxley
+4566: The Northern Wastes
+4567: The Old Kingdom
+4568: The Other Land
+4569: Seers and Prophets
+4570: Book of Spells
+4571: The Tale of Twinblade
+4572: The Hierarchy of Weapons
+4573: The Pale Balverine
+4574: Theresa's Letter
+4575: The Bloodline
+4576: Arban's Thaumaturgica
+4577: Dusty Notebook
+
+4578: Name 01
+4579: Name 02
+4580: Name 03
+4581: Name 04
+4582: Name 05
+4583: Name 06
+4584: Name 07
+4585: Name 08
+4586: Name 09
+4587: Name 10
+4588: Name 11
+4589: Name 12
+4590: Name 13
+4591: Name 14
+4592: Name 15
+4593: Name 16
+4594: Name 17
+4595: Name 18
+4596: Name 19
+4597: Name 20
+
+
+5102: Prison Cell Key
+5103: Lady Grey's Necklace
+5104: Dead Lady's Heirloom
+5105: Key to Hostage Cage
+5106: Bandet Camp Pass
+5107: Beggar's Special Pie
+5108: Stolen Jewelbox
+5109: Your Missing Belongings
+5110: Guard's Uniform
+5111: Rocking Horse Head
+5112: Music Box Figurine
+5113: Doll
+5114: Shoe Star
+5115: Mobile Star
+5116: Arena Nomination Card
+5117: White Balverine Pelt
+5118: Ransom Note
+5119: Sister's Letter
+5120: Bordello Deeds
+5121: -=CRASHES=-
+5122: Assassination Contract
+5123: Piece of Litter
+5124: A map of the graveyard.
+5125: Key to the Gate in the Old Kingdom
+5126: Hexagon Key
+
+5129: Black Rose
+5130: Teddy Bear (Cannot be Given)
+5131: Teddy Bear
+5132: Doll
+5134: Witches Potion
+5135: Blue Mushroom
+
+5136: House Deeds
+
+5189: Yeron's Tablet
+5190: Moryk's Tablet
+5191: Calran's Tablet
+5192: Avisto's Tablet
+5193: Cursed Tablet
+5194: The Deathstone
+5195: Demon Relic
+5196: Slab of Jeroen
+5197: Rock of Necrilia
+5198: Slate of Oblivion
+5199: Skorms Tear
+5200: Tablet of Torment
+5201: Stone of Dax
+
+5474: Iron Longsword
+5475: Iron Katana
+5476: Iron Cleaver
+5477: Iron Axe
+5478: Iron Mace
+5479: Iron Pickhammer
+5480: Iron Greathammer
+5481: Iron Greataxe
+5482: Iron Greatsword
+5483: Iron Greatamace
+
+
+5484: Steel Longsword
+5485: Steel Katana
+5486: Steel Cleaver
+5487: Steel Axe
+5488: Steel Mace
+5489: Steel Pickhammer
+5490: Steel Greathammer
+5491: Steel Greataxe
+5492: Steel Greatsword
+5493: Steel Greatamace
+
+5494: Obsidian Longsword
+5495: Obsidian Katana
+5496: Obsidian Cleaver
+5497: Obsidian Axe
+5498: Obsidian Mace
+5499: Obsidian Pickhammer
+5500: Obsidian Greathammer
+5501: Obsidian Greataxe
+5502: Obsidian Greatsword
+5503: Obsidian Greatamace
+
+5504: Master Longsword
+5505: Master Katana
+5506: Master Cleaver
+5507: Master Axe
+5508: Master Mace
+5509: Master Pickhammer
+5500: Master Greathammer
+5511: Master Greataxe
+5512: Master Greatsword
+5513: Master Greatamace
+
+5514: The Harbinger
+5515: The Avenger
+5516: The Katana Hiryu
+5517: The Cutlass Bluetane
+5518: Ronok the Axe
+5519: The Dollmaster's Mace
+5520: Wellow's Peckhammer
+5521: The Murren Greathammer
+5522: The Murren Greataxe
+5523: Solus Greatsword
+5524: The Bereaver
+5525: The Sentinus
+5526: Sword of Aeons
+5527: Sword of Aeons (Jack - Crashes when Used)
+5528: Avo's Tear
+
+5529: Yew Longbow
+5530: Yew Crossbow
+5531: Yew Repeater Crossbow
+
+5532: Oak Longbow
+5533: Oak Crossbow
+5534: Oak Repeater Crossbow
+
+5535: Ebony Longbow
+5536: Ebony Crossbow
+5537: Ebony Repeater
+
+5538: Master Longbow
+5539: Master Crossbow
+5540: Master Repeater 
+
+5541: Skorm's Bow
+5542: Arken's Crossbow
+5543: The Harvester
+5544: Lady Grey's House Deed's (Bow)
+
+5545: Stick
+5546: Shortsword
+5547: Longsword (First Longsword)
+5548: Greatsword
+
+5549-5553: Bandit Weapons
+5554-5557: Bandit King Weapons
+
+5558,5559: Villager Weapons
+
+5560: Orkon's Club
+
+5561-5567: Undead Weapons
+
+5567,5568: Ice Horde Weapons
+
+5569,5570: Nostro Sword and Shield
+
+5571,5572: Guard Weapons
+
+5573-5582: Hobbe Weapons
+
+5583: Scythe's Scythe
+5584: Whisper's Staff
+5585: Maze's Staff
+5586: Thunder's Sword (200dmg)
+5587: Thunder's Sword (400dmg)
+5588: Thunder's Shield
+5589: Briar Rose's Sword (520dmg)
+5590: Briar Rose's Sword (300dmg)
+
+5591: Frying Pan (Lute)
+5592: Frying Pan (100dmg)
+5593: Frying Pan (0dmg)
+5594: Frying Pan (Shovel)
+
+5595,5596: Bandit Bows
+
+5597: Minion Bow
+
+5598,5599: Guard Bows
+
+5600: Crossbow
+5607: Bow
+5608: Bow
+5609: Bow
+5616: Crowwbow
+5617: Bow
+5618: Crossbow
+
+5619: Greatsword
+5620: Slayer
+5621: Sword
+5622: Longsword
+5623: Sword
+5624: Sword
+
+5625-5627: Minion Weapons
+
+5628: Summoner Sword
+
+5629: Frying Pan (Hammer)

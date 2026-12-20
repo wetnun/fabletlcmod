@@ -15,7 +15,8 @@
     "/wiki/lib/exe/detail.php",
     "/wiki/lib/exe/fetch.php",
     "/wiki/lib/exe/jquery.php",
-    "/wiki/lib/exe/js.php"
+    "/wiki/lib/exe/js.php",
+    "/wiki/lib/tpl/dokuwiki/images/pagetools-sprite.png"
   ],
   "exclude": [
     "/_maps/*"

@@ -1,0 +1,123 @@
+---SMITHING/BOW MAKING SKILL RELATED ITEMS---
+
+SPECIAL ITEMS
+4572: The Hierarchy of Weapons
+5629: Frying Pan (Hammer)
+
+
+BASE MATERIALS
+????: Bronze Chunk
+4429: Iron Chunk
+4430: Steel Chunk
+????: Obsidian Chunk
+
+4431: Yew Chunk
+4432: Oak Chunk
+????: Maple Chunk
+4433: Ebony Chunk
+
+????: Ash Chunk
+4434: Crystal Chunk
+
+????: Flax
+????: Sinew
+????: Compressor
+
+4444: Sapphire
+4442: Emerald
+4443: Ruby
+4445: Jet
+4441: Diamond
+4440: Amethyst
+
+????: Silver Chunk
+????: Gold Chunk
+????: Decayed Chunk
+????: Platinum Chunk
+
+
+MELEE WEAPONS
+
+5547: Longsword (Rusty Longsword)
+
+5504: Bronze Longsword
+5505: Bronze Katana
+5506: Bronze Cleaver
+5507: Bronze Axe
+5508: Bronze Mace
+5509: Bronze Pickhammer
+5500: Bronze Greathammer
+5511: Bronze Greataxe
+5512: Bronze Greatsword
+5513: Bronze Greatmace
+
+5474: Iron Longsword
+5475: Iron Katana
+5476: Iron Cleaver
+5477: Iron Axe
+5478: Iron Mace
+5479: Iron Pickhammer
+5480: Iron Greathammer
+5481: Iron Greataxe
+5482: Iron Greatsword
+5483: Iron Greatmace
+
+5484: Steel Longsword
+5485: Steel Katana
+5486: Steel Cleaver
+5487: Steel Axe
+5488: Steel Mace
+5489: Steel Pickhammer
+5490: Steel Greathammer
+5491: Steel Greataxe
+5492: Steel Greatsword
+5493: Steel Greatmace
+
+5494: Obsidian Longsword
+5495: Obsidian Katana
+5496: Obsidian Cleaver
+5497: Obsidian Axe
+5498: Obsidian Mace
+5499: Obsidian Pickhammer
+5500: Obsidian Greathammer
+5501: Obsidian Greataxe
+5502: Obsidian Greatsword
+5503: Obsidian Greatmace
+
+5514: The Harbinger
+5515: The Avenger
+5516: The Katana Hiryu
+5517: The Cutlass Bluetane
+5518: Ronok the Axe
+5519: The Dollmaster's Mace
+5520: Wellow's Peckhammer
+5521: The Murren Greathammer
+5522: The Murren Greataxe
+5523: Solus Greatsword
+5524: The Bereaver
+5525: The Sentinus
+5526: Sword of Aeons
+5528: Avo's Tear
+5560: Orkon's Club
+
+
+RANGED WEAPONS
+5529: Yew Longbow
+5530: Yew Crossbow
+5531: Yew Repeater Crossbow
+
+5532: Oak Longbow
+5533: Oak Crossbow
+5534: Oak Repeater Crossbow
+
+5535: Ebony Longbow
+5536: Ebony Crossbow
+5537: Ebony Repeater Crossbow
+
+5538: Master Longbow
+5539: Master Crossbow
+5540: Master Repeater Crossbow
+
+5541: Skorm's Bow
+5542: Arken's Crossbow
+5543: The Harvester
