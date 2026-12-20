@@ -1,6 +1,6 @@
 # verify: fabletlcmod.com
 
-- generated: 2026-09-07 03:24 UTC
+- generated: 2026-12-20 04:37 UTC
 - manifest records: 13958  (200: 13825, errors: 0)
 - non-200 statuses seen: [401, 404]
 - emitted pages: 496  kept assets: 9  query snapshots resolved: 6819

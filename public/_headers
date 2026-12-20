@@ -10,3 +10,6 @@
 
 /_q/*
   X-Robots-Tag: noindex
+
+/*
+  X-Robots-Tag: noindex, nofollow
