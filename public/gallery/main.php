@@ -12,7 +12,7 @@
 <body class="gallery">
 <div id="gallery">
 <div id="gsHeader">
-<a href="/gallery/main.php"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/images/galleryLogo_sm.gif"
+<a href="/gallery/main.php"><img src="https://assets.fabletlcmod.com/fabletlcmod.com/gallery/images/galleryLogo_sm.gif"
 width="107" height="48" alt=""/></a>
 </div>
 <div id="gsNavBar" class="gcBorder1">
@@ -108,7 +108,7 @@ Size: 8 items
 style="width: 33%">
 <div>
 <a href="/gallery/v/trum6/">
-<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/d/1442-2/trum6.jpg" width="150" height="113" class="giThumbnail" alt="Teleporter Trick for Trum6"/>
+<img src="https://assets.fabletlcmod.com/fabletlcmod.com/gallery/d/1442-2/trum6.jpg" width="150" height="113" class="giThumbnail" alt="Teleporter Trick for Trum6"/>
 </a>
 </div>
 
@@ -134,7 +134,7 @@ Views: 76114
 style="width: 33%">
 <div>
 <a href="/gallery/v/facialhair/">
-<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/d/1489-2/facialhair.jpg" width="150" height="113" class="giThumbnail" alt="Facial Hair"/>
+<img src="https://assets.fabletlcmod.com/fabletlcmod.com/gallery/d/1489-2/facialhair.jpg" width="150" height="113" class="giThumbnail" alt="Facial Hair"/>
 </a>
 </div>
 
@@ -163,7 +163,7 @@ Views: 80501
 style="width: 33%">
 <div>
 <a href="/gallery/v/Haircuts/">
-<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/d/1560-2/Haircuts.jpg" width="150" height="113" class="giThumbnail" alt="Haircuts"/>
+<img src="https://assets.fabletlcmod.com/fabletlcmod.com/gallery/d/1560-2/Haircuts.jpg" width="150" height="113" class="giThumbnail" alt="Haircuts"/>
 </a>
 </div>
 
@@ -194,7 +194,7 @@ Views: 102342
 style="width: 33%">
 <div>
 <a href="/gallery/v/myfable101/">
-<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/d/1605-2/myfable101.jpg" width="150" height="113" class="giThumbnail" alt="Fable 1.01 modded by Pe_Ell"/>
+<img src="https://assets.fabletlcmod.com/fabletlcmod.com/gallery/d/1605-2/myfable101.jpg" width="150" height="113" class="giThumbnail" alt="Fable 1.01 modded by Pe_Ell"/>
 </a>
 </div>
 
@@ -223,7 +223,7 @@ Views: 105046
 style="width: 33%">
 <div>
 <a href="/gallery/v/tattoos/">
-<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/d/1680-3/tattoos.jpg" width="150" height="113" class="giThumbnail" alt="Tattoos"/>
+<img src="https://assets.fabletlcmod.com/fabletlcmod.com/gallery/d/1680-3/tattoos.jpg" width="150" height="113" class="giThumbnail" alt="Tattoos"/>
 </a>
 </div>
 
@@ -253,7 +253,7 @@ Views: 72352
 style="width: 33%">
 <div>
 <a href="/gallery/v/mysteryspot/">
-<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/d/1823-2/mysteryspot.jpg" width="150" height="113" class="giThumbnail" alt="Mysteryspot"/>
+<img src="https://assets.fabletlcmod.com/fabletlcmod.com/gallery/d/1823-2/mysteryspot.jpg" width="150" height="113" class="giThumbnail" alt="Mysteryspot"/>
 </a>
 </div>
 
@@ -281,7 +281,7 @@ Views: 112916
 style="width: 33%">
 <div>
 <a href="/gallery/v/fable101/">
-<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/d/1917-2/fable101.jpg" width="150" height="113" class="giThumbnail" alt="Fable 1.01"/>
+<img src="https://assets.fabletlcmod.com/fabletlcmod.com/gallery/d/1917-2/fable101.jpg" width="150" height="113" class="giThumbnail" alt="Fable 1.01"/>
 </a>
 </div>
 
@@ -312,7 +312,7 @@ Views: 145152
 style="width: 33%">
 <div>
 <a href="/gallery/v/clothing/">
-<img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/d/2122-2/clothing.jpg" width="150" height="113" class="giThumbnail" alt="Clothing"/>
+<img src="https://assets.fabletlcmod.com/fabletlcmod.com/gallery/d/2122-2/clothing.jpg" width="150" height="113" class="giThumbnail" alt="Clothing"/>
 </a>
 </div>
 
@@ -357,7 +357,7 @@ Page:
 </table>
 <div id="gsFooter">
 
-<a href="http://gallery.sourceforge.net"><img src="https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/images/gallery.gif" alt="Powered by Gallery v2.3" title="Powered by Gallery v2.3" style="border-style: none" width="80" height="15"/></a>
+<a href="http://gallery.sourceforge.net"><img src="https://assets.fabletlcmod.com/fabletlcmod.com/gallery/images/gallery.gif" alt="Powered by Gallery v2.3" title="Powered by Gallery v2.3" style="border-style: none" width="80" height="15"/></a>
 
 
 </div>

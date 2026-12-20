@@ -154,7 +154,7 @@ div#gDialog_c.show-scrollbars textarea, .show-scrollbars select {
   width:12px;
   margin:0px;
   padding:0px;
-  background:url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/modules/core/data/close12_1.gif) no-repeat;
+  background:url(https://assets.fabletlcmod.com/fabletlcmod.com/gallery/modules/core/data/close12_1.gif) no-repeat;
   cursor:pointer;
   visibility:inherit;
 }
@@ -174,27 +174,27 @@ div#gDialog_c.show-scrollbars textarea, .show-scrollbars select {
 }
 
 .yui-simple-dialog .bd span.blckicon {
-  background: url("https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/modules/core/data/blck16_1.gif") no-repeat;
+  background: url("https://assets.fabletlcmod.com/fabletlcmod.com/gallery/modules/core/data/blck16_1.gif") no-repeat;
 }
 
 .yui-simple-dialog .bd span.alrticon {
-  background: url("https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/modules/core/data/alrt16_1.gif") no-repeat;
+  background: url("https://assets.fabletlcmod.com/fabletlcmod.com/gallery/modules/core/data/alrt16_1.gif") no-repeat;
 }
 
 .yui-simple-dialog .bd span.hlpicon {
-  background: url("https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/modules/core/data/hlp16_1.gif") no-repeat;
+  background: url("https://assets.fabletlcmod.com/fabletlcmod.com/gallery/modules/core/data/hlp16_1.gif") no-repeat;
 }
 
 .yui-simple-dialog .bd span.infoicon {
-  background: url("https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/modules/core/data/info16_1.gif") no-repeat;
+  background: url("https://assets.fabletlcmod.com/fabletlcmod.com/gallery/modules/core/data/info16_1.gif") no-repeat;
 }
 
 .yui-simple-dialog .bd span.warnicon {
-  background: url("https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/modules/core/data/warn16_1.gif") no-repeat;
+  background: url("https://assets.fabletlcmod.com/fabletlcmod.com/gallery/modules/core/data/warn16_1.gif") no-repeat;
 }
 
 .yui-simple-dialog .bd span.tipicon {
-  background: url("https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/modules/core/data/tip16_1.gif") no-repeat;
+  background: url("https://assets.fabletlcmod.com/fabletlcmod.com/gallery/modules/core/data/tip16_1.gif") no-repeat;
 }
 
 .yui-dialog .ft, .simple-dialog .ft {
@@ -276,7 +276,7 @@ div#Markup_hueBg {
   left: 216px;
   height: 198px;
   width: 18px;
-  background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/modules/core/data/hue.png) no-repeat;
+  background: url(https://assets.fabletlcmod.com/fabletlcmod.com/gallery/modules/core/data/hue.png) no-repeat;
   top: 18px;
 }
 
@@ -350,21 +350,21 @@ div#Markup_swatch {
 /*** Icons for username, groupname and password form fields ***/
 
 #giFormUsername, .giFormUsername {
-  background-image: url('https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/modules/core/data/userinfo.png');
+  background-image: url('https://assets.fabletlcmod.com/fabletlcmod.com/gallery/modules/core/data/userinfo.png');
   background-repeat: no-repeat;
   background-position: 0 1px;
   padding-left: 17px;
 }
 
 #giFormGroupname {
-  background-image: url('https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/modules/core/data/groupinfo.png');
+  background-image: url('https://assets.fabletlcmod.com/fabletlcmod.com/gallery/modules/core/data/groupinfo.png');
   background-repeat: no-repeat;
   background-position: 0 1px;
   padding-left: 17px;
 }
 
 #giFormPassword {
-  background-image: url('https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/modules/core/data/key7-16-bw.gif');
+  background-image: url('https://assets.fabletlcmod.com/fabletlcmod.com/gallery/modules/core/data/key7-16-bw.gif');
   background-repeat: no-repeat;
   background-position: 0 1px;
   padding-left: 17px;
@@ -446,27 +446,27 @@ label {
 }
 .icon-plugin-active {
   padding-left: 16px;
-  background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/modules/core/data/module-active.gif) left center no-repeat;
+  background: url(https://assets.fabletlcmod.com/fabletlcmod.com/gallery/modules/core/data/module-active.gif) left center no-repeat;
 }
 .icon-plugin-inactive {
   padding-left: 16px;
-  background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/modules/core/data/module-inactive.gif) left center no-repeat;
+  background: url(https://assets.fabletlcmod.com/fabletlcmod.com/gallery/modules/core/data/module-inactive.gif) left center no-repeat;
 }
 .icon-plugin-upgrade {
   padding-left: 16px;
-  background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/modules/core/data/module-upgrade.gif) left center no-repeat;
+  background: url(https://assets.fabletlcmod.com/fabletlcmod.com/gallery/modules/core/data/module-upgrade.gif) left center no-repeat;
 }
 .icon-plugin-uninstall {
   padding-left: 16px;
-  background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/modules/core/data/module-install.gif) left center no-repeat;
+  background: url(https://assets.fabletlcmod.com/fabletlcmod.com/gallery/modules/core/data/module-install.gif) left center no-repeat;
 }
 .icon-plugin-incompatible {
   padding-left: 16px;
-  background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/modules/core/data/module-incompatible.gif) left center no-repeat;
+  background: url(https://assets.fabletlcmod.com/fabletlcmod.com/gallery/modules/core/data/module-incompatible.gif) left center no-repeat;
 }
 .icon-plugin-locked {
   padding-left: 16px;
-  background: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fabletlcmod.com/gallery/modules/core/data/module-locked.gif) left center no-repeat;
+  background: url(https://assets.fabletlcmod.com/fabletlcmod.com/gallery/modules/core/data/module-locked.gif) left center no-repeat;
 }
 #gallery.rtl .icon-plugin-active, #gallery.rtl .icon-plugin-inactive,
 #gallery.rtl .icon-plugin-upgrade, #gallery.rtl .icon-plugin-uninstall,
