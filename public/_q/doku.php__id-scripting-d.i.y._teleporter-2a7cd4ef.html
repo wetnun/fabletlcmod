@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="no-js">
+<head>
+    <meta charset="utf-8" />
+    <title>scripting:d.i.y._teleporter [DokuWiki]</title>
+    <script>(function(H){H.className=H.className.replace(/\bno-js\b/,'js')})(document.documentElement)</script>
+    <meta name="generator" content="DokuWiki"/>
+<meta name="robots" content="index,follow"/>
+<meta name="keywords" content="scripting,d.i.y._teleporter"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/wiki/lib/exe/opensearch.php" title="DokuWiki"/>
+<link rel="start" href="/wiki/"/>
+<link rel="contents" href="/wiki/doku.php?do=index&amp;id=scripting%3Ad.i.y._teleporter" title="Sitemap"/>
+<link rel="alternate" type="application/rss+xml" title="Recent Changes" href="/wiki/feed.php"/>
+<link rel="alternate" type="application/rss+xml" title="Current namespace" href="/wiki/feed.php?ns=scripting"/>
+<link rel="alternate" type="text/html" title="Plain HTML" href="/wiki/doku.php?do=export_xhtml&amp;id=scripting%3Ad.i.y._teleporter"/>
+<link rel="alternate" type="text/plain" title="Wiki Markup" href="/wiki/doku.php?do=export_raw&amp;id=scripting%3Ad.i.y._teleporter"/>
+<link rel="canonical" href="/wiki/doku.php?id=scripting%3Ad.i.y._teleporter"/>
+<link rel="stylesheet" type="text/css" href="/wiki/lib/exe/css.php?t=dokuwiki&amp;tseed=e8a76e90f826e2c5c3bf67001a035e05"/>
+<!--[if gte IE 9]><!-->
+<script type="text/javascript">/*<![CDATA[*/var NS='scripting';var JSINFO = {"id":"scripting:d.i.y._teleporter","namespace":"scripting"};
+/*!]]>*/</script>
+<script type="text/javascript" charset="utf-8" src="/wiki/lib/exe/jquery.php?tseed=23f888679b4f1dc26eef34902aca964f"></script>
+<script type="text/javascript" charset="utf-8" src="/wiki/lib/exe/js.php?t=dokuwiki&amp;tseed=e8a76e90f826e2c5c3bf67001a035e05"></script>
+<!--<![endif]-->
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="shortcut icon" href="https://assets.fabletlcmod.com/wiki/lib/tpl/dokuwiki/images/favicon.ico" />
+<link rel="apple-touch-icon" href="https://assets.fabletlcmod.com/wiki/lib/tpl/dokuwiki/images/apple-touch-icon.png" />
+    </head>
+
+<body>
+    <div id="dokuwiki__site"><div id="dokuwiki__top" class="site dokuwiki mode_show tpl_dokuwiki     ">
+
+        
+<!-- ********** HEADER ********** -->
+<div id="dokuwiki__header"><div class="pad group">
+
+    
+    <div class="headings group">
+        <ul class="a11y skip">
+            <li><a href="#dokuwiki__content">skip to content</a></li>
+        </ul>
+
+        <h1><a href="/wiki/doku.php?id=documentation"  accesskey="h" title="[H]"><img src="https://assets.fabletlcmod.com/wiki/lib/tpl/dokuwiki/images/logo.png" width="64" height="64" alt="" /> <span>DokuWiki</span></a></h1>
+            </div>
+
+    <div class="tools group">
+        <!-- USER TOOLS -->
+                    <div id="dokuwiki__usertools">
+                <h3 class="a11y">User Tools</h3>
+                <ul>
+                    <li><a href="/wiki/doku.php?do=login&amp;id=scripting%3Ad.i.y._teleporter&amp;sectok="  class="action login" rel="nofollow" title="Log In">Log In</a></li>                </ul>
+            </div>
+        
+        <!-- SITE TOOLS -->
+        <div id="dokuwiki__sitetools">
+            <h3 class="a11y">Site Tools</h3>
+            <form action="/wiki/doku.php?id=documentation" accept-charset="utf-8" class="search" id="dw__search" method="get" role="search"><div class="no"><input type="hidden" name="do" value="search" /><input type="text" placeholder="Search" id="qsearch__in" accesskey="f" name="id" class="edit" title="[F]" /><button type="submit" title="Search">Search</button><div id="qsearch__out" class="ajax_qsearch JSpopup"></div></div></form>            <div class="mobileTools">
+                <form action="/wiki/doku.php" method="get" accept-charset="utf-8"><div class="no"><input type="hidden" name="id" value="scripting:d.i.y._teleporter" /><select name="do" class="edit quickselect" title="Tools"><option value="">Tools</option><optgroup label="Page Tools"><option value="edit">Show pagesource</option><option value="revisions">Old revisions</option><option value="backlink">Backlinks</option></optgroup><optgroup label="Site Tools"><option value="recent">Recent Changes</option><option value="media">Media Manager</option><option value="index">Sitemap</option></optgroup><optgroup label="User Tools"><option value="login">Log In</option></optgroup></select><button type="submit">&gt;</button></div></form>            </div>
+            <ul>
+                <li><a href="/wiki/doku.php?do=recent&amp;id=scripting%3Ad.i.y._teleporter"  class="action recent" accesskey="r" rel="nofollow" title="Recent Changes [R]">Recent Changes</a></li><li><a href="/wiki/doku.php?do=media&amp;id=scripting%3Ad.i.y._teleporter&amp;ns=scripting"  class="action media" rel="nofollow" title="Media Manager">Media Manager</a></li><li><a href="/wiki/doku.php?do=index&amp;id=scripting%3Ad.i.y._teleporter"  class="action index" accesskey="x" rel="nofollow" title="Sitemap [X]">Sitemap</a></li>            </ul>
+        </div>
+
+    </div>
+
+    <!-- BREADCRUMBS -->
+            <div class="breadcrumbs">
+                                        <div class="trace"><span class="bchead">Trace:</span> <span class="bcsep">•</span> <bdi><a href="/wiki/doku.php?id=documentation"  class="breadcrumbs" title="documentation">documentation</a></bdi> <span class="bcsep">•</span> <bdi><a href="/wiki/doku.php?id=basics%3Ahex_editing_simple"  class="breadcrumbs" title="basics:hex_editing_simple">hex_editing_simple</a></bdi> <span class="bcsep">•</span> <bdi><a href="/wiki/doku.php?id=basics%3Amodel_hierarchy"  class="breadcrumbs" title="basics:model_hierarchy">model_hierarchy</a></bdi> <span class="bcsep">•</span> <bdi><a href="/wiki/doku.php?id=scripting%3Acustom_bodyguard"  class="breadcrumbs" title="scripting:custom_bodyguard">custom_bodyguard</a></bdi> <span class="bcsep">•</span> <bdi><a href="/wiki/doku.php?id=scripting%3Asetting_ownership"  class="breadcrumbs" title="scripting:setting_ownership">setting_ownership</a></bdi> <span class="bcsep">•</span> <span class="curid"><bdi><a href="/wiki/doku.php?id=scripting%3Ad.i.y._teleporter"  class="breadcrumbs" title="scripting:d.i.y._teleporter">d.i.y._teleporter</a></bdi></span></div>
+                    </div>
+    
+
+
+    <hr class="a11y" />
+</div></div><!-- /header -->
+
+        <div class="wrapper group">
+
+            
+            <!-- ********** CONTENT ********** -->
+            <div id="dokuwiki__content"><div class="pad group">
+                
+                <div class="pageId"><span>scripting:d.i.y._teleporter</span></div>
+
+                <div class="page group">
+                                                            <!-- wikipage start -->
+                    
+<h3 class="sectionedit1" id="how_to_teleport_in_the_game">How to teleport in the game</h3>
+<div class="level3">
+
+<p>
+This is how you turn an ordinary object into one that will take you somewhere when you activate it.<br/>
+
+</p>
+
+</div>
+
+<h4 id="teleporting_to_a_predefined_uid">Teleporting to a predefined UID</h4>
+<div class="level4">
+
+<p>
+Below is a bench from the picnic area, obviously this method can be applied to any object in any area.<br/>
+
+</p>
+<pre class="code">NewThing Object;
+Player 4;
+UID 18446741874686296153;
+DefinitionType &quot;OBJECT_BENCH&quot;;
+ScriptName NULL;
+ScriptData &quot;NULL&quot;;
+ThingGamePersistent FALSE;
+ThingLevelPersistent FALSE;
+StartCTCPhysicsStandard;
+PositionX 36.311279;
+PositionY 33.758057;
+PositionZ 30.0;
+RHSetForwardX 0.0;
+RHSetForwardY 0.999994;
+RHSetForwardZ 0.0;
+RHSetUpX 0.0;
+RHSetUpY 0.0;
+RHSetUpZ 0.999994;
+EndCTCPhysicsStandard;
+StartCTCEditor;
+EndCTCEditor;
+Health 1.0;
+EndThing;</pre>
+
+<p>
+Now make the changes that you see below and then change the EntranceConnectedToUID to whatever you want.<br/>
+
+</p>
+<pre class="code">NewThing Object;
+Player 4;
+UID 18446742884686296695;
+DefinitionType &quot;OBJECT_BENCH&quot;;
+CreateTC &quot;CTCActionUseScriptedHook&quot;;
+ScriptData &quot;NULL&quot;;
+ThingGamePersistent FALSE;
+ThingLevelPersistent FALSE;
+StartCTCPhysicsStandard;
+PositionX 36.311279;
+PositionY 33.758057;
+PositionZ 30.0;
+RHSetForwardX 0.0;
+RHSetForwardY 0.999994;
+RHSetForwardZ 0.0;
+RHSetUpX 0.0;
+RHSetUpY 0.0;
+RHSetUpZ 0.999994;
+EndCTCPhysicsStandard;
+StartCTCEditor;
+EndCTCEditor;
+StartCTCActionUseScriptedHook;
+Usable TRUE;
+ReversedOnMiniMap FALSE;
+HiddenOnMiniMap TRUE;
+VersionNumber 1;
+ForceConfirmation FALSE;
+TeleportToRegionEntrance TRUE;
+EntranceConnectedToUID 4443968713749693261;
+SoundName &quot;&quot;;
+AnimationName &quot;&quot;;
+ReplacementObject 0;
+EndCTCActionUseScriptedHook;
+Health 1.0;
+EndThing;</pre>
+
+<p>
+Pay special attention to these additions:<br/>
+
+</p>
+<pre class="code">CreateTC &quot;CTCActionUseScriptedHook&quot;;</pre>
+
+<p>
+and<br/>
+
+</p>
+<pre class="code">StartCTCActionUseScriptedHook;
+Usable TRUE;
+ReversedOnMiniMap FALSE;
+HiddenOnMiniMap TRUE;
+VersionNumber 1;
+ForceConfirmation FALSE;
+TeleportToRegionEntrance TRUE;
+EntranceConnectedToUID 4443968713749693261;
+SoundName &quot;&quot;;
+AnimationName &quot;&quot;;
+ReplacementObject 0;
+EndCTCActionUseScriptedHook;</pre>
+
+</div>
+
+<h4 id="telporting_to_an_area_that_does_not_have_a_predefined_uid">Telporting to an area that does not have a predefined UID</h4>
+<div class="level4">
+
+<p>
+You can teleport to anything in the game using the following method.<br/>
+
+<br/>
+
+First you&#039;ll need something to use as a telporter (door, object, etc) and something to act as its destination.<br/>
+
+(I usually use markers for this purpose).<br/>
+
+</p>
+
+</div>
+
+<h5 id="getting_coordinates">Getting coordinates</h5>
+<div class="level5">
+
+<p>
+Open up FinalAlbion.wld in notepad and find the map you&#039;ll be teleporting from.<br/>
+
+<br/>
+
+Example:
+</p>
+<pre class="code">NewMap 1;
+MapX 3232;
+MapY 3488;
+LevelName &quot;FinalAlbion\LookoutPoint.lev&quot;;</pre>
+
+<p>
+This will be your starting position. Now find the map you want to teleport to.<br/>
+
+<br/>
+
+Example:
+</p>
+<pre class="code">NewMap 326;
+MapX 4736;
+MapY 5184;
+LevelName &quot;creature_hub.lev&quot;;</pre>
+
+<p>
+<br/>
+
+Now take the x coord of the destination and subtract the starting maps x coord from it: (Creature Hub) 4736 - 3232 (LookoutPoint)<br/>
+
+<br/>
+
+Then do the same with the Y coord: 5184 - 3488<br/>
+
+</p>
+
+</div>
+
+<h5 id="using_the_coordinates">Using the coordinates</h5>
+<div class="level5">
+
+<p>
+Enter the values you got earlier into your Marker or whatever thing you are using as the destination of your teleporter.<br/>
+
+<br/>
+
+</p>
+<pre class="code">PositionX 1504.00;
+PositionY 1696.00;</pre>
+
+<p>
+It should now look something like this:<br/>
+
+</p>
+<pre class="code">NewThing Marker;
+Player 4;
+UID 1844674187468630005444448;
+DefinitionType &quot;GAZE_OUT_OF_BUILDING_MARKER&quot;;
+ScriptName NULL;
+ScriptData &quot;NULL&quot;;
+ThingGamePersistent FALSE;
+ThingLevelPersistent FALSE;
+StartCTCPhysicsStandard;
+PositionX 1504.00;
+PositionY 1696.00;
+PositionZ 12.32;
+RHSetForwardX 0.927178;
+RHSetForwardY -0.374605;
+RHSetForwardZ 0.0;
+RHSetUpX 0.000342;
+RHSetUpY 0.000847;
+RHSetUpZ 0.999994;
+EndCTCPhysicsStandard;
+StartCTCEditor;
+EndCTCEditor;
+StartCTCVillageMember;
+VillageUID 197244689441620123;
+EndCTCVillageMember;
+Health 1.0;
+EndThing;</pre>
+
+<p>
+<br/>
+
+Now set the EntranceConnectedToUID of your teleporter object to the UID of your destination object.<br/>
+
+<br/>
+
+Example:
+</p>
+<pre class="code">NewThing Object;
+Player 4;
+UID 36363632222229999777;
+DefinitionType &quot;OBJECT_OK_GARGOYLE_FEMALE_02&quot;;
+CreateTC &quot;CTCActionUseScriptedHook&quot;;
+ScriptData &quot;NULL&quot;;
+ThingGamePersistent FALSE;
+ThingLevelPersistent FALSE;
+StartCTCPhysicsStandard;
+PositionX 126.44458;
+PositionY 75.484619;
+PositionZ 30.163687;
+RHSetForwardX -0.788017;
+RHSetForwardY -0.615644;
+RHSetForwardZ 0.0;
+RHSetUpX 0.000301;
+RHSetUpY -0.000385;
+RHSetUpZ 0.999994;
+EndCTCPhysicsStandard;
+StartCTCEditor;
+EndCTCEditor;
+StartCTCActionUseScriptedHook;
+Usable TRUE;
+ReversedOnMiniMap FALSE;
+HiddenOnMiniMap TRUE;
+VersionNumber 1;
+ForceConfirmation FALSE;
+TeleportToRegionEntrance TRUE;
+EntranceConnectedToUID 1844674187468630005444448;
+SoundName &quot;&quot;;
+AnimationName &quot;&quot;;
+ReplacementObject 0;
+EndCTCActionUseScriptedHook;
+Health 1.0;
+EndThing;</pre>
+
+<p>
+<br/>
+
+Note that when you teleport to some maps, like creature hub, you will not be able to leave unless you add either a region exit or a teleporter to the area.<br/>
+
+</p>
+
+</div>
+
+<h4 id="asking_for_confirmation">Asking for confirmation</h4>
+<div class="level4">
+
+<p>
+It is possible to make the telporter object ask for confirmation before sending the hero to its destination point.<br/>
+
+To do this set up your teleporter as detailed above then make the following alterations to the object you&#039;re using as the trigger.<br/>
+
+</p>
+<pre class="code">ScriptData &quot;Add what ever you would like to ask right here!&quot;;
+ForceConfirmation TRUE;</pre>
+
+<p>
+The teleporter object should now give you the option to confirm or decline before doing its stuff.
+</p>
+
+</div>
+
+                    <!-- wikipage stop -->
+                                    </div>
+
+                <div class="docInfo"><bdi>scripting/d.i.y._teleporter.txt</bdi> · Last modified: 2006/01/15 01:58 (external edit)</div>
+
+                            </div></div><!-- /content -->
+
+            <hr class="a11y" />
+
+            <!-- PAGE ACTIONS -->
+            <div id="dokuwiki__pagetools">
+                <h3 class="a11y">Page Tools</h3>
+                <div class="tools">
+                    <ul>
+                        <li><a href="/wiki/doku.php?do=edit&amp;id=scripting%3Ad.i.y._teleporter"  class="action source" accesskey="v" rel="nofollow" title="Show pagesource [V]"><span>Show pagesource</span></a></li><li><a href="/wiki/doku.php?do=revisions&amp;id=scripting%3Ad.i.y._teleporter"  class="action revs" accesskey="o" rel="nofollow" title="Old revisions [O]"><span>Old revisions</span></a></li><li><a href="/wiki/doku.php?do=backlink&amp;id=scripting%3Ad.i.y._teleporter"  class="action backlink" rel="nofollow" title="Backlinks"><span>Backlinks</span></a></li><li><a href="#dokuwiki__top"  class="action top" accesskey="t" rel="nofollow" title="Back to top [T]"><span>Back to top</span></a></li>                    </ul>
+                </div>
+            </div>
+        </div><!-- /wrapper -->
+
+        
+<!-- ********** FOOTER ********** -->
+<div id="dokuwiki__footer"><div class="pad">
+    <div class="license">Except where otherwise noted, content on this wiki is licensed under the following license: <bdi><a href="http://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license" class="urlextern">CC Attribution-Noncommercial-Share Alike 4.0 International</a></bdi></div>
+    <div class="buttons">
+        <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license"><img src="https://assets.fabletlcmod.com/wiki/lib/images/license/button/cc-by-nc-sa.png" alt="CC Attribution-Noncommercial-Share Alike 4.0 International" /></a>        <a href="http://www.dokuwiki.org/donate" title="Donate" ><img
+            src="https://assets.fabletlcmod.com/wiki/lib/tpl/dokuwiki/images/button-donate.gif" width="80" height="15" alt="Donate" /></a>
+        <a href="http://php.net" title="Powered by PHP" ><img
+            src="https://assets.fabletlcmod.com/wiki/lib/tpl/dokuwiki/images/button-php.gif" width="80" height="15" alt="Powered by PHP" /></a>
+        <a href="http://validator.w3.org/check/referer" title="Valid HTML5" ><img
+            src="https://assets.fabletlcmod.com/wiki/lib/tpl/dokuwiki/images/button-html5.png" width="80" height="15" alt="Valid HTML5" /></a>
+        <a href="http://jigsaw.w3.org/css-validator/check/referer?profile=css3" title="Valid CSS" ><img
+            src="https://assets.fabletlcmod.com/wiki/lib/tpl/dokuwiki/images/button-css.png" width="80" height="15" alt="Valid CSS" /></a>
+        <a href="http://dokuwiki.org/" title="Driven by DokuWiki" ><img
+            src="https://assets.fabletlcmod.com/wiki/lib/tpl/dokuwiki/images/button-dw.png" width="80" height="15" alt="Driven by DokuWiki" /></a>
+    </div>
+</div></div><!-- /footer -->
+
+    </div></div><!-- /site -->
+
+    <div class="no"><img src="/wiki/lib/exe/indexer.php?1788669744=&amp;id=scripting%3Ad.i.y._teleporter" width="2" height="1" alt="" /></div>
+    <div id="screen__mode" class="no"></div></body>
+</html>

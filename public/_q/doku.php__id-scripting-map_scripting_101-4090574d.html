@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="no-js">
+<head>
+    <meta charset="utf-8" />
+    <title>scripting:map_scripting_101 [DokuWiki]</title>
+    <script>(function(H){H.className=H.className.replace(/\bno-js\b/,'js')})(document.documentElement)</script>
+    <meta name="generator" content="DokuWiki"/>
+<meta name="robots" content="index,follow"/>
+<meta name="keywords" content="scripting,map_scripting_101"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/wiki/lib/exe/opensearch.php" title="DokuWiki"/>
+<link rel="start" href="/wiki/"/>
+<link rel="contents" href="/wiki/doku.php?do=index&amp;id=scripting%3Amap_scripting_101" title="Sitemap"/>
+<link rel="alternate" type="application/rss+xml" title="Recent Changes" href="/wiki/feed.php"/>
+<link rel="alternate" type="application/rss+xml" title="Current namespace" href="/wiki/feed.php?ns=scripting"/>
+<link rel="alternate" type="text/html" title="Plain HTML" href="/wiki/doku.php?do=export_xhtml&amp;id=scripting%3Amap_scripting_101"/>
+<link rel="alternate" type="text/plain" title="Wiki Markup" href="/wiki/doku.php?do=export_raw&amp;id=scripting%3Amap_scripting_101"/>
+<link rel="canonical" href="/wiki/doku.php?id=scripting%3Amap_scripting_101"/>
+<link rel="stylesheet" type="text/css" href="/wiki/lib/exe/css.php?t=dokuwiki&amp;tseed=e8a76e90f826e2c5c3bf67001a035e05"/>
+<!--[if gte IE 9]><!-->
+<script type="text/javascript">/*<![CDATA[*/var NS='scripting';var JSINFO = {"id":"scripting:map_scripting_101","namespace":"scripting"};
+/*!]]>*/</script>
+<script type="text/javascript" charset="utf-8" src="/wiki/lib/exe/jquery.php?tseed=23f888679b4f1dc26eef34902aca964f"></script>
+<script type="text/javascript" charset="utf-8" src="/wiki/lib/exe/js.php?t=dokuwiki&amp;tseed=e8a76e90f826e2c5c3bf67001a035e05"></script>
+<!--<![endif]-->
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="shortcut icon" href="https://assets.fabletlcmod.com/wiki/lib/tpl/dokuwiki/images/favicon.ico" />
+<link rel="apple-touch-icon" href="https://assets.fabletlcmod.com/wiki/lib/tpl/dokuwiki/images/apple-touch-icon.png" />
+    </head>
+
+<body>
+    <div id="dokuwiki__site"><div id="dokuwiki__top" class="site dokuwiki mode_show tpl_dokuwiki     ">
+
+        
+<!-- ********** HEADER ********** -->
+<div id="dokuwiki__header"><div class="pad group">
+
+    
+    <div class="headings group">
+        <ul class="a11y skip">
+            <li><a href="#dokuwiki__content">skip to content</a></li>
+        </ul>
+
+        <h1><a href="/wiki/doku.php?id=documentation"  accesskey="h" title="[H]"><img src="https://assets.fabletlcmod.com/wiki/lib/tpl/dokuwiki/images/logo.png" width="64" height="64" alt="" /> <span>DokuWiki</span></a></h1>
+            </div>
+
+    <div class="tools group">
+        <!-- USER TOOLS -->
+                    <div id="dokuwiki__usertools">
+                <h3 class="a11y">User Tools</h3>
+                <ul>
+                    <li><a href="/wiki/doku.php?do=login&amp;id=scripting%3Amap_scripting_101&amp;sectok="  class="action login" rel="nofollow" title="Log In">Log In</a></li>                </ul>
+            </div>
+        
+        <!-- SITE TOOLS -->
+        <div id="dokuwiki__sitetools">
+            <h3 class="a11y">Site Tools</h3>
+            <form action="/wiki/doku.php?id=documentation" accept-charset="utf-8" class="search" id="dw__search" method="get" role="search"><div class="no"><input type="hidden" name="do" value="search" /><input type="text" placeholder="Search" id="qsearch__in" accesskey="f" name="id" class="edit" title="[F]" /><button type="submit" title="Search">Search</button><div id="qsearch__out" class="ajax_qsearch JSpopup"></div></div></form>            <div class="mobileTools">
+                <form action="/wiki/doku.php" method="get" accept-charset="utf-8"><div class="no"><input type="hidden" name="id" value="scripting:map_scripting_101" /><select name="do" class="edit quickselect" title="Tools"><option value="">Tools</option><optgroup label="Page Tools"><option value="edit">Show pagesource</option><option value="revisions">Old revisions</option><option value="backlink">Backlinks</option></optgroup><optgroup label="Site Tools"><option value="recent">Recent Changes</option><option value="media">Media Manager</option><option value="index">Sitemap</option></optgroup><optgroup label="User Tools"><option value="login">Log In</option></optgroup></select><button type="submit">&gt;</button></div></form>            </div>
+            <ul>
+                <li><a href="/wiki/doku.php?do=recent&amp;id=scripting%3Amap_scripting_101"  class="action recent" accesskey="r" rel="nofollow" title="Recent Changes [R]">Recent Changes</a></li><li><a href="/wiki/doku.php?do=media&amp;id=scripting%3Amap_scripting_101&amp;ns=scripting"  class="action media" rel="nofollow" title="Media Manager">Media Manager</a></li><li><a href="/wiki/doku.php?do=index&amp;id=scripting%3Amap_scripting_101"  class="action index" accesskey="x" rel="nofollow" title="Sitemap [X]">Sitemap</a></li>            </ul>
+        </div>
+
+    </div>
+
+    <!-- BREADCRUMBS -->
+            <div class="breadcrumbs">
+                                        <div class="trace"><span class="bchead">Trace:</span> <span class="bcsep">•</span> <bdi><a href="/wiki/doku.php?id=documentation"  class="breadcrumbs" title="documentation">documentation</a></bdi> <span class="bcsep">•</span> <bdi><a href="/wiki/doku.php?id=basics%3Ahex_editing_simple"  class="breadcrumbs" title="basics:hex_editing_simple">hex_editing_simple</a></bdi> <span class="bcsep">•</span> <bdi><a href="/wiki/doku.php?id=basics%3Amodel_hierarchy"  class="breadcrumbs" title="basics:model_hierarchy">model_hierarchy</a></bdi> <span class="bcsep">•</span> <bdi><a href="/wiki/doku.php?id=scripting%3Acustom_bodyguard"  class="breadcrumbs" title="scripting:custom_bodyguard">custom_bodyguard</a></bdi> <span class="bcsep">•</span> <bdi><a href="/wiki/doku.php?id=scripting%3Asetting_ownership"  class="breadcrumbs" title="scripting:setting_ownership">setting_ownership</a></bdi> <span class="bcsep">•</span> <bdi><a href="/wiki/doku.php?id=scripting%3Ad.i.y._teleporter"  class="breadcrumbs" title="scripting:d.i.y._teleporter">d.i.y._teleporter</a></bdi> <span class="bcsep">•</span> <bdi><a href="/wiki/doku.php?id=scripting%3Atime_based_script"  class="breadcrumbs" title="scripting:time_based_script">time_based_script</a></bdi> <span class="bcsep">•</span> <bdi><a href="/wiki/doku.php?id=scripting%3Aai_creature"  class="breadcrumbs" title="scripting:ai_creature">ai_creature</a></bdi> <span class="bcsep">•</span> <bdi><a href="/wiki/doku.php?id=scripting%3Abooks_of_scripts"  class="breadcrumbs" title="scripting:books_of_scripts">books_of_scripts</a></bdi> <span class="bcsep">•</span> <span class="curid"><bdi><a href="/wiki/doku.php?id=scripting%3Amap_scripting_101"  class="breadcrumbs" title="scripting:map_scripting_101">map_scripting_101</a></bdi></span></div>
+                    </div>
+    
+
+
+    <hr class="a11y" />
+</div></div><!-- /header -->
+
+        <div class="wrapper group">
+
+            
+            <!-- ********** CONTENT ********** -->
+            <div id="dokuwiki__content"><div class="pad group">
+                
+                <div class="pageId"><span>scripting:map_scripting_101</span></div>
+
+                <div class="page group">
+                                                            <!-- wikipage start -->
+                    
+<p>
+This is a very rough draft of some of the map scripting commands. <br/>
+
+</p>
+
+<h3 class="sectionedit1" id="version_2">Version 2;</h3>
+<div class="level3">
+
+<p>
+<em>Start of Level Scripting</em> <br/>
+
+</p>
+
+</div>
+
+<h4 id="xxxsectionstart_questname">XXXSectionStart QuestName;</h4>
+<div class="level4">
+
+<p>
+<em>Each seperate Script, quest names go here, NULL is always loaded</em> <br/>
+
+</p>
+
+</div>
+
+<h5 id="newthing_newthingname">NewThing NewThingName;</h5>
+<div class="level5">
+
+<p>
+<em>The thing your adding:</em> <br/>
+
+<em>This also determines what CTC commands are standard)</em> <br/>
+
+<a href="/wiki/doku.php?id=scripting%3Acommands%3Aaicreature" class="wikilink1" title="scripting:commands:aicreature">AICreature</a> <br/>
+
+<a href="/wiki/doku.php?id=scripting%3Acommands%3Abuilding" class="wikilink1" title="scripting:commands:building">Building</a> <br/>
+
+<a href="/wiki/doku.php?id=scripting%3Acommands%3Aholysite" class="wikilink1" title="scripting:commands:holysite">HolySite</a> <br/>
+
+<a href="/wiki/doku.php?id=scripting%3Acommands%3Amarker" class="wikilink1" title="scripting:commands:marker">Marker</a> <br/>
+
+<a href="/wiki/doku.php?id=scripting%3Acommands%3Aobject" class="wikilink1" title="scripting:commands:object">Object</a> <br/>
+
+<a href="/wiki/doku.php?id=scripting%3Acommands%3Aphysical_switch" class="wikilink2" title="scripting:commands:physical_switch" rel="nofollow">Physical Switch</a> <br/>
+
+<a href="/wiki/doku.php?id=scripting%3Acommands%3Asliding_block" class="wikilink2" title="scripting:commands:sliding_block" rel="nofollow">Sliding Block</a> <br/>
+
+<a href="/wiki/doku.php?id=scripting%3Acommands%3Asound_emitter" class="wikilink2" title="scripting:commands:sound_emitter" rel="nofollow">Sound Emitter</a> <br/>
+
+<a href="/wiki/doku.php?id=scripting%3Acommands%3Aswitch" class="wikilink1" title="scripting:commands:switch">Switch</a> <br/>
+
+<a href="/wiki/doku.php?id=scripting%3Acommands%3Athing" class="wikilink1" title="scripting:commands:thing">Thing</a> <br/>
+
+<a href="/wiki/doku.php?id=scripting%3Acommands%3Atracknode" class="wikilink1" title="scripting:commands:tracknode">TrackNode</a> <br/>
+
+<a href="/wiki/doku.php?id=scripting%3Acommands%3Avillage" class="wikilink1" title="scripting:commands:village">Village</a> <br/>
+
+<a href="/wiki/doku.php?id=scripting%3Acommands%3Aplayercreature" class="wikilink1" title="scripting:commands:playercreature">PlayerCreature</a> <br/>
+
+</p>
+
+<p>
+<strong>CreateTC</strong> <em>“optional” specialized CTC commands</em> <br/>
+
+<strong>Player</strong> <em>-1, 0, 2, 3, 4</em> <br/>
+
+<br/>
+
+<em>-1 = Marker <br/>
+
+0 = Non-Combative Creature <br/>
+
+2 = Unarmed Creature <br/>
+
+3 = Armed Creature <br/>
+
+4 = Inanimate Objects </em><br/>
+
+<br/>
+
+<strong>UID</strong> <em>Unique ID. Everything receives its own unique ID number for use with game saves.</em> <br/>
+
+<strong>DefinitionType</strong> <em>Enum name of object you wish to add, See <a href="/wiki/doku.php?id=utilities%3Afable_explorer" class="wikilink1" title="utilities:fable_explorer">Fable Explorer</a> for a list of usable Enums</em> <br/>
+
+<strong>ScriptName</strong> <em>ENUM - Actual script name</em> <br/>
+
+<strong>ScriptData</strong> <em>ENUM - Plain Text can be used to pop up a text box, Otherwise use text.big identifiers</em> <br/>
+
+<strong>ThingGamePersistent</strong> <em>TRUE/FALSE - Does the object last through the whole game?</em> <br/>
+
+<strong>ThingLevelPersistent</strong> <em>TRUE/FALSE - Is the object only level persistent?</em> <br/>
+
+</p>
+
+<p>
+<em>NewThing specific CTC commands (As determined by the the type of NewThing) <br/>
+
+CTC Commands Bulk of scripting (Each one will need to be followed by a corresponding end command e.g. EndCTCHero</em> <br/>
+
+</p>
+
+<p>
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactionuseacceptboast" class="wikilink2" title="scripting:commands:ctc:ctcactionuseacceptboast" rel="nofollow">CTCActionUseAcceptBoast</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactionuseactivatequest" class="wikilink2" title="scripting:commands:ctc:ctcactionuseactivatequest" rel="nofollow">CTCActionUseActivateQuest</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactionusebed" class="wikilink1" title="scripting:commands:ctc:ctcactionusebed">CTCActionUseBed</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactionuseblowhorn" class="wikilink2" title="scripting:commands:ctc:ctcactionuseblowhorn" rel="nofollow">CTCActionUseBlowHorn</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactionusebuyhouse" class="wikilink2" title="scripting:commands:ctc:ctcactionusebuyhouse" rel="nofollow">CTCActionUseBuyHouse</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactionusemaptable" class="wikilink2" title="scripting:commands:ctc:ctcactionusemaptable" rel="nofollow">CTCActionUseMapTable</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactionusepickupgenericbox" class="wikilink2" title="scripting:commands:ctc:ctcactionusepickupgenericbox" rel="nofollow">CTCActionUsePickUpGenericBox</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactionuseputininventory" class="wikilink2" title="scripting:commands:ctc:ctcactionuseputininventory" rel="nofollow">CTCActionUsePutInInventory</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactionusereadable" class="wikilink1" title="scripting:commands:ctc:ctcactionusereadable">CTCActionUseReadable</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactionusescriptedhook" class="wikilink1" title="scripting:commands:ctc:ctcactionusescriptedhook">CTCActionUseScriptedHook</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactionusesearch" class="wikilink2" title="scripting:commands:ctc:ctcactionusesearch" rel="nofollow">CTCActionUseSearch</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactionuseswitch" class="wikilink2" title="scripting:commands:ctc:ctcactionuseswitch" rel="nofollow">CTCActionUseSwitch</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactionusetorch" class="wikilink2" title="scripting:commands:ctc:ctcactionusetorch" rel="nofollow">CTCActionUseTorch</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactionusewallmount" class="wikilink2" title="scripting:commands:ctc:ctcactionusewallmount" rel="nofollow">CTCActionUseWallMount</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactivationreceptorchest" class="wikilink2" title="scripting:commands:ctc:ctcactivationreceptorchest" rel="nofollow">CTCActivationReceptorChest</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactivationreceptorcreaturegenerator" class="wikilink1" title="scripting:commands:ctc:ctcactivationreceptorcreaturegenerator">CTCActivationReceptorCreatureGenerator</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactivationreceptordoor" class="wikilink1" title="scripting:commands:ctc:ctcactivationreceptordoor">CTCActivationReceptorDoor</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactivationreceptorrelay" class="wikilink2" title="scripting:commands:ctc:ctcactivationreceptorrelay" rel="nofollow">CTCActivationReceptorRelay</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcactivationtrigger" class="wikilink1" title="scripting:commands:ctc:ctcactivationtrigger">CTCActivationTrigger</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcaicreaturewillpowerindicator" class="wikilink2" title="scripting:commands:ctc:ctcaicreaturewillpowerindicator" rel="nofollow">CTCAICreatureWillPowerIndicator</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcaiscratchpad" class="wikilink1" title="scripting:commands:ctc:ctcaiscratchpad">CTCAIScratchpad</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcaisummon" class="wikilink2" title="scripting:commands:ctc:ctcaisummon" rel="nofollow">CTCAISummon</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcambientbird" class="wikilink2" title="scripting:commands:ctc:ctcambientbird" rel="nofollow">CTCAmbientBird</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcanimatingobject" class="wikilink2" title="scripting:commands:ctc:ctcanimatingobject" rel="nofollow">CTCAnimatingObject</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcanimationcomplex" class="wikilink2" title="scripting:commands:ctc:ctcanimationcomplex" rel="nofollow">CTCAnimationComplex</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcatmosplayer" class="wikilink1" title="scripting:commands:ctc:ctcatmosplayer">CTCAtmosPlayer</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcavoidregionexit" class="wikilink2" title="scripting:commands:ctc:ctcavoidregionexit" rel="nofollow">CTCAvoidRegionExit</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcbandit" class="wikilink1" title="scripting:commands:ctc:ctcbandit">CTCBandit</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcbed" class="wikilink2" title="scripting:commands:ctc:ctcbed" rel="nofollow">CTCBed</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcbetting" class="wikilink2" title="scripting:commands:ctc:ctcbetting" rel="nofollow">CTCBetting</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcblacksmiths" class="wikilink2" title="scripting:commands:ctc:ctcblacksmiths" rel="nofollow">CTCBlacksmiths</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcboastingarea" class="wikilink1" title="scripting:commands:ctc:ctcboastingarea">CTCBoastingArea</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcboastingcrowdcontrol" class="wikilink2" title="scripting:commands:ctc:ctcboastingcrowdcontrol" rel="nofollow">CTCBoastingCrowdControl</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcboastingpodium" class="wikilink2" title="scripting:commands:ctc:ctcboastingpodium" rel="nofollow">CTCBoastingPodium</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcboastingposition" class="wikilink2" title="scripting:commands:ctc:ctcboastingposition" rel="nofollow">CTCBoastingPosition</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcboastui" class="wikilink2" title="scripting:commands:ctc:ctcboastui" rel="nofollow">CTCBoastUI</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcbob" class="wikilink2" title="scripting:commands:ctc:ctcbob" rel="nofollow">CTCBob</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcboss" class="wikilink2" title="scripting:commands:ctc:ctcboss" rel="nofollow">CTCBoss</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcbuyablehouse" class="wikilink1" title="scripting:commands:ctc:ctcbuyablehouse">CTCBuyableHouse</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccameracollision" class="wikilink2" title="scripting:commands:ctc:ctccameracollision" rel="nofollow">CTCCameraCollision</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccamerapointbuilding" class="wikilink2" title="scripting:commands:ctc:ctccamerapointbuilding" rel="nofollow">CTCCameraPointBuilding</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccamerapointdead" class="wikilink2" title="scripting:commands:ctc:ctccamerapointdead" rel="nofollow">CTCCameraPointDead</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccamerapointfixeddolly" class="wikilink2" title="scripting:commands:ctc:ctccamerapointfixeddolly" rel="nofollow">CTCCameraPointFixedDolly</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccamerapointfixedpoint" class="wikilink2" title="scripting:commands:ctc:ctccamerapointfixedpoint" rel="nofollow">CTCCameraPointFixedPoint</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccamerapointgeneralcase" class="wikilink1" title="scripting:commands:ctc:ctccamerapointgeneralcase">CTCCameraPointGeneralCase</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccamerapointscripted" class="wikilink1" title="scripting:commands:ctc:ctccamerapointscripted">CTCCameraPointScripted</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccamerapointscriptedspline" class="wikilink1" title="scripting:commands:ctc:ctccamerapointscriptedspline">CTCCameraPointScriptedSpline</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccamerapointtrack" class="wikilink2" title="scripting:commands:ctc:ctccamerapointtrack" rel="nofollow">CTCCameraPointTrack</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarriedactionuseability" class="wikilink2" title="scripting:commands:ctc:ctccarriedactionuseability" rel="nofollow">CTCCarriedActionUseAbility</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarriedactionuseactivatequest" class="wikilink2" title="scripting:commands:ctc:ctccarriedactionuseactivatequest" rel="nofollow">CTCCarriedActionUseActivateQuest</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarriedactionusedrop" class="wikilink2" title="scripting:commands:ctc:ctccarriedactionusedrop" rel="nofollow">CTCCarriedActionUseDrop</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarriedactionusedropgenericbox" class="wikilink2" title="scripting:commands:ctc:ctccarriedactionusedropgenericbox" rel="nofollow">CTCCarriedActionUseDropGenericBox</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarriedactionuseexpression" class="wikilink2" title="scripting:commands:ctc:ctccarriedactionuseexpression" rel="nofollow">CTCCarriedActionUseExpression</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarriedactionusefish" class="wikilink2" title="scripting:commands:ctc:ctccarriedactionusefish" rel="nofollow">CTCCarriedActionUseFish</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarriedactionusefishingrod" class="wikilink2" title="scripting:commands:ctc:ctccarriedactionusefishingrod" rel="nofollow">CTCCarriedActionUseFishingRod</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarriedactionusefood" class="wikilink2" title="scripting:commands:ctc:ctccarriedactionusefood" rel="nofollow">CTCCarriedActionUseFood</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarriedactionusegive" class="wikilink2" title="scripting:commands:ctc:ctccarriedactionusegive" rel="nofollow">CTCCarriedActionUseGive</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarriedactionusegivebeer" class="wikilink2" title="scripting:commands:ctc:ctccarriedactionusegivebeer" rel="nofollow">CTCCarriedActionUseGiveBeer</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarriedactionusegoldbag" class="wikilink2" title="scripting:commands:ctc:ctccarriedactionusegoldbag" rel="nofollow">CTCCarriedActionUseGoldBag</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarriedactionuselamp" class="wikilink2" title="scripting:commands:ctc:ctccarriedactionuselamp" rel="nofollow">CTCCarriedActionUseLamp</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarriedactionusepotion" class="wikilink2" title="scripting:commands:ctc:ctccarriedactionusepotion" rel="nofollow">CTCCarriedActionUsePotion</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarriedactionuseread" class="wikilink1" title="scripting:commands:ctc:ctccarriedactionuseread">CTCCarriedActionUseRead</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarriedactionuseshow" class="wikilink2" title="scripting:commands:ctc:ctccarriedactionuseshow" rel="nofollow">CTCCarriedActionUseShow</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarriedactionusespade" class="wikilink2" title="scripting:commands:ctc:ctccarriedactionusespade" rel="nofollow">CTCCarriedActionUseSpade</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarriedactionusetrophy" class="wikilink2" title="scripting:commands:ctc:ctccarriedactionusetrophy" rel="nofollow">CTCCarriedActionUseTrophy</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarryable" class="wikilink2" title="scripting:commands:ctc:ctccarryable" rel="nofollow">CTCCarryable</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccarrying" class="wikilink2" title="scripting:commands:ctc:ctccarrying" rel="nofollow">CTCCarrying</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcchest" class="wikilink1" title="scripting:commands:ctc:ctcchest">CTCChest</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcclock" class="wikilink2" title="scripting:commands:ctc:ctcclock" rel="nofollow">CTCClock</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccombat" class="wikilink2" title="scripting:commands:ctc:ctccombat" rel="nofollow">CTCCombat</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccombatleader" class="wikilink2" title="scripting:commands:ctc:ctccombatleader" rel="nofollow">CTCCombatLeader</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccontainerrewardhero" class="wikilink1" title="scripting:commands:ctc:ctccontainerrewardhero">CTCContainerRewardHero</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccoopspirit" class="wikilink2" title="scripting:commands:ctc:ctccoopspirit" rel="nofollow">CTCCoopSpirit</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccratestack" class="wikilink2" title="scripting:commands:ctc:ctccratestack" rel="nofollow">CTCCrateStack</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccreatureexpression" class="wikilink2" title="scripting:commands:ctc:ctccreatureexpression" rel="nofollow">CTCCreatureExpression</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccreaturegenerator" class="wikilink1" title="scripting:commands:ctc:ctccreaturegenerator">CTCCreatureGenerator</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccreaturegeneratorcreator" class="wikilink2" title="scripting:commands:ctc:ctccreaturegeneratorcreator" rel="nofollow">CTCCreatureGeneratorCreator</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccreaturehitnotification" class="wikilink2" title="scripting:commands:ctc:ctccreaturehitnotification" rel="nofollow">CTCCreatureHitNotification</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccreaturehive" class="wikilink2" title="scripting:commands:ctc:ctccreaturehive" rel="nofollow">CTCCreatureHive</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccreatureitemlevitationhero" class="wikilink2" title="scripting:commands:ctc:ctccreatureitemlevitationhero" rel="nofollow">CTCCreatureItemLevitationHero</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccreaturemodemanager" class="wikilink2" title="scripting:commands:ctc:ctccreaturemodemanager" rel="nofollow">CTCCreatureModeManager</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccreaturenavigation" class="wikilink2" title="scripting:commands:ctc:ctccreaturenavigation" rel="nofollow">CTCCreatureNavigation</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccreatureopinionofhero" class="wikilink1" title="scripting:commands:ctc:ctccreatureopinionofhero">CTCCreatureOpinionOfHero</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccreditsui" class="wikilink2" title="scripting:commands:ctc:ctccreditsui" rel="nofollow">CTCCreditsUI</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actccupboard" class="wikilink2" title="scripting:commands:ctc:ctccupboard" rel="nofollow">CTCCupboard</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdayornightonlysupport" class="wikilink1" title="scripting:commands:ctc:ctcdayornightonlysupport">CTCDayOrNightOnlySupport</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdcamerapoint" class="wikilink2" title="scripting:commands:ctc:ctcdcamerapoint" rel="nofollow">CTCDCameraPoint</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdecapitation" class="wikilink2" title="scripting:commands:ctc:ctcdecapitation" rel="nofollow">CTCDecapitation</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdegradablebarrier" class="wikilink2" title="scripting:commands:ctc:ctcdegradablebarrier" rel="nofollow">CTCDegradableBarrier</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdexperienceorb" class="wikilink2" title="scripting:commands:ctc:ctcdexperienceorb" rel="nofollow">CTCDExperienceOrb</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdexplosion" class="wikilink2" title="scripting:commands:ctc:ctcdexplosion" rel="nofollow">CTCDExplosion</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdexplosivetrail" class="wikilink2" title="scripting:commands:ctc:ctcdexplosivetrail" rel="nofollow">CTCDExplosiveTrail</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdherosuit" class="wikilink2" title="scripting:commands:ctc:ctcdherosuit" rel="nofollow">CTCDHeroSuit</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdicegame" class="wikilink2" title="scripting:commands:ctc:ctcdicegame" rel="nofollow">CTCDiceGame</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdiggingspot" class="wikilink1" title="scripting:commands:ctc:ctcdiggingspot">CTCDiggingSpot</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdinternalmarker" class="wikilink2" title="scripting:commands:ctc:ctcdinternalmarker" rel="nofollow">CTCDInternalMarker</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdnavigationseed" class="wikilink2" title="scripting:commands:ctc:ctcdnavigationseed" rel="nofollow">CTCDNavigationSeed</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdnone" class="wikilink2" title="scripting:commands:ctc:ctcdnone" rel="nofollow">CTCDNone</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdoor" class="wikilink1" title="scripting:commands:ctc:ctcdoor">CTCDoor</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdparticleemitter" class="wikilink1" title="scripting:commands:ctc:ctcdparticleemitter">CTCDParticleEmitter</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdphysicalobstruction" class="wikilink2" title="scripting:commands:ctc:ctcdphysicalobstruction" rel="nofollow">CTCDPhysicalObstruction</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdregionentrance" class="wikilink2" title="scripting:commands:ctc:ctcdregionentrance" rel="nofollow">CTCDRegionEntrance</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdregionexit" class="wikilink1" title="scripting:commands:ctc:ctcdregionexit">CTCDRegionExit</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdrumble" class="wikilink2" title="scripting:commands:ctc:ctcdrumble" rel="nofollow">CTCDRumble</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdrunkenness" class="wikilink2" title="scripting:commands:ctc:ctcdrunkenness" rel="nofollow">CTCDrunkenness</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcdummyvillager" class="wikilink1" title="scripting:commands:ctc:ctcdummyvillager">CTCDummyVillager</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcemoteicon" class="wikilink2" title="scripting:commands:ctc:ctcemoteicon" rel="nofollow">CTCEmoteIcon</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcenemy" class="wikilink1" title="scripting:commands:ctc:ctcenemy">CTCEnemy</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcentityevents" class="wikilink2" title="scripting:commands:ctc:ctcentityevents" rel="nofollow">CTCEntityEvents</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcexclusiveuse" class="wikilink2" title="scripting:commands:ctc:ctcexclusiveuse" rel="nofollow">CTCExclusiveUse</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcexplodingobject" class="wikilink1" title="scripting:commands:ctc:ctcexplodingobject">CTCExplodingObject</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcexpression" class="wikilink2" title="scripting:commands:ctc:ctcexpression" rel="nofollow">CTCExpression</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcfamilymember" class="wikilink2" title="scripting:commands:ctc:ctcfamilymember" rel="nofollow">CTCFamilyMember</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcfinedialogue" class="wikilink2" title="scripting:commands:ctc:ctcfinedialogue" rel="nofollow">CTCFineDialogue</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcfireheartminigame" class="wikilink2" title="scripting:commands:ctc:ctcfireheartminigame" rel="nofollow">CTCFireheartMinigame</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcfish" class="wikilink2" title="scripting:commands:ctc:ctcfish" rel="nofollow">CTCFish</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcfishing" class="wikilink2" title="scripting:commands:ctc:ctcfishing" rel="nofollow">CTCFishing</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcfishingrod" class="wikilink2" title="scripting:commands:ctc:ctcfishingrod" rel="nofollow">CTCFishingRod</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcfishingspot" class="wikilink2" title="scripting:commands:ctc:ctcfishingspot" rel="nofollow">CTCFishingSpot</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcfollowed" class="wikilink2" title="scripting:commands:ctc:ctcfollowed" rel="nofollow">CTCFollowed</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcgameplayer" class="wikilink2" title="scripting:commands:ctc:ctcgameplayer" rel="nofollow">CTCGamePlayer</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcgeneratesexperienceonkilling" class="wikilink2" title="scripting:commands:ctc:ctcgeneratesexperienceonkilling" rel="nofollow">CTCGeneratesExperienceOnKilling</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcgift" class="wikilink2" title="scripting:commands:ctc:ctcgift" rel="nofollow">CTCGift</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcgold" class="wikilink2" title="scripting:commands:ctc:ctcgold" rel="nofollow">CTCGold</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcgossip" class="wikilink2" title="scripting:commands:ctc:ctcgossip" rel="nofollow">CTCGossip</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcgraphicappearance" class="wikilink2" title="scripting:commands:ctc:ctcgraphicappearance" rel="nofollow">CTCGraphicAppearance</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcgraphicappearanceanimatedmesh" class="wikilink2" title="scripting:commands:ctc:ctcgraphicappearanceanimatedmesh" rel="nofollow">CTCGraphicAppearanceAnimatedMesh</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcgraphicappearancemultiplestaticmeshes" class="wikilink2" title="scripting:commands:ctc:ctcgraphicappearancemultiplestaticmeshes" rel="nofollow">CTCGraphicAppearanceMultipleStaticMeshes</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcgraphicappearancereplaceablemesh" class="wikilink2" title="scripting:commands:ctc:ctcgraphicappearancereplaceablemesh" rel="nofollow">CTCGraphicAppearanceReplaceableMesh</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcgraphicappearancesprite" class="wikilink2" title="scripting:commands:ctc:ctcgraphicappearancesprite" rel="nofollow">CTCGraphicAppearanceSprite</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcgraphicappearancestaticmesh" class="wikilink2" title="scripting:commands:ctc:ctcgraphicappearancestaticmesh" rel="nofollow">CTCGraphicAppearanceStaticMesh</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcgraphicappearancestaticmeshfadeoutonproximity" class="wikilink2" title="scripting:commands:ctc:ctcgraphicappearancestaticmeshfadeoutonproximity" rel="nofollow">CTCGraphicAppearanceStaticMeshFadeOutOnProximity</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcguard" class="wikilink1" title="scripting:commands:ctc:ctcguard">CTCGuard</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actchasname" class="wikilink2" title="scripting:commands:ctc:ctchasname" rel="nofollow">CTCHasName</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actchaste" class="wikilink2" title="scripting:commands:ctc:ctchaste" rel="nofollow">CTCHaste</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actchero" class="wikilink1" title="scripting:commands:ctc:ctchero">CTCHero</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcheroattachableappearancemodifiers" class="wikilink1" title="scripting:commands:ctc:ctcheroattachableappearancemodifiers">CTCHeroAttachableAppearanceModifiers</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcherocentre" class="wikilink1" title="scripting:commands:ctc:ctcherocentre">CTCHeroCentre</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcherocentredoormarker" class="wikilink1" title="scripting:commands:ctc:ctcherocentredoormarker">CTCHeroCentreDoorMarker</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcheroexperience" class="wikilink1" title="scripting:commands:ctc:ctcheroexperience">CTCHeroExperience</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcheroguide" class="wikilink1" title="scripting:commands:ctc:ctcheroguide">CTCHeroGuide</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcheromorph" class="wikilink1" title="scripting:commands:ctc:ctcheromorph">CTCHeroMorph</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcheroonlinescoreboard" class="wikilink1" title="scripting:commands:ctc:ctcheroonlinescoreboard">CTCHeroOnlineScoreboard</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcheroopiniondeedlog" class="wikilink1" title="scripting:commands:ctc:ctcheroopiniondeedlog">CTCHeroOpinionDeedLog</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcherorangedattacks" class="wikilink2" title="scripting:commands:ctc:ctcherorangedattacks" rel="nofollow">CTCHeroRangedAttacks</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcheroreceiveitems" class="wikilink1" title="scripting:commands:ctc:ctcheroreceiveitems">CTCHeroReceiveItems</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcheroremembercrimes" class="wikilink1" title="scripting:commands:ctc:ctcheroremembercrimes">CTCHeroRememberCrimes</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcherospecialmovement" class="wikilink2" title="scripting:commands:ctc:ctcherospecialmovement" rel="nofollow">CTCHeroSpecialMovement</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcherostats" class="wikilink1" title="scripting:commands:ctc:ctcherostats">CTCHeroStats</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actchighlightitem" class="wikilink2" title="scripting:commands:ctc:ctchighlightitem" rel="nofollow">CTCHighlightItem</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actchitlocations" class="wikilink2" title="scripting:commands:ctc:ctchitlocations" rel="nofollow">CTCHitLocations</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcidlescheduler" class="wikilink2" title="scripting:commands:ctc:ctcidlescheduler" rel="nofollow">CTCIdleScheduler</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcinfodisplay" class="wikilink1" title="scripting:commands:ctc:ctcinfodisplay">CTCInfoDisplay</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcingamemenu" class="wikilink2" title="scripting:commands:ctc:ctcingamemenu" rel="nofollow">CTCInGameMenu</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcinterestingtovillagers" class="wikilink2" title="scripting:commands:ctc:ctcinterestingtovillagers" rel="nofollow">CTCInterestingToVillagers</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcinventory" class="wikilink1" title="scripting:commands:ctc:ctcinventory">CTCInventory</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcinventoryabilities" class="wikilink1" title="scripting:commands:ctc:ctcinventoryabilities">CTCInventoryAbilities</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcinventoryclothing" class="wikilink1" title="scripting:commands:ctc:ctcinventoryclothing">CTCInventoryClothing</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcinventoryexperience" class="wikilink1" title="scripting:commands:ctc:ctcinventoryexperience">CTCInventoryExperience</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcinventoryitem" class="wikilink1" title="scripting:commands:ctc:ctcinventoryitem">CTCInventoryItem</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcinventorymap" class="wikilink1" title="scripting:commands:ctc:ctcinventorymap">CTCInventoryMap</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcinventoryquests" class="wikilink2" title="scripting:commands:ctc:ctcinventoryquests" rel="nofollow">CTCInventoryQuests</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcinventorystats" class="wikilink1" title="scripting:commands:ctc:ctcinventorystats">CTCInventoryStats</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcinventorytrade" class="wikilink2" title="scripting:commands:ctc:ctcinventorytrade" rel="nofollow">CTCInventoryTrade</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcinventoryweapons" class="wikilink1" title="scripting:commands:ctc:ctcinventoryweapons">CTCInventoryWeapons</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcjackpillar" class="wikilink1" title="scripting:commands:ctc:ctcjackpillar">CTCJackPillar</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcjackshield" class="wikilink2" title="scripting:commands:ctc:ctcjackshield" rel="nofollow">CTCJackShield</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actckraken" class="wikilink2" title="scripting:commands:ctc:ctckraken" rel="nofollow">CTCKraken</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actckrakententacle" class="wikilink2" title="scripting:commands:ctc:ctckrakententacle" rel="nofollow">CTCKrakenTentacle</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actclight" class="wikilink1" title="scripting:commands:ctc:ctclight">CTCLight</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actclightningorb" class="wikilink2" title="scripting:commands:ctc:ctclightningorb" rel="nofollow">CTCLightningOrb</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actclook" class="wikilink2" title="scripting:commands:ctc:ctclook" rel="nofollow">CTCLook</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcmeleetrap" class="wikilink2" title="scripting:commands:ctc:ctcmeleetrap" rel="nofollow">CTCMeleeTrap</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcmeshautomaticentitycreator" class="wikilink2" title="scripting:commands:ctc:ctcmeshautomaticentitycreator" rel="nofollow">CTCMeshAutomaticEntityCreator</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcmoneyreceiver" class="wikilink2" title="scripting:commands:ctc:ctcmoneyreceiver" rel="nofollow">CTCMoneyReceiver</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcnameduseractionpoints" class="wikilink2" title="scripting:commands:ctc:ctcnameduseractionpoints" rel="nofollow">CTCNamedUserActionPoints</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcnoise" class="wikilink2" title="scripting:commands:ctc:ctcnoise" rel="nofollow">CTCNoise</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcnymph" class="wikilink2" title="scripting:commands:ctc:ctcnymph" rel="nofollow">CTCNymph</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcobjectaugmentations" class="wikilink1" title="scripting:commands:ctc:ctcobjectaugmentations">CTCObjectAugmentations</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcobstacle" class="wikilink2" title="scripting:commands:ctc:ctcobstacle" rel="nofollow">CTCObstacle</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcoracleminigame" class="wikilink2" title="scripting:commands:ctc:ctcoracleminigame" rel="nofollow">CTCOracleMinigame</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcoverheaddisplay" class="wikilink2" title="scripting:commands:ctc:ctcoverheaddisplay" rel="nofollow">CTCOverheadDisplay</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcownedentity" class="wikilink1" title="scripting:commands:ctc:ctcownedentity">CTCOwnedEntity</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcparticleattacher" class="wikilink2" title="scripting:commands:ctc:ctcparticleattacher" rel="nofollow">CTCParticleAttacher</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcparticleattachmenttracker" class="wikilink2" title="scripting:commands:ctc:ctcparticleattachmenttracker" rel="nofollow">CTCParticleAttachmentTracker</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcperceivething" class="wikilink2" title="scripting:commands:ctc:ctcperceivething" rel="nofollow">CTCPerceiveThing</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcphotojournalcapture" class="wikilink2" title="scripting:commands:ctc:ctcphotojournalcapture" rel="nofollow">CTCPhotojournalCapture</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcphysicscontrolled" class="wikilink1" title="scripting:commands:ctc:ctcphysicscontrolled">CTCPhysicsControlled</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcphysicslight" class="wikilink1" title="scripting:commands:ctc:ctcphysicslight">CTCPhysicsLight</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcphysicsnavigator" class="wikilink1" title="scripting:commands:ctc:ctcphysicsnavigator">CTCPhysicsNavigator</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcphysicsstandard" class="wikilink1" title="scripting:commands:ctc:ctcphysicsstandard">CTCPhysicsStandard</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcplot" class="wikilink2" title="scripting:commands:ctc:ctcplot" rel="nofollow">CTCPlot</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcprecalculatednavigationroute" class="wikilink2" title="scripting:commands:ctc:ctcprecalculatednavigationroute" rel="nofollow">CTCPreCalculatedNavigationRoute</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcprojectiletrap" class="wikilink2" title="scripting:commands:ctc:ctcprojectiletrap" rel="nofollow">CTCProjectileTrap</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcquestcard" class="wikilink1" title="scripting:commands:ctc:ctcquestcard">CTCQuestCard</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcquestcompletionui" class="wikilink1" title="scripting:commands:ctc:ctcquestcompletionui">CTCQuestCompletionUI</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcquickaccessmenu" class="wikilink2" title="scripting:commands:ctc:ctcquickaccessmenu" rel="nofollow">CTCQuickAccessMenu</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcrandomappearancemorph" class="wikilink1" title="scripting:commands:ctc:ctcrandomappearancemorph">CTCRandomAppearanceMorph</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcregiondisplay" class="wikilink2" title="scripting:commands:ctc:ctcregiondisplay" rel="nofollow">CTCRegionDisplay</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcregionfollower" class="wikilink2" title="scripting:commands:ctc:ctcregionfollower" rel="nofollow">CTCRegionFollower</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcresurrectionitem" class="wikilink2" title="scripting:commands:ctc:ctcresurrectionitem" rel="nofollow">CTCResurrectionItem</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcscriptedcontrol" class="wikilink1" title="scripting:commands:ctc:ctcscriptedcontrol">CTCScriptedControl</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcsearchablecontainer" class="wikilink1" title="scripting:commands:ctc:ctcsearchablecontainer">CTCSearchableContainer</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcshapemanager" class="wikilink1" title="scripting:commands:ctc:ctcshapemanager">CTCShapeManager</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcshop" class="wikilink1" title="scripting:commands:ctc:ctcshop">CTCShop</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcshopkeeper" class="wikilink2" title="scripting:commands:ctc:ctcshopkeeper" rel="nofollow">CTCShopKeeper</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcshotdefinitiondrainlife" class="wikilink2" title="scripting:commands:ctc:ctcshotdefinitiondrainlife" rel="nofollow">CTCShotDefinitionDrainLife</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcshotdefinitionfireballspell" class="wikilink2" title="scripting:commands:ctc:ctcshotdefinitionfireballspell" rel="nofollow">CTCShotDefinitionFireballSpell</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcshotdefinitionforcepushball" class="wikilink2" title="scripting:commands:ctc:ctcshotdefinitionforcepushball" rel="nofollow">CTCShotDefinitionForcePushBall</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcshotdefinitionnymphfun" class="wikilink2" title="scripting:commands:ctc:ctcshotdefinitionnymphfun" rel="nofollow">CTCShotDefinitionNymphFun</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcshotdefinitionprojectile" class="wikilink2" title="scripting:commands:ctc:ctcshotdefinitionprojectile" rel="nofollow">CTCShotDefinitionProjectile</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcshotdefinitionprojectilepredictive" class="wikilink2" title="scripting:commands:ctc:ctcshotdefinitionprojectilepredictive" rel="nofollow">CTCShotDefinitionProjectilePredictive</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcshotdefinitionqueenhornetshot" class="wikilink2" title="scripting:commands:ctc:ctcshotdefinitionqueenhornetshot" rel="nofollow">CTCShotDefinitionQueenHornetShot</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcshotdefinitiontearinground" class="wikilink2" title="scripting:commands:ctc:ctcshotdefinitiontearinground" rel="nofollow">CTCShotDefinitionTearInGround</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcshotdefinitionthrow" class="wikilink2" title="scripting:commands:ctc:ctcshotdefinitionthrow" rel="nofollow">CTCShotDefinitionThrow</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcshotdefinitionthrowpredictive" class="wikilink2" title="scripting:commands:ctc:ctcshotdefinitionthrowpredictive" rel="nofollow">CTCShotDefinitionThrowPredictive</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcsinglepersonoccupiable" class="wikilink2" title="scripting:commands:ctc:ctcsinglepersonoccupiable" rel="nofollow">CTCSinglePersonOccupiable</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcsingleuseractionpoints" class="wikilink2" title="scripting:commands:ctc:ctcsingleuseractionpoints" rel="nofollow">CTCSingleUserActionPoints</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcskeletalmorph" class="wikilink2" title="scripting:commands:ctc:ctcskeletalmorph" rel="nofollow">CTCSkeletalMorph</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcsleep" class="wikilink2" title="scripting:commands:ctc:ctcsleep" rel="nofollow">CTCSleep</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcsmashablebarrier" class="wikilink2" title="scripting:commands:ctc:ctcsmashablebarrier" rel="nofollow">CTCSmashableBarrier</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcsmashablewindow" class="wikilink2" title="scripting:commands:ctc:ctcsmashablewindow" rel="nofollow">CTCSmashableWindow</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcsmokegenerator" class="wikilink2" title="scripting:commands:ctc:ctcsmokegenerator" rel="nofollow">CTCSmokeGenerator</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcsolidtothing" class="wikilink2" title="scripting:commands:ctc:ctcsolidtothing" rel="nofollow">CTCSolidToThing</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcsoundatmospherevillage" class="wikilink2" title="scripting:commands:ctc:ctcsoundatmospherevillage" rel="nofollow">CTCSoundAtmosphereVillage</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcsoundplayer" class="wikilink2" title="scripting:commands:ctc:ctcsoundplayer" rel="nofollow">CTCSoundPlayer</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcspecialabilities" class="wikilink1" title="scripting:commands:ctc:ctcspecialabilities">CTCSpecialAbilities</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcspotlight" class="wikilink1" title="scripting:commands:ctc:ctcspotlight">CTCSpotLight</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcstealableitemlocation" class="wikilink1" title="scripting:commands:ctc:ctcstealableitemlocation">CTCStealableItemLocation</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcstealth" class="wikilink2" title="scripting:commands:ctc:ctcstealth" rel="nofollow">CTCStealth</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcstockitem" class="wikilink1" title="scripting:commands:ctc:ctcstockitem">CTCStockItem</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcsummonablecreature" class="wikilink2" title="scripting:commands:ctc:ctcsummonablecreature" rel="nofollow">CTCSummonableCreature</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcswitchablenavigation" class="wikilink2" title="scripting:commands:ctc:ctcswitchablenavigation" rel="nofollow">CTCSwitchableNavigation</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctalk" class="wikilink1" title="scripting:commands:ctc:ctctalk">CTCTalk</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctargeted" class="wikilink1" title="scripting:commands:ctc:ctctargeted">CTCTargeted</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctargetingai" class="wikilink2" title="scripting:commands:ctc:ctctargetingai" rel="nofollow">CTCTargetingAI</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctargetingplayer" class="wikilink2" title="scripting:commands:ctc:ctctargetingplayer" rel="nofollow">CTCTargetingPlayer</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctargetingspirit" class="wikilink2" title="scripting:commands:ctc:ctctargetingspirit" rel="nofollow">CTCTargetingSpirit</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctavern" class="wikilink2" title="scripting:commands:ctc:ctctavern" rel="nofollow">CTCTavern</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctavernbar" class="wikilink2" title="scripting:commands:ctc:ctctavernbar" rel="nofollow">CTCTavernBar</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctaverngamecardblackjack" class="wikilink2" title="scripting:commands:ctc:ctctaverngamecardblackjack" rel="nofollow">CTCTavernGameCardBlackjack</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctaverngamecardpairs" class="wikilink2" title="scripting:commands:ctc:ctctaverngamecardpairs" rel="nofollow">CTCTavernGameCardPairs</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctaverngamecardsorting" class="wikilink2" title="scripting:commands:ctc:ctctaverngamecardsorting" rel="nofollow">CTCTavernGameCardSorting</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctaverngamecoingolf" class="wikilink2" title="scripting:commands:ctc:ctctaverngamecoingolf" rel="nofollow">CTCTavernGameCoinGolf</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctaverngamemaster" class="wikilink2" title="scripting:commands:ctc:ctctaverngamemaster" rel="nofollow">CTCTavernGameMaster</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctaverngameshovehapenny" class="wikilink2" title="scripting:commands:ctc:ctctaverngameshovehapenny" rel="nofollow">CTCTavernGameShoveHaPenny</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctaverngamespottheaddition" class="wikilink2" title="scripting:commands:ctc:ctctaverngamespottheaddition" rel="nofollow">CTCTavernGameSpotTheAddition</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctavernjug" class="wikilink2" title="scripting:commands:ctc:ctctavernjug" rel="nofollow">CTCTavernJug</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctaverntable" class="wikilink2" title="scripting:commands:ctc:ctctaverntable" rel="nofollow">CTCTavernTable</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctaverntankard" class="wikilink2" title="scripting:commands:ctc:ctctaverntankard" rel="nofollow">CTCTavernTankard</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcteleporter" class="wikilink1" title="scripting:commands:ctc:ctcteleporter">CTCTeleporter</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctexturedecal" class="wikilink2" title="scripting:commands:ctc:ctctexturedecal" rel="nofollow">CTCTextureDecal</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcthingowner" class="wikilink2" title="scripting:commands:ctc:ctcthingowner" rel="nofollow">CTCThingOwner</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcthinguiddummyforserialisation" class="wikilink2" title="scripting:commands:ctc:ctcthinguiddummyforserialisation" rel="nofollow">CTCThingUIDDummyForSerialisation</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctrespassable" class="wikilink2" title="scripting:commands:ctc:ctctrespassable" rel="nofollow">CTCTrespassable</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctrespasser" class="wikilink2" title="scripting:commands:ctc:ctctrespasser" rel="nofollow">CTCTrespasser</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actctrophy" class="wikilink1" title="scripting:commands:ctc:ctctrophy">CTCTrophy</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcturncoat" class="wikilink2" title="scripting:commands:ctc:ctcturncoat" rel="nofollow">CTCTurncoat</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcundeadsoul" class="wikilink2" title="scripting:commands:ctc:ctcundeadsoul" rel="nofollow">CTCUndeadSoul</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcvillage" class="wikilink1" title="scripting:commands:ctc:ctcvillage">CTCVillage</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcvillagemember" class="wikilink1" title="scripting:commands:ctc:ctcvillagemember">CTCVillageMember</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcvolumecontainmenttracker" class="wikilink2" title="scripting:commands:ctc:ctcvolumecontainmenttracker" rel="nofollow">CTCVolumeContainmentTracker</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcvolumecontainmenttrackerdef" class="wikilink2" title="scripting:commands:ctc:ctcvolumecontainmenttrackerdef" rel="nofollow">CTCVolumeContainmentTrackerDef</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcwallmount" class="wikilink1" title="scripting:commands:ctc:ctcwallmount">CTCWallMount</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcwaterwader" class="wikilink2" title="scripting:commands:ctc:ctcwaterwader" rel="nofollow">CTCWaterWader</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcweapon" class="wikilink2" title="scripting:commands:ctc:ctcweapon" rel="nofollow">CTCWeapon</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcweapontrail" class="wikilink2" title="scripting:commands:ctc:ctcweapontrail" rel="nofollow">CTCWeaponTrail</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcweathervane" class="wikilink2" title="scripting:commands:ctc:ctcweathervane" rel="nofollow">CTCWeatherVane</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcwife" class="wikilink1" title="scripting:commands:ctc:ctcwife">CTCWife</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcwillresponse" class="wikilink2" title="scripting:commands:ctc:ctcwillresponse" rel="nofollow">CTCWillResponse</a> <br/>
+
+Start<a href="/wiki/doku.php?id=scripting%3Acommands%3Actc%3Actcwound" class="wikilink1" title="scripting:commands:ctc:ctcwound">CTCWound</a> <br/>
+
+</p>
+
+<p>
+<strong>EndThing;</strong> <em>end of definition</em> <br/>
+
+<strong>XXXSectionEnd;</strong> <em>end of quest section</em> <br/>
+
+</p>
+
+</div>
+
+                    <!-- wikipage stop -->
+                                    </div>
+
+                <div class="docInfo"><bdi>scripting/map_scripting_101.txt</bdi> · Last modified: 2006/08/17 04:43 (external edit)</div>
+
+                            </div></div><!-- /content -->
+
+            <hr class="a11y" />
+
+            <!-- PAGE ACTIONS -->
+            <div id="dokuwiki__pagetools">
+                <h3 class="a11y">Page Tools</h3>
+                <div class="tools">
+                    <ul>
+                        <li><a href="/wiki/doku.php?do=edit&amp;id=scripting%3Amap_scripting_101"  class="action source" accesskey="v" rel="nofollow" title="Show pagesource [V]"><span>Show pagesource</span></a></li><li><a href="/wiki/doku.php?do=revisions&amp;id=scripting%3Amap_scripting_101"  class="action revs" accesskey="o" rel="nofollow" title="Old revisions [O]"><span>Old revisions</span></a></li><li><a href="/wiki/doku.php?do=backlink&amp;id=scripting%3Amap_scripting_101"  class="action backlink" rel="nofollow" title="Backlinks"><span>Backlinks</span></a></li><li><a href="#dokuwiki__top"  class="action top" accesskey="t" rel="nofollow" title="Back to top [T]"><span>Back to top</span></a></li>                    </ul>
+                </div>
+            </div>
+        </div><!-- /wrapper -->
+
+        
+<!-- ********** FOOTER ********** -->
+<div id="dokuwiki__footer"><div class="pad">
+    <div class="license">Except where otherwise noted, content on this wiki is licensed under the following license: <bdi><a href="http://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license" class="urlextern">CC Attribution-Noncommercial-Share Alike 4.0 International</a></bdi></div>
+    <div class="buttons">
+        <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license"><img src="https://assets.fabletlcmod.com/wiki/lib/images/license/button/cc-by-nc-sa.png" alt="CC Attribution-Noncommercial-Share Alike 4.0 International" /></a>        <a href="http://www.dokuwiki.org/donate" title="Donate" ><img
+            src="https://assets.fabletlcmod.com/wiki/lib/tpl/dokuwiki/images/button-donate.gif" width="80" height="15" alt="Donate" /></a>
+        <a href="http://php.net" title="Powered by PHP" ><img
+            src="https://assets.fabletlcmod.com/wiki/lib/tpl/dokuwiki/images/button-php.gif" width="80" height="15" alt="Powered by PHP" /></a>
+        <a href="http://validator.w3.org/check/referer" title="Valid HTML5" ><img
+            src="https://assets.fabletlcmod.com/wiki/lib/tpl/dokuwiki/images/button-html5.png" width="80" height="15" alt="Valid HTML5" /></a>
+        <a href="http://jigsaw.w3.org/css-validator/check/referer?profile=css3" title="Valid CSS" ><img
+            src="https://assets.fabletlcmod.com/wiki/lib/tpl/dokuwiki/images/button-css.png" width="80" height="15" alt="Valid CSS" /></a>
+        <a href="http://dokuwiki.org/" title="Driven by DokuWiki" ><img
+            src="https://assets.fabletlcmod.com/wiki/lib/tpl/dokuwiki/images/button-dw.png" width="80" height="15" alt="Driven by DokuWiki" /></a>
+    </div>
+</div></div><!-- /footer -->
+
+    </div></div><!-- /site -->
+
+    <div class="no"><img src="/wiki/lib/exe/indexer.php?1788669747=&amp;id=scripting%3Amap_scripting_101" width="2" height="1" alt="" /></div>
+    <div id="screen__mode" class="no"></div></body>
+</html>

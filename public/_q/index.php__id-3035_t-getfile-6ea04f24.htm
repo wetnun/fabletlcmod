@@ -1,0 +1,448 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<!-- saved from url=(0041)http://fable.pe-ell.net/teleporttool.html -->
+<HTML><HEAD><TITLE>Fable Teleporter Coordinate Calculator</TITLE>
+<META http-equiv=Content-Type content="text/html; charset=windows-1252">
+<STYLE>BODY {
+	FONT-SIZE: 10pt; FONT-FAMILY: helvetica,arial
+}
+INPUT {
+	FONT-SIZE: 10pt; FONT-FAMILY: helvetica,arial
+}
+DIV {
+	FONT-SIZE: 10pt; FONT-FAMILY: helvetica,arial
+}
+#results {
+	BORDER-RIGHT: #000000 1px solid; BORDER-TOP: #000000 1px solid; BORDER-LEFT: #000000 1px solid; BORDER-BOTTOM: #000000 1px solid
+}
+</STYLE>
+
+<SCRIPT language=JavaScript1.2>
+/*
+
+wldinfo[] = new Array(wld x position,wld y position,filename,scriptname,holysite array);
+
+holysite array = new Array(x,y,'HOLY_SITE_PLAYER_START')
+
+new Array(,,'HOLY_SITE_PLAYER_START')
+
+*/
+
+var wldinfo = new Array();
+wldinfo[0] = new Array(3232,3488,'LookoutPoint.lev','LookoutPoint',new Array(new Array(102.886963,74.126953,"HOLY_SITE_PLAYER_START"),new Array(102.78125,74.156006,"HOLY_SITE_PLAYER_START"),new Array(52.688477,69.597412,"HOLY_SITE_PLAYER_START"),new Array(44.759766,80.547852,"REGION_ENTRANCE_POINT"),new Array(70.559082,43.062012,"REGION_ENTRANCE_POINT"),new Array(103.367676,74.50708,"REGION_ENTRANCE_POINT")));
+wldinfo[1] = new Array(3104,3520,'PicnicArea.lev','PicnicArea',new Array(new Array(78.051025,49.77832,"HOLY_SITE_PLAYER_START"),new Array(79.612305,55.619385,"REGION_ENTRANCE_POINT")));
+wldinfo[2] = new Array(3104,4000,'BowerstoneSlumsWarehouses.lev','BowerstoneSlums',new Array(new Array(104.17749,82.602295,"HOLY_SITE_PLAYER_START"),new Array(53.288818,84.15332,"HOLY_SITE_PLAYER_START"),new Array(104.173584,82.528809,"REGION_ENTRANCE_POINT")));
+wldinfo[3] = new Array(3232,3616,'BowerstoneBridge.lev','BowerstoneBridge',new Array(new Array(78.927734,81.643311,"HOLY_SITE_PLAYER_START"),new Array(79.015381,81.521973,"REGION_ENTRANCE_POINT")));
+wldinfo[4] = new Array(3264,3296,'Greatwood_1.lev','Greatwood_1',new Array(new Array(26.59082,148.659912,"HOLY_SITE_PLAYER_START"),new Array(27.004639,148.435059,"REGION_ENTRANCE_POINT"),new Array(37.110352,38.914551,"REGION_ENTRANCE_POINT")));
+wldinfo[5] = new Array(3168,3296,'Greatwood_2.lev','Greatwood_2',new Array(new Array(78.286865,101.047852,"REGION_ENTRANCE_POINT"),new Array(44.201904,80.212646,"REGION_ENTRANCE_POINT")));
+wldinfo[6] = new Array(3008,3200,'Greatwood_3.lev','Greatwood_3',new Array(new Array(106.471191,55.96167,"HOLY_SITE_PLAYER_START"),new Array(61.929688,84.523438,"HOLY_SITE_PLAYER_START"),new Array(117.584717,137.760742,"REGION_ENTRANCE_POINT"),new Array(22.46875,36.40625,"REGION_ENTRANCE_POINT"),new Array(108.368896,55.414307,"REGION_ENTRANCE_POINT")));
+wldinfo[7] = new Array(3008,3104,'Greatwood_4.lev','Greatwood_4',new Array(new Array(22.519775,60.30249,"HOLY_SITE_PLAYER_START"),new Array(22.450439,62.008789,"REGION_ENTRANCE_POINT")));
+wldinfo[8] = new Array(3200,3168,'OrchardFarm.lev','OrchardFarm',new Array(new Array(82.386719,75.134521,"HOLY_SITE_PLAYER_START")));
+wldinfo[9] = new Array(3296,3168,'OrchardFarmEast.lev','OrchardFarmEast',new Array(new Array(4.636963,118.675293,"HOLY_SITE_PLAYER_START"),new Array(4.968018,120.129639,"REGION_ENTRANCE_POINT")));
+wldinfo[10] = new Array(3008,2944,'GreatwoodTeleport.lev','GreatwoodTeleport',new Array(new Array(97.28418,14.675293,"HOLY_SITE_PLAYER_START"),new Array(106.436279,54.596924,"HOLY_SITE_PLAYER_START"),new Array(106.786133,56.112305,"REGION_ENTRANCE_POINT"),new Array(24.324219,37.686279,"REGION_ENTRANCE_POINT"),new Array(15.487305,9.093506,"REGION_ENTRANCE_POINT")));
+wldinfo[11] = new Array(2880,2944,'GrannysHouse.lev','GrannysHouse',new Array(new Array(53.39917,27.056396,"HOLY_SITE_PLAYER_START"),new Array(16.35498,13.656494,"REGION_ENTRANCE_POINT"),new Array(61.516846,29.046631,"REGION_ENTRANCE_POINT")));
+wldinfo[12] = new Array(3008,2880,'GreatwoodHobbeCave.lev','GreatwoodHobbeCave',new Array(new Array(29.378174,52.890381,"REGION_ENTRANCE_POINT"),new Array(16.916504,31.796875,"REGION_ENTRANCE_POINT"),new Array(42.986572,29.726807,"REGION_ENTRANCE_POINT"),new Array(42.86084,47.795166,"REGION_ENTRANCE_POINT")));
+wldinfo[13] = new Array(1824,2048,'BanditCampMain.lev','BanditCampMain',new Array(new Array(120.736816,61.721436,"HOLY_SITE_PLAYER_START"),new Array(61.559814,75.425049,"HOLY_SITE_PLAYER_START"),new Array(121.612793,60.544189,"REGION_ENTRANCE_POINT"),new Array(37.88916,65.48999,"REGION_ENTRANCE_POINT")));
+wldinfo[14] = new Array(1664,2048,'BanditCampResidential.lev','BanditCampResidential',new Array(new Array(110.733276,65.654541,"HOLY_SITE_PLAYER_START"),new Array(112.084595,64.843262,"REGION_ENTRANCE_POINT"),new Array(39.511597,64.248535,"REGION_ENTRANCE_POINT")));
+wldinfo[15] = new Array(1536,2048,'BanditCampBoss.lev','BanditCampBoss',new Array(new Array(95.540649,64.279541,"HOLY_SITE_PLAYER_START"),new Array(97.59729,64.132813,"REGION_ENTRANCE_POINT")));
+wldinfo[16] = new Array(2048,2048,'BanditCampPath_1.lev','BanditCampPath_1',new Array(new Array(239.762939,24.221191,"HOLY_SITE_PLAYER_START"),new Array(19.130615,20.5625,"REGION_ENTRANCE_POINT"),new Array(17.744141,46.881348,"REGION_ENTRANCE_POINT"),new Array(239.757813,24.459717,"REGION_ENTRANCE_POINT")));
+wldinfo[17] = new Array(3008,2688,'Darkwood.lev','Darkwood',new Array(new Array(21.165527,51.617188,"HOLY_SITE_PLAYER_START"),new Array(18.081543,57.908203,"REGION_ENTRANCE_POINT"),new Array(86.746582,19.062256,"REGION_ENTRANCE_POINT")));
+wldinfo[18] = new Array(3104,4672,'ExecutionTree.lev','HeroDualArea',new Array(new Array(34.828125,51.894531,"HOLY_SITE_PLAYER_START"),new Array(56.779053,83.272949,"HOLY_SITE_PLAYER_START"),new Array(57.06958,82.952637,"HOLY_SITE_PLAYER_START"),new Array(56.892334,82.947754,"REGION_ENTRANCE_POINT"),new Array(42.071045,48.552734,"REGION_ENTRANCE_POINT"),new Array(30.304932,123.336426,"REGION_ENTRANCE_POINT"),new Array(21.182373,58.535156,"REGION_ENTRANCE_POINT")));
+wldinfo[19] = new Array(2880,4832,'Graveyard_1.lev','Graveyard_1',new Array(new Array(193.823975,86.538086,"REGION_ENTRANCE_POINT")));
+wldinfo[20] = new Array(3008,5152,'GraveyardCircle.lev','Graveyard_2',new Array(new Array(51.36499,27.524414,"HOLY_SITE_PLAYER_START"),new Array(52.439941,15.472656,"REGION_ENTRANCE_POINT"),new Array(28.32666,69.434082,"REGION_ENTRANCE_POINT")));
+wldinfo[21] = new Array(3200,6016,'KrakenChamber.lev','KrakenChamber',new Array(new Array(57.755127,13.717773,"HOLY_SITE_PLAYER_START"),new Array(55.682617,12.654297,"REGION_ENTRANCE_POINT"),new Array(73.128906,104.937988,"REGION_ENTRANCE_POINT")));
+wldinfo[22] = new Array(3904,6176,'PrisonCells_1.lev','PrisonCells_1',new Array(new Array(55.127441,48.103027,"HOLY_SITE_PLAYER_START"),new Array(21.598145,42.770996,"HOLY_SITE_PLAYER_START"),new Array(26.623535,14.391113,"REGION_ENTRANCE_POINT")));
+wldinfo[23] = new Array(3680,6016,'PrisonSecretPassage.lev','PrisonSecretPassage',new Array(new Array(15.810547,44.95459,"HOLY_SITE_PLAYER_START"),new Array(39.551025,83.975098,"HOLY_SITE_PLAYER_START"),new Array(56.831543,105.290039,"HOLY_SITE_PLAYER_START"),new Array(13.356934,44.849609,"REGION_ENTRANCE_POINT"),new Array(105.983398,115.84082,"REGION_ENTRANCE_POINT")));
+wldinfo[24] = new Array(4000,6176,'PrisonCells_2.lev','PrisonCells_2',new Array(new Array(33.62207,14.94043,"REGION_ENTRANCE_POINT")));
+wldinfo[25] = new Array(2208,3200,'KnotholeGlade.lev','KnotholeGlade',new Array(new Array(87.332031,70.405029,"HOLY_SITE_PLAYER_START"),new Array(88.088623,70.36792,"REGION_ENTRANCE_POINT"),new Array(5.903076,28.487549,"REGION_ENTRANCE_POINT")));
+wldinfo[26] = new Array(2272,4000,'Arena.lev','Arena',new Array(new Array(33.533203,53.630127,"HOLY_SITE_PLAYER_START"),new Array(32.115234,52.263672,"REGION_ENTRANCE_POINT")));
+wldinfo[27] = new Array(1760,3328,'Witchwood.lev','Witchwood',new Array(new Array(25.276611,22.939453,"HOLY_SITE_PLAYER_START"),new Array(38.013184,21.466064,"HOLY_SITE_PLAYER_START")));
+wldinfo[28] = new Array(1760,3392,'Witchwood_2.lev','Witchwood_2',new Array(new Array(83.552856,75.326904,"HOLY_SITE_PLAYER_START"),new Array(86.697998,75.435059,"HOLY_SITE_PLAYER_START"),new Array(88.493408,76.165039,"REGION_ENTRANCE_POINT")));
+wldinfo[29] = new Array(2272,3872,'ArenaCells.lev','ArenaCells',new Array(new Array(17.598145,70.236816,"HOLY_SITE_PLAYER_START"),new Array(17.571289,13.537598,"HOLY_SITE_PLAYER_START"),new Array(16.253418,55.044922,"REGION_ENTRANCE_POINT"),new Array(17.659912,69.890381,"REGION_ENTRANCE_POINT"),new Array(19.012939,54.968018,"REGION_ENTRANCE_POINT"),new Array(17.555908,13.626221,"REGION_ENTRANCE_POINT")));
+wldinfo[30] = new Array(768,4096,'HookCoast.lev','HookCoast',new Array(new Array(140.715942,148.763672,"HOLY_SITE_PLAYER_START")));
+wldinfo[31] = new Array(3104,4832,'GraveyardEntrance.lev','Graveyard',new Array(new Array(25.676025,22.452148,"HOLY_SITE_PLAYER_START"),new Array(27.536377,23.935547,"REGION_ENTRANCE_POINT")));
+wldinfo[32] = new Array(2784,4320,'HeroDualAreaCave.lev','HeroDualAreaCave',new Array(new Array(33.049072,34.119141,"REGION_ENTRANCE_POINT")));
+wldinfo[33] = new Array(3168,2432,'DarkwoodChapel.lev','DarkwoodChapel',new Array(new Array(7.852539,17.263184,"HOLY_SITE_PLAYER_START"),new Array(8.124756,17.409424,"REGION_ENTRANCE_POINT")));
+wldinfo[34] = new Array(3104,2560,'Darkwood_3.lev','Darkwood_3',new Array(new Array(46.460205,31.003418,"REGION_ENTRANCE_POINT"),new Array(33.397461,55.737061,"REGION_ENTRANCE_POINT")));
+wldinfo[35] = new Array(3040,2560,'Darkwood_4.lev','Darkwood_4',new Array(new Array(36.773682,30.101807,"HOLY_SITE_PLAYER_START"),new Array(9.662598,43.990479,"REGION_ENTRANCE_POINT")));
+wldinfo[36] = new Array(2912,2528,'Darkwood_5.lev','Darkwood_5',new Array(new Array(47.761719,50.596191,"REGION_ENTRANCE_POINT")));
+wldinfo[37] = new Array(2912,2464,'Darkwood_6.lev','Darkwood_6',new Array(new Array(53.121826,18.825439,"REGION_ENTRANCE_POINT")));
+wldinfo[38] = new Array(3040,2432,'Darkwood_7.lev','Darkwood_7',new Array(new Array(28.460205,42.098145,"HOLY_SITE_PLAYER_START"),new Array(16.081055,10.104736,"REGION_ENTRANCE_POINT"),new Array(8.429688,47.063721,"REGION_ENTRANCE_POINT"),new Array(55.488037,14.674805,"REGION_ENTRANCE_POINT")));
+wldinfo[39] = new Array(2912,2336,'Darkwood_8.lev','Darkwood_8',new Array(new Array(78.684082,68.219971,"HOLY_SITE_PLAYER_START"),new Array(87.43042,83.269775,"REGION_ENTRANCE_POINT")));
+wldinfo[40] = new Array(2848,2336,'Darkwood_9.lev','Darkwood_9',new Array(new Array(14.289551,48.402588,"REGION_ENTRANCE_POINT")));
+wldinfo[41] = new Array(2688,2368,'Darkwood_10.lev','Darkwood_10',new Array(new Array(84.558838,52.221191,"REGION_ENTRANCE_POINT")));
+wldinfo[42] = new Array(2688,2304,'Darkwood_11.lev','Darkwood_11',new Array(new Array(16.092529,42.071045,"REGION_ENTRANCE_POINT")));
+wldinfo[43] = new Array(2592,2112,'BarrowFields.lev','BarrowFields',new Array(new Array(78.086914,117.731445,"HOLY_SITE_PLAYER_START"),new Array(97.335205,25.396729,"REGION_ENTRANCE_POINT"),new Array(78.361572,118.978516,"REGION_ENTRANCE_POINT"),new Array(8.371582,89.382813,"REGION_ENTRANCE_POINT"),new Array(116.477295,77.932861,"REGION_ENTRANCE_POINT")));
+wldinfo[44] = new Array(1920,3424,'Witchwood_3.lev','Witchwood_3',new Array(new Array(9.113159,18.123047,"HOLY_SITE_PLAYER_START"),new Array(10.078735,18.637695,"REGION_ENTRANCE_POINT"),new Array(34.469238,30.358643,"REGION_ENTRANCE_POINT")));
+wldinfo[45] = new Array(1952,3488,'Witchwood_4.lev','Witchwood_4',new Array(new Array(67.128662,8.925781,"REGION_ENTRANCE_POINT")));
+wldinfo[46] = new Array(2016,3360,'Witchwood_5.lev','Witchwood_5',new Array(new Array(53.961914,52.244629,"HOLY_SITE_PLAYER_START"),new Array(33.958008,86.327393,"HOLY_SITE_PLAYER_START"),new Array(34.937012,86.174316,"REGION_ENTRANCE_POINT"),new Array(56.385742,51.454834,"REGION_ENTRANCE_POINT")));
+wldinfo[47] = new Array(2144,3360,'Witchwood_6.lev','Witchwood_6',new Array(new Array(7.250732,44.110107,"HOLY_SITE_PLAYER_START"),new Array(6.467529,44.24292,"REGION_ENTRANCE_POINT")));
+wldinfo[48] = new Array(2208,3328,'Witchwood_7.lev','Witchwood_7',new Array(new Array(73.201172,10.006104,"HOLY_SITE_PLAYER_START"),new Array(74.821533,8.045654,"REGION_ENTRANCE_POINT")));
+wldinfo[49] = new Array(4640,4256,'FrescoDome.lev','FrescoDome',new Array(new Array(46.038086,21.005859,"HOLY_SITE_PLAYER_START"),new Array(46.039063,21.237793,"REGION_ENTRANCE_POINT")));
+wldinfo[50] = new Array(2240,3424,'Witchwood_9.lev','Witchwood_9',new Array(new Array(25.462402,37.737793,"REGION_ENTRANCE_POINT")));
+wldinfo[51] = new Array(1920,3296,'WitchwoodCavern.lev','WitchwoodCavern',new Array(new Array(24.786377,53.364746,"HOLY_SITE_PLAYER_START"),new Array(24.760742,53.335205,"REGION_ENTRANCE_POINT")));
+wldinfo[52] = new Array(2816,2112,'HauntedHouse.lev','HauntedHouse',new Array(new Array(11.318115,85.700928,"HOLY_SITE_PLAYER_START"),new Array(86.122803,96.544189,"REGION_ENTRANCE_POINT"),new Array(12.271973,86.415527,"REGION_ENTRANCE_POINT"),new Array(46.529785,40.841064,"REGION_ENTRANCE_POINT")));
+wldinfo[53] = new Array(4096,6176,'PrisonCells_3.lev','PrisonCells_3',new Array(new Array(31.03418,15.53125,"REGION_ENTRANCE_POINT")));
+wldinfo[54] = new Array(3904,5952,'PrisonCourtyard.lev','PrisonCourtyard',new Array(new Array(91.11499,39.72998,"HOLY_SITE_PLAYER_START"),new Array(94.074463,43.522949,"REGION_ENTRANCE_POINT"),new Array(101.267334,71.038574,"REGION_ENTRANCE_POINT"),new Array(137.369141,44.487305,"REGION_ENTRANCE_POINT"),new Array(93.029541,63.114258,"REGION_ENTRANCE_POINT"),new Array(118.791748,71.608398,"REGION_ENTRANCE_POINT"),new Array(110.17627,71.552246,"REGION_ENTRANCE_POINT"),new Array(85.345703,57.064941,"REGION_ENTRANCE_POINT")));
+wldinfo[55] = new Array(2176,3040,'KnotholeGladeMainTown.lev','KnotholeGladeMainTown',new Array());
+wldinfo[56] = new Array(2272,1984,'BanditCampPathEntrance.lev','BanditCampPathEntrance',new Array(new Array(83.941406,41.9198,"HOLY_SITE_PLAYER_START"),new Array(15.819336,49.640259,"REGION_ENTRANCE_POINT"),new Array(84.138184,43.390259,"REGION_ENTRANCE_POINT")));
+wldinfo[57] = new Array(3104,3392,'Fisherman.lev','Fisherman',new Array(new Array(50.497314,26.17041,"HOLY_SITE_PLAYER_START"),new Array(50.834473,25.428955,"REGION_ENTRANCE_POINT")));
+wldinfo[58] = new Array(2240,3712,'ArenaHallOfHeroes.lev','ArenaHallOfHeroes',new Array(new Array(18.804199,18.56665,"HOLY_SITE_PLAYER_START"),new Array(18.26709,19.124023,"REGION_ENTRANCE_POINT"),new Array(68.210938,69.820557,"REGION_ENTRANCE_POINT")));
+wldinfo[59] = new Array(2240,3552,'ArenaExterior.lev','ArenaExterior',new Array(new Array(15.726807,14.602295,"HOLY_SITE_PLAYER_START"),new Array(52.344238,88.53125,"HOLY_SITE_PLAYER_START"),new Array(16.359619,15.255859,"REGION_ENTRANCE_POINT"),new Array(52.609375,89.224121,"REGION_ENTRANCE_POINT")));
+wldinfo[60] = new Array(3008,4960,'GraveyardPath.lev','GraveyardPath',new Array(new Array(75.005859,22.207031,"HOLY_SITE_PLAYER_START"),new Array(74.95874,22.330566,"REGION_ENTRANCE_POINT"),new Array(52.277588,157.995117,"REGION_ENTRANCE_POINT")));
+wldinfo[61] = new Array(3072,2880,'TeleporterGreatwood.lev','TeleporterGreatwood',new Array());
+wldinfo[62] = new Array(2976,2944,'Filler01.lev','Filler01',new Array());
+wldinfo[63] = new Array(3232,4160,'BowerstonePosh.lev','BowerstonePosh',new Array(new Array(28.863525,101.218262,"HOLY_SITE_PLAYER_START"),new Array(51.312988,42.70166,"HOLY_SITE_PLAYER_START"),new Array(51.391846,41.066895,"REGION_ENTRANCE_POINT"),new Array(28.375488,121.842285,"REGION_ENTRANCE_POINT"),new Array(94.534912,135.486328,"REGION_ENTRANCE_POINT")));
+wldinfo[64] = new Array(3072,3040,'GreatwoodBanditToll.lev','GreatwoodBanditToll',new Array());
+wldinfo[65] = new Array(3360,6016,'GraveyardSecretPassage_1.lev','GraveyardSecretPassage_1',new Array());
+wldinfo[66] = new Array(4160,6080,'PrisonBarracks.lev','PrisonBarracks',new Array(new Array(17.053711,22.674316,"REGION_ENTRANCE_POINT")));
+wldinfo[67] = new Array(3840,6080,'PrisonOffice.lev','PrisonOffice',new Array(new Array(14.597412,18.828125,"REGION_ENTRANCE_POINT")));
+wldinfo[68] = new Array(3840,5984,'PrisonTortureChamber.lev','PrisonTortureChamber',new Array(new Array(18.866211,8.273438,"HOLY_SITE_PLAYER_START"),new Array(18.620605,10.375,"REGION_ENTRANCE_POINT"),new Array(18.252197,17.862793,"REGION_ENTRANCE_POINT")));
+wldinfo[69] = new Array(4576,3552,'HeroGuildComplexInside.lev','HeroGuildComplex',new Array(new Array(56.655762,124.332031,"HOLY_SITE_PLAYER_START"),new Array(66.540039,124.152832,"HOLY_SITE_PLAYER_START"),new Array(215.209473,124.505615,"HOLY_SITE_PLAYER_START"),new Array(57.617188,125.94751,"HOLY_SITE_PLAYER_START"),new Array(160.038574,15.172852,"REGION_ENTRANCE_POINT"),new Array(56.64502,124.317627,"REGION_ENTRANCE_POINT"),new Array(97.035156,150.036865,"REGION_ENTRANCE_POINT"),new Array(222.153809,122.464111,"REGION_ENTRANCE_POINT")));
+wldinfo[70] = new Array(3008,2144,'HauntedHouseCellar.lev','HauntedHouseCellar',new Array(new Array(13.083984,27.452393,"HOLY_SITE_PLAYER_START"),new Array(12.745361,26.087891,"HOLY_SITE_PLAYER_START"),new Array(13.470947,15.381592,"REGION_ENTRANCE_POINT")));
+wldinfo[71] = new Array(3808,4096,'MayorsHouseHallway.lev','MayorsHouseHallway',new Array(new Array(13.489014,15.845703,"HOLY_SITE_PLAYER_START"),new Array(68.052002,15.994141,"REGION_ENTRANCE_POINT"),new Array(14.039795,15.864746,"REGION_ENTRANCE_POINT")));
+wldinfo[72] = new Array(3904,4096,'MayorsHouseBedroom.lev','MayorsHouseBedroom',new Array(new Array(7.42627,15.510742,"HOLY_SITE_PLAYER_START"),new Array(6.888184,15.542969,"REGION_ENTRANCE_POINT")));
+wldinfo[73] = new Array(2816,4256,'BowerstoneTavernCellar.lev','BowerstoneTavernCellar',new Array(new Array(19.913818,18.0,"HOLY_SITE_PLAYER_START"),new Array(20.309814,17.939453,"REGION_ENTRANCE_POINT")));
+wldinfo[74] = new Array(3520,6016,'PrisonSecretPassageExterior.lev','PrisonSecretPassageExterior',new Array(new Array(18.046387,42.796875,"HOLY_SITE_PLAYER_START"),new Array(36.521973,56.687988,"HOLY_SITE_PLAYER_START"),new Array(112.232178,29.57373,"REGION_ENTRANCE_POINT"),new Array(18.132568,42.772949,"REGION_ENTRANCE_POINT")));
+wldinfo[75] = new Array(3200,4320,'BowerstoneJail.lev','BowerstoneJail',new Array(new Array(64.420654,49.626465,"HOLY_SITE_PLAYER_START"),new Array(53.561279,140.566406,"REGION_ENTRANCE_POINT"),new Array(64.042969,45.395996,"REGION_ENTRANCE_POINT")));
+wldinfo[76] = new Array(3168,4480,'DesertedFarm.lev','DesertedFarm',new Array(new Array(84.451416,13.968262,"HOLY_SITE_PLAYER_START"),new Array(75.027344,113.332031,"REGION_ENTRANCE_POINT"),new Array(85.106689,14.280273,"REGION_ENTRANCE_POINT")));
+wldinfo[77] = new Array(3168,4672,'GibbetWoods.lev','GibbetWoods',new Array(new Array(70.712402,18.974121,"HOLY_SITE_PLAYER_START"),new Array(43.257813,66.726563,"HOLY_SITE_PLAYER_START"),new Array(23.397461,67.937012,"REGION_ENTRANCE_POINT"),new Array(70.375977,19.808594,"REGION_ENTRANCE_POINT"),new Array(49.671875,31.867676,"REGION_ENTRANCE_POINT"),new Array(85.73584,82.992676,"REGION_ENTRANCE_POINT")));
+wldinfo[78] = new Array(3424,5216,'PrisonIsland.lev','PrisonIsland',new Array());
+wldinfo[79] = new Array(2912,4928,'GraveyardFiller02.lev','GraveyardFiller02',new Array());
+wldinfo[80] = new Array(3424,5088,'PrisonPath.lev','PrisonPath',new Array(new Array(11.023682,62.214355,"HOLY_SITE_PLAYER_START"),new Array(4.613281,37.380371,"REGION_ENTRANCE_POINT")));
+wldinfo[81] = new Array(3104,3616,'PicnicArea_Filler_02.lev','PicnicArea_Filler_02',new Array());
+wldinfo[82] = new Array(4608,4096,'FrescoCaves.lev','FrescoCaves',new Array(new Array(95.816406,78.408691,"REGION_ENTRANCE_POINT"),new Array(95.82373,61.947266,"REGION_ENTRANCE_POINT")));
+wldinfo[83] = new Array(4832,3648,'GuildWoods.lev','GuildWoods',new Array(new Array(7.043945,41.159668,"HOLY_SITE_PLAYER_START"),new Array(7.102539,41.149902,"REGION_ENTRANCE_POINT")));
+wldinfo[84] = new Array(2944,3392,'PicnicArea_Filler_01.lev','PicnicArea_Filler_01',new Array());
+wldinfo[85] = new Array(3360,3456,'GuildExterior.lev','GuildExterior',new Array(new Array(19.023682,120.787354,"REGION_ENTRANCE_POINT")));
+wldinfo[86] = new Array(5120,3040,'HobbeCaveEntranceTunnel.lev','HobbeCaveEntranceTunnel',new Array(new Array(79.554199,48.447021,"HOLY_SITE_PLAYER_START"),new Array(16.022461,29.659424,"REGION_ENTRANCE_POINT"),new Array(43.402832,25.588623,"REGION_ENTRANCE_POINT"),new Array(40.49707,53.231934,"REGION_ENTRANCE_POINT"),new Array(79.348633,48.505371,"REGION_ENTRANCE_POINT")));
+wldinfo[87] = new Array(5120,2976,'HobbeCaveLarder.lev','HobbeCaveLarder',new Array(new Array(16.01123,26.237061,"REGION_ENTRANCE_POINT")));
+wldinfo[88] = new Array(5152,3136,'HobbeCaveSideRoom.lev','HobbeCaveSideRoom',new Array(new Array(28.535645,5.392578,"REGION_ENTRANCE_POINT")));
+wldinfo[89] = new Array(5056,3040,'HobbeCaveMainChamber.lev','HobbeCaveMainChamber',new Array(new Array(2.987305,15.574951,"REGION_ENTRANCE_POINT"),new Array(21.996094,13.368652,"REGION_ENTRANCE_POINT")));
+wldinfo[90] = new Array(4960,3040,'HobbeCaveNymphChamber.lev','HobbeCaveNymphChamber',new Array(new Array(21.80127,52.187988,"REGION_ENTRANCE_POINT"),new Array(45.026855,20.448242,"REGION_ENTRANCE_POINT")));
+wldinfo[91] = new Array(3168,3168,'OrchardFarmFiller_01.lev','OrchardFarmFiller_01',new Array(new Array(29.891602,38.091064,"HOLY_SITE_PLAYER_START"),new Array(31.787842,38.453613,"HOLY_SITE_PLAYER_START"),new Array(29.292236,39.0354,"REGION_ENTRANCE_POINT")));
+wldinfo[92] = new Array(3008,3360,'GreatwoodLakeFiller_01.lev','GreatwoodLakeFiller_01',new Array());
+wldinfo[93] = new Array(3008,3040,'BanditTollFiller_01.lev','BanditTollFiller_01',new Array());
+wldinfo[94] = new Array(3104,3488,'PicnicArea_Filler_03.lev','PicnicArea_Filler_03',new Array());
+wldinfo[95] = new Array(2944,3008,'Filler_GrannysHouse_01.lev','Filler_GrannysHouse_01',new Array());
+wldinfo[96] = new Array(2944,2880,'Filler_GrannysHouse_02.lev','Filler_GrannysHouse_02',new Array());
+wldinfo[97] = new Array(2368,1856,'OakVale_Filler_01.lev','OakVale_Filler_01',new Array());
+wldinfo[98] = new Array(2464,2080,'OakVale_Filler_02.lev','OakVale_Filler_02',new Array());
+wldinfo[99] = new Array(2592,1856,'OakVale_Filler_03.lev','OakVale_Filler_03',new Array());
+wldinfo[100] = new Array(2272,1856,'OakVale_Sea_01.lev','OakVale_Sea_01',new Array());
+wldinfo[101] = new Array(2272,1760,'OakVale_Sea_02.lev','OakVale_Sea_02',new Array());
+wldinfo[102] = new Array(2400,1760,'OakVale_Sea_03.lev','OakVale_Sea_03',new Array());
+wldinfo[103] = new Array(2528,1760,'OakVale_Sea_04.lev','OakVale_Sea_04',new Array());
+wldinfo[104] = new Array(2688,1856,'OakVale_Sea_05.lev','OakVale_Sea_05',new Array());
+wldinfo[105] = new Array(2688,1984,'OakVale_Sea_06.lev','OakVale_Sea_06',new Array());
+wldinfo[106] = new Array(2176,1856,'BanditCampPath_Filler_01.lev','BanditCampPath_Filler_01',new Array());
+wldinfo[107] = new Array(2048,1952,'BanditCampPath_Filler_02.lev','BanditCampPath_Filler_02',new Array());
+wldinfo[108] = new Array(1824,1952,'BanditCampPath_Filler_03.lev','BanditCampPath_Filler_03',new Array());
+wldinfo[109] = new Array(2048,2112,'BanditCampPath_Filler_04.lev','BanditCampPath_Filler_04',new Array());
+wldinfo[110] = new Array(2176,2112,'BanditCampPath_Filler_05.lev','BanditCampPath_Filler_05',new Array());
+wldinfo[111] = new Array(2304,2048,'BanditCampPath_Filler_06.lev','BanditCampPath_Filler_06',new Array());
+wldinfo[112] = new Array(2400,2048,'OakVale_Filler_04.lev','OakVale_Filler_04',new Array());
+wldinfo[113] = new Array(2304,2144,'BanditCampPath_Filler_07.lev','BanditCampPath_Filler_07',new Array());
+wldinfo[114] = new Array(2048,2208,'BanditCampPath_Filler_08.lev','BanditCampPath_Filler_08',new Array());
+wldinfo[115] = new Array(1824,2176,'BanditCamp_Filler_01.lev','BanditCamp_Filler_01',new Array());
+wldinfo[116] = new Array(2464,2240,'BarrowFields_Filler_01.lev','BarrowFields_Filler_01',new Array());
+wldinfo[117] = new Array(1664,2176,'BanditCamp_Filler_02.lev','BanditCamp_Filler_02',new Array());
+wldinfo[118] = new Array(1536,2176,'BanditCamp_Filler_03.lev','BanditCamp_Filler_03',new Array());
+wldinfo[119] = new Array(1664,1952,'BanditCamp_Filler_04.lev','BanditCamp_Filler_04',new Array());
+wldinfo[120] = new Array(1472,1952,'BanditCamp_Filler_05.lev','BanditCamp_Filler_05',new Array());
+wldinfo[121] = new Array(1472,2048,'BanditCamp_Filler_06.lev','BanditCamp_Filler_06',new Array());
+wldinfo[122] = new Array(2656,2240,'BarrowFields_Filler_02.lev','BarrowFields_Filler_02',new Array());
+wldinfo[123] = new Array(2592,2240,'BarrowFields_Filler_03.lev','BarrowFields_Filler_03',new Array());
+wldinfo[124] = new Array(2688,2240,'BarrowFields_Filler_04.lev','BarrowFields_Filler_04',new Array());
+wldinfo[125] = new Array(2720,2112,'BarrowFields_Filler_05.lev','BarrowFields_Filler_05',new Array());
+wldinfo[126] = new Array(1984,3360,'Witchwood_Filler_01.lev','Witchwood_Filler_01',new Array());
+wldinfo[127] = new Array(2048,3456,'Witchwood_Leadout_04.lev','Witchwood_Leadout_04',new Array());
+wldinfo[128] = new Array(1920,3392,'Witchwood_Filler_03.lev','Witchwood_Filler_03',new Array());
+wldinfo[129] = new Array(2048,3488,'Witchwood_Filler_04.lev','Witchwood_Filler_04',new Array());
+wldinfo[130] = new Array(1952,3552,'Witchwood_Filler_05.lev','Witchwood_Filler_05',new Array());
+wldinfo[131] = new Array(1984,3328,'Witchwood_Filler_06.lev','Witchwood_Filler_06',new Array());
+wldinfo[132] = new Array(1888,3392,'Witchwood_Leadout_02.lev','Witchwood_Leadout_02',new Array());
+wldinfo[133] = new Array(2112,3392,'Witchwood_Leadout_06.lev','Witchwood_Leadout_06',new Array());
+wldinfo[134] = new Array(2144,3424,'Witchwood_Filler_09.lev','Witchwood_Filler_09',new Array());
+wldinfo[135] = new Array(2144,3328,'Witchwood_Filler_10.lev','Witchwood_Filler_10',new Array());
+wldinfo[136] = new Array(1856,3296,'Witchwood_Filler_11.lev','Witchwood_Filler_11',new Array());
+wldinfo[137] = new Array(1696,3296,'Witchwood_Filler_12.lev','Witchwood_Filler_12',new Array());
+wldinfo[138] = new Array(1760,3296,'Witchwood_Filler_13.lev','Witchwood_Filler_13',new Array());
+wldinfo[139] = new Array(2304,2240,'BanditCampPath_Filler_09.lev','BanditCampPath_Filler_09',new Array());
+wldinfo[140] = new Array(1696,3488,'Witchwood_Filler_14.lev','Witchwood_Filler_14',new Array());
+wldinfo[141] = new Array(2176,3296,'Witchwood_Filler_16.lev','Witchwood_Filler_16',new Array());
+wldinfo[142] = new Array(2112,3040,'KnotholeGlade_Filler_01.lev','KnotholeGlade_Filler_01',new Array());
+wldinfo[143] = new Array(2304,3200,'KnotholeGlade_Filler_02.lev','KnotholeGlade_Filler_02',new Array());
+wldinfo[144] = new Array(2912,4800,'GraveyardFiller01.lev','GraveyardFiller01',new Array());
+wldinfo[145] = new Array(2816,4960,'GraveyardPathFiller01.lev','GraveyardPathFiller01',new Array());
+wldinfo[146] = new Array(2816,5248,'GraveyardPathFiller02.lev','GraveyardPathFiller02',new Array());
+wldinfo[147] = new Array(3104,4960,'GraveyardPathFiller03.lev','GraveyardPathFiller03',new Array());
+wldinfo[148] = new Array(3264,4672,'GibbetWoodsFiller01.lev','GibbetWoodsFiller01',new Array());
+wldinfo[149] = new Array(3168,4800,'GibbetWoodsFiller02.lev','GibbetWoodsFiller02',new Array());
+wldinfo[150] = new Array(3328,5088,'PrisonPathFiller01.lev','PrisonPathFiller01',new Array());
+wldinfo[151] = new Array(1824,3520,'Witchwood_Filler_15.lev','Witchwood_Filler_15',new Array());
+wldinfo[152] = new Array(2784,2048,'HauntedHouse_Filler_01.lev','HauntedHouse_Filler_01',new Array());
+wldinfo[153] = new Array(2784,2400,'Darkwood10_Leadout_01.lev','Darkwood10_Leadout_01',new Array());
+wldinfo[154] = new Array(2816,2368,'Darkwood9_Leadout_01.lev','Darkwood9_Leadout_01',new Array());
+wldinfo[155] = new Array(3008,2400,'Darkwood8_Leadout_01.lev','Darkwood8_Leadout_01',new Array());
+wldinfo[156] = new Array(3040,2400,'Darkwood7_Leadout_01.lev','Darkwood7_Leadout_01',new Array());
+wldinfo[157] = new Array(3008,2464,'Darkwood7_Leadout_02.lev','Darkwood7_Leadout_02',new Array());
+wldinfo[158] = new Array(3104,2432,'Darkwood7_Leadout_03.lev','Darkwood7_Leadout_03',new Array());
+wldinfo[159] = new Array(3136,2432,'DarkwoodChapel_Leadout_01.lev','DarkwoodChapel_Leadout_01',new Array());
+wldinfo[160] = new Array(2976,2464,'Darkwood6_Leadout_01.lev','Darkwood6_Leadout_01',new Array());
+wldinfo[161] = new Array(2976,2560,'Darkwood5_Leadout_01.lev','Darkwood5_Leadout_01',new Array());
+wldinfo[162] = new Array(3008,2592,'Darkwood4_Leadout_01.lev','Darkwood4_Leadout_01',new Array());
+wldinfo[163] = new Array(3104,2624,'Darkwood3_Leadout_01.lev','Darkwood3_Leadout_01',new Array());
+wldinfo[164] = new Array(3104,2688,'Darkwood_Leadout_01.lev','Darkwood_Leadout_01',new Array());
+wldinfo[165] = new Array(3008,2752,'Darkwood_Leadout_02.lev','Darkwood_Leadout_02',new Array());
+wldinfo[166] = new Array(2176,2272,'BanditCampPath_Filler_10.lev','BanditCampPath_Filler_10',new Array());
+wldinfo[167] = new Array(2048,2272,'BanditCampPath_Filler_11.lev','BanditCampPath_Filler_11',new Array());
+wldinfo[168] = new Array(1888,3456,'Witchwood_Filler_24.lev','Witchwood_Filler_24',new Array());
+wldinfo[169] = new Array(1984,3456,'Witchwood_Filler_18.lev','Witchwood_Filler_18',new Array());
+wldinfo[170] = new Array(2016,3456,'Witchwood_Leadout_03.lev','Witchwood_Leadout_03',new Array());
+wldinfo[171] = new Array(2080,3392,'Witchwood_Leadout_05.lev','Witchwood_Leadout_05',new Array());
+wldinfo[172] = new Array(2080,3424,'Witchwood_Filler_21.lev','Witchwood_Filler_21',new Array());
+wldinfo[173] = new Array(2080,3328,'Witchwood_Filler_22.lev','Witchwood_Filler_22',new Array());
+wldinfo[174] = new Array(2784,2240,'Darkwood_Filler_01.lev','Darkwood_Filler_01',new Array());
+wldinfo[175] = new Array(2784,2368,'Darkwood_Filler_02.lev','Darkwood_Filler_02',new Array());
+wldinfo[176] = new Array(2848,2240,'Darkwood_Filler_03.lev','Darkwood_Filler_03',new Array());
+wldinfo[177] = new Array(2944,2240,'Darkwood_Filler_04.lev','Darkwood_Filler_04',new Array());
+wldinfo[178] = new Array(3008,2336,'Darkwood_Filler_05.lev','Darkwood_Filler_05',new Array());
+wldinfo[179] = new Array(3072,2336,'Darkwood_Filler_06.lev','Darkwood_Filler_06',new Array());
+wldinfo[180] = new Array(3168,2336,'Darkwood_Filler_07.lev','Darkwood_Filler_07',new Array());
+wldinfo[181] = new Array(3008,2560,'Darkwood_Filler_08.lev','Darkwood_Filler_08',new Array());
+wldinfo[182] = new Array(2976,2496,'Darkwood_Filler_09.lev','Darkwood_Filler_09',new Array());
+wldinfo[183] = new Array(3104,2464,'Darkwood_Filler_10.lev','Darkwood_Filler_10',new Array());
+wldinfo[184] = new Array(3168,2496,'Darkwood_Filler_11.lev','Darkwood_Filler_11',new Array());
+wldinfo[185] = new Array(3232,2432,'Darkwood_Filler_12.lev','Darkwood_Filler_12',new Array());
+wldinfo[186] = new Array(3168,2592,'Darkwood_Filler_13.lev','Darkwood_Filler_13',new Array());
+wldinfo[187] = new Array(2912,2432,'Darkwood_Filler_14.lev','Darkwood_Filler_14',new Array());
+wldinfo[188] = new Array(2816,2400,'Darkwood_Filler_15.lev','Darkwood_Filler_15',new Array());
+wldinfo[189] = new Array(2688,2432,'Darkwood_Filler_16.lev','Darkwood_Filler_16',new Array());
+wldinfo[190] = new Array(2560,2368,'Darkwood_Filler_17.lev','Darkwood_Filler_17',new Array());
+wldinfo[191] = new Array(2816,2496,'Darkwood_Filler_18.lev','Darkwood_Filler_18',new Array());
+wldinfo[192] = new Array(2816,2592,'Darkwood_Filler_19.lev','Darkwood_Filler_19',new Array());
+wldinfo[193] = new Array(2912,2592,'Darkwood_Filler_20.lev','Darkwood_Filler_20',new Array());
+wldinfo[194] = new Array(3008,2624,'Darkwood_Filler_21.lev','Darkwood_Filler_21',new Array());
+wldinfo[195] = new Array(3104,2656,'Darkwood_Filler_22.lev','Darkwood_Filler_22',new Array());
+wldinfo[196] = new Array(3136,2688,'Darkwood_Filler_23.lev','Darkwood_Filler_23',new Array());
+wldinfo[197] = new Array(2912,2688,'Darkwood_Filler_24.lev','Darkwood_Filler_24',new Array());
+wldinfo[198] = new Array(2912,2784,'Darkwood_Filler_25.lev','Darkwood_Filler_25',new Array());
+wldinfo[199] = new Array(3040,2752,'Darkwood_Filler_26.lev','Darkwood_Filler_26',new Array());
+wldinfo[200] = new Array(3136,2784,'Darkwood_Filler_27.lev','Darkwood_Filler_27',new Array());
+wldinfo[201] = new Array(3104,2720,'Darkwood_Filler_28.lev','Darkwood_Filler_28',new Array());
+wldinfo[202] = new Array(3456,736,'StartOakValeWest.lev','StartOakValeWest',new Array(new Array(83.830322,209.864502,"HOLY_SITE_PLAYER_START"),new Array(34.445557,129.029297,"HOLY_SITE_PLAYER_START")));
+wldinfo[203] = new Array(3584,768,'StartOakValeEast.lev','StartOakValeEast',new Array());
+wldinfo[204] = new Array(3584,896,'StartOakvaleMemorialGarden.lev','StartOakvaleMemorialGarden',new Array());
+wldinfo[205] = new Array(1856,3456,'Witchwood_Leadout_01.lev','Witchwood_Filler_23',new Array());
+wldinfo[206] = new Array(1856,3392,'Witchwood_Filler_26.lev','Witchwood_Leadout_07',new Array());
+wldinfo[207] = new Array(1824,3296,'Witchwood_Filler_25.lev','Witchwood_Filler_25',new Array());
+wldinfo[208] = new Array(3264,2336,'Darkwood_Filler_29.lev','Darkwood_Filler_29',new Array());
+wldinfo[209] = new Array(3232,2528,'Darkwood_Filler_30.lev','Darkwood_Filler_30',new Array());
+wldinfo[210] = new Array(2272,3296,'KnotholeGlade_Leadout_01.lev','KnotholeGlade_Leadout_01',new Array());
+wldinfo[211] = new Array(2304,3264,'KnotholeGlade_Leadout_02.lev','KnotholeGlade_Leadout_02',new Array());
+wldinfo[212] = new Array(2304,3328,'Witchwood_Filler_27.lev','Witchwood_Filler_27',new Array());
+wldinfo[213] = new Array(2368,3040,'KnotholeGlade_Filler_03.lev','KnotholeGlade_Filler_03',new Array());
+wldinfo[214] = new Array(2304,3488,'Witchwood_Filler_28.lev','Witchwood_Filler_28',new Array());
+wldinfo[215] = new Array(2144,3488,'Witchwood_Filler_29.lev','Witchwood_Filler_29',new Array());
+wldinfo[216] = new Array(2240,3488,'Witchwood_Leadout_08.lev','Witchwood_Leadout_08',new Array());
+wldinfo[217] = new Array(2240,3520,'Arena_Leadout_01.lev','Arena_Leadout_01',new Array());
+wldinfo[218] = new Array(2176,3552,'Arena_Filler_02.lev','Arena_Filler_02',new Array());
+wldinfo[219] = new Array(2240,3648,'Arena_Filler_01.lev','Arena_Filler_01',new Array());
+wldinfo[220] = new Array(2816,2656,'Darkwood_Filler_31.lev','Darkwood_Filler_31',new Array());
+wldinfo[221] = new Array(2432,2368,'BarrowFields_Filler_07.lev','BarrowFields_Filler_07',new Array());
+wldinfo[222] = new Array(3136,2880,'Greatwood_Filler_01.lev','Greatwood_Filler_01',new Array());
+wldinfo[223] = new Array(3136,3040,'Greatwood_Filler_02.lev','Greatwood_Filler_02',new Array());
+wldinfo[224] = new Array(3136,3168,'Greatwood_Filler_03.lev','Greatwood_Filler_03',new Array());
+wldinfo[225] = new Array(3360,3296,'Greatwood_Filler_04.lev','Greatwood_Filler_04',new Array());
+wldinfo[226] = new Array(2816,2880,'Greatwood_Filler_05.lev','Greatwood_Filler_05',new Array());
+wldinfo[227] = new Array(2816,2944,'Greatwood_Filler_06.lev','Greatwood_Filler_06',new Array());
+wldinfo[228] = new Array(2816,3008,'Greatwood_Filler_07.lev','Greatwood_Filler_07',new Array());
+wldinfo[229] = new Array(2944,3072,'Greatwood_Filler_08.lev','Greatwood_Filler_08',new Array());
+wldinfo[230] = new Array(2944,3200,'Greatwood_Filler_09.lev','Greatwood_Filler_09',new Array());
+wldinfo[231] = new Array(3232,3104,'OrchardFarm_Filler_01.lev','OrchardFarm_Filler_01',new Array());
+wldinfo[232] = new Array(3424,3104,'OrchardFarm_Filler_02.lev','OrchardFarm_Filler_02',new Array());
+wldinfo[233] = new Array(2112,3200,'Witchwood_Filler_30.lev','Witchwood_Filler_30',new Array());
+wldinfo[234] = new Array(2112,3296,'Witchwood_Filler_31.lev','Witchwood_Filler_31',new Array());
+wldinfo[235] = new Array(3104,4160,'Bowerstone_Filler_01.lev','Bowerstone_Filler_01',new Array());
+wldinfo[236] = new Array(3008,4160,'Bowerstone_Filler_02.lev','Bowerstone_Filler_02',new Array());
+wldinfo[237] = new Array(3008,4000,'Bowerstone_Filler_03.lev','Bowerstone_Filler_03',new Array());
+wldinfo[238] = new Array(3360,4160,'Bowerstone_Filler_04.lev','Bowerstone_Filler_04',new Array());
+wldinfo[239] = new Array(3264,4000,'Bowerstone_Filler_05.lev','Bowerstone_Filler_05',new Array());
+wldinfo[240] = new Array(3200,3744,'LookoutPoint_Filler_01.lev','LookoutPoint_Filler_01',new Array());
+wldinfo[241] = new Array(3328,3872,'LookoutPoint_Filler_04.lev','LookoutPoint_Filler_04',new Array());
+wldinfo[242] = new Array(640,4096,'Hookcoast_Filler_01.lev','Hookcoast_Filler_01',new Array());
+wldinfo[243] = new Array(928,4096,'Hookcoast_Filler_02.lev','Hookcoast_Filler_02',new Array());
+wldinfo[244] = new Array(3360,3680,'LookoutPoint_Filler_05.lev','LookoutPoint_Filler_05',new Array());
+wldinfo[245] = new Array(3168,3872,'LookoutPoint_Filler_02.lev','LookoutPoint_Filler_02',new Array());
+wldinfo[246] = new Array(3232,3872,'LookoutPoint_Filler_03.lev','LookoutPoint_Filler_03',new Array());
+wldinfo[247] = new Array(2880,4000,'BowerstoneSlums_Filler_01.lev','BowerstoneSlums_Filler_01',new Array());
+wldinfo[248] = new Array(3040,3872,'BowerstoneSlums_Filler_02.lev','BowerstoneSlums_Filler_02',new Array());
+wldinfo[249] = new Array(2880,3808,'BowerstoneSlums_Filler_03.lev','BowerstoneSlums_Filler_03',new Array());
+wldinfo[250] = new Array(3840,1728,'DragonCliff_02.lev','DragonCliff_02',new Array(new Array(65.69043,31.673828,"HOLY_SITE_PLAYER_START"),new Array(66.011719,31.363525,"HOLY_SITE_PLAYER_START"),new Array(65.858887,30.95874,"REGION_ENTRANCE_POINT")));
+wldinfo[251] = new Array(3040,3744,'LookoutPoint_Filler_06.lev','LookoutPoint_Filler_06',new Array());
+wldinfo[252] = new Array(3168,4608,'DesertedFarm_Leadout_01.lev','DesertedFarm_Leadout_01',new Array());
+wldinfo[253] = new Array(3168,4640,'GibbetWoods_Leadout_01.lev','GibbetWoods_Leadout_01',new Array());
+wldinfo[254] = new Array(2880,4128,'Bowerstone_Filler_06.lev','Bowerstone_Filler_06',new Array());
+wldinfo[255] = new Array(3072,4320,'BowerstoneJail_Filler_01.lev','BowerstoneJail_Filler_01',new Array());
+wldinfo[256] = new Array(3360,4320,'BowerstoneJail_Filler_02.lev','BowerstoneJail_Filler_02',new Array());
+wldinfo[257] = new Array(3072,4480,'DesertedFarm_Filler_01.lev','DesertedFarm_Filler_01',new Array());
+wldinfo[258] = new Array(3296,4480,'DesertedFarm_Filler_02.lev','DesertedFarm_Filler_02',new Array());
+wldinfo[259] = new Array(2976,4672,'ExecutionTree_Filler_01.lev','ExecutionTree_Filler_01',new Array());
+wldinfo[260] = new Array(2080,1504,'DemonDoor_BanditCampPath.lev','DemonDoor_BanditCampPath',new Array(new Array(38.174561,25.124268,"HOLY_SITE_PLAYER_START"),new Array(40.324707,23.550171,"REGION_ENTRANCE_POINT")));
+wldinfo[261] = new Array(2976,1728,'DemonDoor_Barrowfields.lev','DemonDoor_Barrowfields',new Array(new Array(32.290527,20.918579,"HOLY_SITE_PLAYER_START"),new Array(33.269043,19.966919,"HOLY_SITE_PLAYER_START"),new Array(32.356445,20.988892,"HOLY_SITE_PLAYER_START"),new Array(32.304688,19.502563,"REGION_ENTRANCE_POINT")));
+wldinfo[262] = new Array(3392,2528,'DemonDoor_DarkwoodSporeSwamp.lev','DemonDoor_DarkwoodSporeSwamp',new Array(new Array(33.112305,20.51123,"HOLY_SITE_PLAYER_START"),new Array(31.976563,20.647705,"REGION_ENTRANCE_POINT")));
+wldinfo[263] = new Array(3328,2944,'DemonDoor_GreatwoodBanditToll.lev','DemonDoor_GreatwoodBanditToll',new Array(new Array(40.116455,23.697998,"HOLY_SITE_PLAYER_START"),new Array(37.889893,23.57666,"HOLY_SITE_PLAYER_START"),new Array(40.702393,23.229492,"REGION_ENTRANCE_POINT")));
+wldinfo[264] = new Array(3552,2880,'DemonDoor_GreatwoodCaves.lev','DemonDoor_GreatwoodCaves',new Array(new Array(32.033447,20.27417,"HOLY_SITE_PLAYER_START"),new Array(32.021973,20.282959,"HOLY_SITE_PLAYER_START"),new Array(32.011963,20.246826,"REGION_ENTRANCE_POINT")));
+wldinfo[265] = new Array(3328,2752,'DemonDoor_GreatwoodGrannysHouse.lev','DemonDoor_GreatwoodGrannysHouse',new Array(new Array(32.709717,21.411377,"HOLY_SITE_PLAYER_START"),new Array(32.70166,21.404785,"HOLY_SITE_PLAYER_START"),new Array(32.652832,21.491699,"REGION_ENTRANCE_POINT")));
+wldinfo[266] = new Array(3008,1952,'DemonDoor_HauntedHouse.lev','DemonDoor_HauntedHouse',new Array(new Array(32.392578,21.675293,"HOLY_SITE_PLAYER_START"),new Array(32.685059,21.67749,"HOLY_SITE_PLAYER_START"),new Array(32.099854,20.470703,"REGION_ENTRANCE_POINT")));
+wldinfo[267] = new Array(4864,3392,'DemonDoor_Guild.lev','DemonDoor_Guild',new Array(new Array(31.479004,21.953613,"HOLY_SITE_PLAYER_START"),new Array(32.233398,21.080811,"REGION_ENTRANCE_POINT")));
+wldinfo[268] = new Array(1952,3136,'DemonDoor_KnotholeGlade.lev','DemonDoor_KnotholeGlade',new Array(new Array(39.603394,23.805664,"HOLY_SITE_PLAYER_START"),new Array(40.825195,22.883545,"HOLY_SITE_PLAYER_START"),new Array(40.619873,23.317383,"REGION_ENTRANCE_POINT")));
+wldinfo[269] = new Array(4608,3776,'HeroGuild_Filler_01.lev','HeroGuild_Filler_01',new Array());
+wldinfo[270] = new Array(4576,3776,'HeroGuild_Filler_02.lev','HeroGuild_Filler_02',new Array());
+wldinfo[271] = new Array(4704,3776,'HeroGuild_Filler_03.lev','HeroGuild_Filler_03',new Array());
+wldinfo[272] = new Array(640,4352,'DragonCliff_Filler_01.lev','DragonCliff_Filler_01',new Array());
+wldinfo[273] = new Array(2944,4320,'DesertedFarm_Filler_03.lev','DesertedFarm_Filler_03',new Array());
+wldinfo[274] = new Array(4672,3488,'HeroGuild_Filler_04.lev','HeroGuild_Filler_04',new Array());
+wldinfo[275] = new Array(4832,3744,'HeroGuild_Filler_05.lev','HeroGuild_Filler_05',new Array());
+wldinfo[276] = new Array(3520,6112,'PrisonSecretPassageExterior_Filler_01.lev','PrisonSecretPassageExterior_Filler_01',new Array());
+wldinfo[277] = new Array(4832,3552,'HeroGuild_Filler_06.lev','HeroGuild_Filler_06',new Array());
+wldinfo[278] = new Array(3392,5088,'PrisonPath_Leadout_01.lev','PrisonPath_Leadout_01',new Array());
+wldinfo[279] = new Array(2912,2112,'HauntedHouse_Filler_02.lev','HauntedHouse_Filler_02',new Array());
+wldinfo[280] = new Array(3104,4896,'GraveyardFiller03.lev','GraveyardFiller03',new Array());
+wldinfo[281] = new Array(2912,4672,'ExecutionTree_Filler_02.lev','ExecutionTree_Filler_02',new Array());
+wldinfo[282] = new Array(2816,2752,'Darkwood_Filler_32.lev','Darkwood_Filler_32',new Array());
+wldinfo[283] = new Array(2304,2368,'BanditCampPath_Filler_12.lev','BanditCampPath_Filler_12',new Array());
+wldinfo[284] = new Array(3456,960,'StartOakVale_Filler_02.lev','StartOakVale_Filler_02',new Array());
+wldinfo[285] = new Array(3264,736,'StartOakVale_Sea_01.lev','StartOakVale_Sea_01',new Array());
+wldinfo[286] = new Array(3264,640,'StartOakVale_Sea_02.lev','StartOakVale_Sea_02',new Array());
+wldinfo[287] = new Array(3392,640,'StartOakVale_Sea_03.lev','StartOakVale_Sea_03',new Array());
+wldinfo[288] = new Array(3584,736,'StartOakVale_Filler_03.lev','StartOakVale_Filler_03',new Array());
+wldinfo[289] = new Array(3520,640,'StartOakVale_Sea_04.lev','StartOakVale_Sea_04',new Array());
+wldinfo[290] = new Array(3264,864,'StartOakVale_Filler_04.lev','StartOakVale_Filler_04',new Array());
+wldinfo[291] = new Array(3360,736,'StartOakVale_Filler_01.lev','StartOakVale_Filler_01',new Array());
+wldinfo[292] = new Array(3392,928,'StartOakVale_Filler_05.lev','StartOakVale_Filler_05',new Array());
+wldinfo[293] = new Array(2080,1568,'DemonDoor_BanditCampPath_Filler_01.lev','DemonDoor_BanditCampPath_Filler_01',new Array());
+wldinfo[294] = new Array(2144,1440,'DemonDoor_BanditCampPath_Filler_02.lev','DemonDoor_BanditCampPath_Filler_02',new Array());
+wldinfo[295] = new Array(2016,1440,'DemonDoor_BanditCampPath_Filler_03.lev','DemonDoor_BanditCampPath_Filler_03',new Array());
+wldinfo[296] = new Array(2016,1504,'DemonDoor_BanditCampPath_Filler_04.lev','DemonDoor_BanditCampPath_Filler_04',new Array());
+wldinfo[297] = new Array(2976,1792,'DemonDoor_Barrowfields_Filler_01.lev','DemonDoor_Barrowfields_Filler_01',new Array());
+wldinfo[298] = new Array(3040,1664,'DemonDoor_Barrowfields_Filler_02.lev','DemonDoor_Barrowfields_Filler_02',new Array());
+wldinfo[299] = new Array(2912,1664,'DemonDoor_Barrowfields_Filler_03.lev','DemonDoor_Barrowfields_Filler_03',new Array());
+wldinfo[300] = new Array(2912,1728,'DemonDoor_Barrowfields_Filler_04.lev','DemonDoor_Barrowfields_Filler_04',new Array());
+wldinfo[301] = new Array(3008,2016,'DemonDoor_HauntedHouse_Filler_01.lev','DemonDoor_HauntedHouse_Filler_01',new Array());
+wldinfo[302] = new Array(3072,1888,'DemonDoor_HauntedHouse_Filler_02.lev','DemonDoor_HauntedHouse_Filler_02',new Array());
+wldinfo[303] = new Array(2944,1888,'DemonDoor_HauntedHouse_Filler_03.lev','DemonDoor_HauntedHouse_Filler_03',new Array());
+wldinfo[304] = new Array(2944,1952,'DemonDoor_HauntedHouse_Filler_04.lev','DemonDoor_HauntedHouse_Filler_04',new Array());
+wldinfo[305] = new Array(3392,2592,'DemonDoor_DarkwoodSporeSwamp_Filler_01.lev','DemonDoor_DarkwoodSporeSwamp_Filler_01',new Array());
+wldinfo[306] = new Array(3456,2464,'DemonDoor_DarkwoodSporeSwamp_Filler_02.lev','DemonDoor_DarkwoodSporeSwamp_Filler_02',new Array());
+wldinfo[307] = new Array(3328,2464,'DemonDoor_DarkwoodSporeSwamp_Filler_03.lev','DemonDoor_DarkwoodSporeSwamp_Filler_03',new Array());
+wldinfo[308] = new Array(3328,2528,'DemonDoor_DarkwoodSporeSwamp_Filler_04.lev','DemonDoor_DarkwoodSporeSwamp_Filler_04',new Array());
+wldinfo[309] = new Array(3328,3008,'DemonDoor_GreatwoodBanditTol_Filler_01.lev','DemonDoor_GreatwoodBanditTol_Filler_01',new Array());
+wldinfo[310] = new Array(3392,2880,'DemonDoor_GreatwoodBanditTol_Filler_02.lev','DemonDoor_GreatwoodBanditTol_Filler_02',new Array());
+wldinfo[311] = new Array(3264,2880,'DemonDoor_GreatwoodBanditTol_Filler_03.lev','DemonDoor_GreatwoodBanditTol_Filler_03',new Array());
+wldinfo[312] = new Array(3264,2944,'DemonDoor_GreatwoodBanditTol_Filler_04.lev','DemonDoor_GreatwoodBanditTol_Filler_04',new Array());
+wldinfo[313] = new Array(3552,2944,'DemonDoor_GreatwoodCaves_Filler_01.lev','DemonDoor_GreatwoodCaves_Filler_01',new Array());
+wldinfo[314] = new Array(3616,2816,'DemonDoor_GreatwoodCaves_Filler_02.lev','DemonDoor_GreatwoodCaves_Filler_02',new Array());
+wldinfo[315] = new Array(3488,2816,'DemonDoor_GreatwoodCaves_Filler_03.lev','DemonDoor_GreatwoodCaves_Filler_03',new Array());
+wldinfo[316] = new Array(3488,2880,'DemonDoor_GreatwoodCaves_Filler_04.lev','DemonDoor_GreatwoodCaves_Filler_04',new Array());
+wldinfo[317] = new Array(1952,3200,'DemonDoor_KnotholeGlade_Filler_01.lev','DemonDoor_KnotholeGlade_Filler_01',new Array());
+wldinfo[318] = new Array(2016,3072,'DemonDoor_KnotholeGlade_Filler_02.lev','DemonDoor_KnotholeGlade_Filler_02',new Array());
+wldinfo[319] = new Array(1888,3072,'DemonDoor_KnotholeGlade_Filler_03.lev','DemonDoor_KnotholeGlade_Filler_03',new Array());
+wldinfo[320] = new Array(1888,3136,'DemonDoor_KnotholeGlade_Filler_04.lev','DemonDoor_KnotholeGlade_Filler_04',new Array());
+wldinfo[321] = new Array(4864,3456,'DemonDoor_Guild_Filler_01.lev','DemonDoor_Guild_Filler_01',new Array());
+wldinfo[322] = new Array(4928,3328,'DemonDoor_Guild_Filler_02.lev','DemonDoor_Guild_Filler_02',new Array());
+wldinfo[323] = new Array(4800,3328,'DemonDoor_Guild_Filler_03.lev','DemonDoor_Guild_Filler_03',new Array());
+wldinfo[324] = new Array(4800,3392,'DemonDoor_Guild_Filler_04.lev','DemonDoor_Guild_Filler_04',new Array());
+wldinfo[325] = new Array(4736,5184,'creature_hub.lev','creature_hub',new Array(new Array(12.656006,13.105469,"HOLY_SITE_PLAYER_START"),new Array(11.827148,12.717529,"REGION_ENTRANCE_POINT")));
+wldinfo[326] = new Array(3360,5184,'PrisonPathFiller02.lev','PrisonPathFiller02',new Array());
+wldinfo[327] = new Array(2880,4320,'DesertedFarm_Filler_04.lev','DesertedFarm_Filler_04',new Array());
+wldinfo[328] = new Array(3456,3680,'LookoutPoint_Filler_07.lev','LookoutPoint_Filler_07',new Array());
+wldinfo[329] = new Array(5024,3168,'HobbeCaveNymphFocal.lev','HobbeCaveNymphFocal',new Array(new Array(55.197754,15.727539,"HOLY_SITE_PLAYER_START"),new Array(55.23584,16.594727,"REGION_ENTRANCE_POINT")));
+wldinfo[330] = new Array(3200,4896,'GraveyardPathFiller04.lev','GraveyardPathFiller04',new Array());
+wldinfo[331] = new Array(1952,1952,'BanditCampPath_Filler_13.lev','BanditCampPath_Filler_13',new Array());
+wldinfo[332] = new Array(704,4000,'HookCoast_Sea_01.lev','HookCoast_Sea_01',new Array());
+wldinfo[333] = new Array(832,4000,'HookCoast_Sea_02.lev','HookCoast_Sea_02',new Array());
+wldinfo[334] = new Array(1696,3520,'Witchwood_Filler_07.lev','Witchwood_Filler_07',new Array());
+wldinfo[335] = new Array(2464,1856,'OakValeWest_v2.lev','OakVale_Filler_01_v2',new Array(new Array(34.438965,129.030029,"HOLY_SITE_PLAYER_START"),new Array(84.153809,209.222656,"HOLY_SITE_PLAYER_START"),new Array(13.110352,70.118652,"REGION_ENTRANCE_POINT"),new Array(83.165527,212.583984,"REGION_ENTRANCE_POINT")));
+wldinfo[336] = new Array(2592,1888,'OakValeEast_v2.lev','OakValeWest_v2',new Array(new Array(36.398438,130.79541,"REGION_ENTRANCE_POINT")));
+wldinfo[337] = new Array(2560,1504,'OakvaleMemorialGarden_v2.lev','OakvaleMemorialGarden_v2',new Array(new Array(66.572754,64.345825,"REGION_ENTRANCE_POINT")));
+wldinfo[338] = new Array(3744,4224,'BowerstoneSlums_v2.lev','BowerstoneSlums_v2',new Array(new Array(203.933594,64.186523,"HOLY_SITE_PLAYER_START"),new Array(113.218018,85.149902,"REGION_ENTRANCE_POINT"),new Array(172.303711,128.632324,"REGION_ENTRANCE_POINT"),new Array(198.701416,121.645996,"REGION_ENTRANCE_POINT"),new Array(203.925781,64.185547,"REGION_ENTRANCE_POINT")));
+wldinfo[339] = new Array(2592,2048,'OakvaleFiller_07.lev','OakvaleFiller_07',new Array());
+
+function loadMapSelects(ar) {
+	var f = document.forms['coordcalc'];
+	try {
+		f.elements['firstmap'].options.length = 0;
+		f.elements['secondmap'].options.length = 0;
+	} catch(b) {}
+	for (i = 0;i < ar.length;i++) {
+		f.elements['firstmap'].options[i] = new Option(ar[i][2],i+'');
+		if (ar[i][4].length > 0) f.elements['secondmap'].options[f.elements['secondmap'].options.length] = new Option(ar[i][2],i+'');
+	}
+}
+
+function updateLocations(ar) {
+	var f = document.forms['coordcalc'];
+	f.elements['mapsites'].options.length = 0;
+	if (ar[f.elements['secondmap'].options[f.elements['secondmap'].selectedIndex].value][4].length > 0) {
+		for (i = 0;i < ar[f.elements['secondmap'].options[f.elements['secondmap'].selectedIndex].value][4].length;i++) {
+			f.elements['mapsites'].options[i] = new Option(ar[f.elements['secondmap'].options[f.elements['secondmap'].selectedIndex].value][4][i][2],i+'');
+		}
+	} else {
+		f.elements['mapsites'].options[f.elements['mapsites'].options.length] = new Option('No Sites For Map',0);
+	}
+}
+
+function showCoords(ar) {
+	var f = document.forms['coordcalc'];
+	var r = document.getElementById('results');
+	var output = null;
+	if (f.elements['firstmap'].selectedIndex != -1 && f.elements['secondmap'].selectedIndex != -1 && f.elements['mapsites'].selectedIndex != -1) {
+		var orginX = ar[f.elements['firstmap'].selectedIndex][0];
+		var orginY = ar[f.elements['firstmap'].selectedIndex][1];
+		var targetMapX = ar[f.elements['secondmap'].options[f.elements['secondmap'].selectedIndex].value][0];
+		var targetMapY = ar[f.elements['secondmap'].options[f.elements['secondmap'].selectedIndex].value][1];
+		var targetLocationX = ar[f.elements['secondmap'].options[f.elements['secondmap'].selectedIndex].value][4][f.elements['mapsites'].selectedIndex][0];
+		var targetLocationY = ar[f.elements['secondmap'].options[f.elements['secondmap'].selectedIndex].value][4][f.elements['mapsites'].selectedIndex][1];
+		var resultX;
+		var resultY;
+		output = 'Start Map:<br>' + ar[f.elements['firstmap'].selectedIndex][2] + '<br>X: ' + orginX + '<br>Y: ' + orginY +
+			'<br><Br>Target Map:<br>' + ar[f.elements['secondmap'].options[f.elements['secondmap'].selectedIndex].value][2] + '<br>X: ' + targetMapX + '<br>Y: ' + targetMapY + 
+			'<br><br>Location:<br>' + ar[f.elements['secondmap'].options[f.elements['secondmap'].selectedIndex].value][4][f.elements['mapsites'].selectedIndex][2] + '<br>X: ' + targetLocationX + '<br>Y: ' + targetLocationY;
+		resultX = (targetMapX - orginX) + targetLocationX;
+		resultY = (targetMapY - orginY) + targetLocationY;
+		output += '<br><br>Target Marker:<br>X: ' + resultX + '<br>Y: ' + resultY;
+		r.innerHTML = output;
+	} else {
+		r.innerHTML = 'You did not select something in all three boxes.';
+	}
+}
+
+</SCRIPT>
+
+<META content="MSHTML 6.00.2900.2873" name=GENERATOR></HEAD>
+<BODY onload=loadMapSelects(wldinfo)>
+<FORM id=coordcalc name=coordcalc>
+<TABLE cellSpacing=0 cellPadding=0 width=660 border=0>
+  <TBODY>
+  <TR>
+    <TD>Start Map</TD>
+    <TD>Target Map</TD>
+    <TD>Location</TD></TR>
+  <TR>
+    <TD width=330><SELECT size=20 
+      name=firstmap><OPTION>Loading...</OPTION></SELECT></TD>
+    <TD width=330><SELECT onchange=updateLocations(wldinfo) size=20 
+      name=secondmap><OPTION>Loading...</OPTION></SELECT></TD>
+    <TD width=330><SELECT onchange=showCoords(wldinfo); size=20 
+        name=mapsites><OPTION>Choose End 
+Map</OPTION></SELECT></TD></TR></TBODY></TABLE><BUTTON 
+onclick=showCoords(wldinfo)>Get coordinates</BUTTON> </FORM>
+<DIV id=results>No Results. Select a start map, end map and end location. 
+</DIV>You will need to look up the Z setting yourself for now. But if you can do 
+this then you already have a way of doing that. The Locations are listed in the 
+order that they show up in the TNG file. The other option (assuming you're not 
+going to a cave or building) is to just set a really high Z and then fall to 
+wherever you should be.<BR><BR>You can also save this page to your desktop and 
+it will still work. You don't have to keep coming to the server to use 
+it.<BR><BR>- Pe_Ell </BODY></HTML>

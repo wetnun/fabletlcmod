@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "include": [
+    "/",
+    "/forum/index.php",
+    "/gallery/main.php",
+    "/gallery/v/Haircuts/",
+    "/gallery/v/clothing/",
+    "/gallery/v/fable101/",
+    "/gallery/v/facialhair/",
+    "/gallery/v/myfable101/",
+    "/gallery/v/mysteryspot/",
+    "/wiki/doku.php",
+    "/wiki/lib/exe/css.php",
+    "/wiki/lib/exe/detail.php",
+    "/wiki/lib/exe/fetch.php",
+    "/wiki/lib/exe/jquery.php",
+    "/wiki/lib/exe/js.php"
+  ],
+  "exclude": [
+    "/_maps/*"
+  ]
+}

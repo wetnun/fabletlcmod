@@ -1,0 +1,311 @@
+﻿    <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta name="generator" content="HTML Tidy for Linux (vers 1 September 2005), see www.w3.org" />
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<style type="text/css">
+
+h1 {
+
+color: red; font-family: Arial, Helvetica, sans-serif; font-size: 36px;
+
+}
+
+
+h2 {
+
+color: red; font-family: Arial, Helvetica, sans-serif; font-size: 25px;
+
+}
+
+
+ol {
+
+font-size: 12px;  font-family: "Times New Roman", Times, serif;
+
+}
+
+
+ul {
+
+font-size: 12px;  font-family: "Times New Roman", Times, serif;
+
+}
+
+
+p {
+
+font-size: 12px;  font-family: "Times New Roman", Times, serif;
+
+}
+
+
+.noSpace {
+
+font-family: monospace;
+
+}
+
+
+.up {
+
+font-family: Arial, sans-serif, Verdana, "Lucida Grande", "Legacy Sans", 
+Impact; font-size: 10px;
+
+}
+
+</style>
+<title>How to Mod Fable</title>
+</head>
+<body>
+<img src="http://img114.imageshack.us/img114/596/runejv1.png" height="62" hspace="10px" align="left" />
+<h1 id="top"><big><big>How to Mod Fable</big></big></h1><hr />
+
+<h1>Table of Contents</h1>
+<ul><li><a href="#gettingStarted">Getting Started</a></li>
+<ul><li><a href="#backUp">Backing Up...</a></li></ul>
+<li><a href="#sec1">Section 1: Basics</a></li>
+<ul><li><a href="#freeroam">Using the Freeroam App.</a></li>
+<li><a href="#fesetup">Setting up Fable Explorer</a></li>
+<li><a href="#aesetup">Setting up Albion Explorer</a></li></ul>
+<li><a href="#section2">Section 2: Big and Bin modding</a></li>
+<ul><li><a href="#fenut">FE in a nutshell</a></li>
+<li><a href="#entry">New Game Entries</a></li>
+<li><a href="#oldage">Removing Old Age Effects (by Tanro)</a></li>
+<li><a href="#weaponDmg">Changing Weapon Damage (by Tanro)</a></li>
+<li><a href="#characterSwapping">Character Swapping</a></li></ul>
+<li><a href="#section3">Section 3: Packing Your Mod</a></li>
+<li><a href="#section4">Section 4: Modeling</a></li>
+<ul><li><a href="#generalFableModeling">Modeling for Fable in General</a></li>
+<ul><li><a href="#weapons4Fable">Weapons in Particular</a></li>
+<ul><li><a href="#texture">Texturing Your Weapon</a></li>
+<li><a href="#advanceFableModel">Advanced Material Setting</a></li></ul></ul>
+</ul>
+</ul>
+
+
+<h2 id="gettingStarted">Getting Started</h2><hr><br />
+<p>The first thing to do is to ask yourself, "What do I want to do?" The answer to that isn't always direct. If you just want to screw around with the game and see how things work and what you can do, then there are two options.
+<ol><li><big>(Preferred)</big> Look through this tutorial and figure out how to do things, then try to make your mods.</li>
+<br /><li>Look through section 1 and then do whatever you want and don't complain if nothing works.</li></ol>
+<span class="up"><a href="#top"><center>back to top</center></a></span>
+
+<h1 id="sec1">Section 1: Basics</h1><hr>
+<br />
+<a name="backUp">BACK UP YOUR GAME FILES BEFORE EVERY MOD!!</a><br />
+<br />
+  <b>Files to backup:</b>
+<ul><li>Game.bin</li>
+<li>Script.bin</li>
+<li>Text.big</li>
+<li>Textures.big</li>
+<li>Graphics.big</li>
+<li>Effects.big</li>
+<li>FinalAlbion.wad</li></ul>
+<br />By default these files can be found in the subfolders in:
+<br /><i>C:\Program Files\Microsoft Games\Fable - The Lost Chapters\Data\</i>
+<br /><br /><span class="up"><a href="#top"><center>back to top</center></a></span>
+<h2 id="freeroam">Using the Freeroam App.</h2>
+<p>To use the Freeroam App., first download <a href="/wiki/doku.php?id=utilities%3Afree_roam" alt="Freeroam Page" target="#blank">this</a> program  and save it to your My Documents folder. Then make sure that you have <a href="http://www.microsoft.com/downloads/details.aspx?familyid=A8F5654F-088E-40B2-BBDB-A83353618B38&displaylang=en" alt=".net Framework v1.1 sp1" target="#blank">this</a> installed to your computer. Next, follow these steps:
+  
+</p>
+<ol><li>Double-click this icon:<br /><br /><b>Figure 1:</b>
+<br /><br /><img src="http://img209.imageshack.us/img209/4414/freeroamgv0.png" alt="Freeroam.exe" /><br />
+<li>If you want to be able to walk anywhere, then make sure both TNG [blue in fig. 2] and lev (patched) [red in fig. 2] is checked, otherwise make sure TNG[blue in fig. 2] and LEV (unpatched) [Purple in fig. 2] are selected to make the program extract the levels like normal.
+    <br />
+    <br />
+    <b>Figure 2:</b>
+    <br />
+    <img src="http://img147.imageshack.us/img147/3776/freeroamoptionssj4.png" alt="" /><br />
+  <li>Click File>>open. [see fig. 3]
+<br /><br /><b>Figure 3:</b><br /><img src="http://img185.imageshack.us/img185/3135/freeroamopenay8.png" alt="" /><br /><li>Go to your Levels folder, usually located at C:\Program Files\Microsoft Games\Fable - The Lost Chapters\data\Levels and click on FinalAlbion.wad, then click open. [see fig. 4]
+<br /><br /><b>Figure 4:</b><br /><img src="http://img338.imageshack.us/img338/9577/openwadfe6.png" alt="" /><br /><li>Click RIP! [see fig. 5]</li>
+<br /><b>Figure 5:</b><br /><img src="http://img266.imageshack.us/img266/5712/ripyr1.png" alt="" />
+<br /><br /><li>Go to your Data folder, usually C:\Program Files\Microsoft Games\Fable - The Lost Chapters\data and click Save. [see fig. 6]</li>
+<br /><b>Figure 6:</b><br /><img src="http://img264.imageshack.us/img264/5532/ripsavept6.png" alt="" />
+<br /><br /><li>Wait about 5 minutes for it to finish extracting the files.</li>
+<br /><li>Close the Freeroam App.</li>
+<br /><li>Go to your Levels folder, usually located at C:\Program Files\Microsoft Games\Fable - The Lost Chapters\data\Levels and rename FinalAlbion.wad to FinalAlbion_.wad, or anything else. [fig. 7]<br />
+  <br />
+  <b>Figure 7:</b><br />
+  <a href="http://img297.imageshack.us/img297/9053/wadrenamenr9.png"><img src="http://img297.imageshack.us/img297/9053/wadrenamenr9.png" width="600" /></a>  <br />
+  </li>
+<li>Next, go to your Fable - The Lost Chapters root folder, usually at C:\Program Files\Microsoft Games\Fable - The Lost Chapters, and open the file userst.ini [fig. 8]<br />
+  <br />
+  <b>Figure 8:</b><br />
+  <img src="http://img209.imageshack.us/img209/5430/userstdh3.png" alt="" />
+  <br />
+  </li>
+<li>Scroll down to <span class="noSpace">UseLevelWAD TRUE;</span> and change it to <span class="noSpace">UseLevelWAD FALSE;</span>
+<br /><li>Save and exit, then you're done! Now you can do map modding.<span class="up"><a href="#top"></a></span></li>
+</ol>
+<span class="up"><a href="#top"><center>
+  back to top
+</center></a></span>
+<h2 id="fesetup">Setting up Fable Explorer</h2>
+<ol><li>First, download FableExplorer.zip from <a href="/forum/index.php?start=0&amp;t=msg&amp;th=1330">here</a> and choose to open it.</li>
+<br /><li>Extract all of the files to C:\Program Files\FableTLCMod\FableExplorer.</li>
+<br /><li>Go back to <a href="/forum/index.php?start=0&amp;t=msg&amp;th=1330">here</a> and download def.xml and this time save it to C:\Program Files\FableTLCMod\FableExplorer. When it asks to overwrite, click yes. If it doesn't ask to overwrite, you did something wrong, and you need to start over.</li>
+<br /><li>Make sure you have the latest <a href="http://www.microsoft.com/downloads/details.aspx?FamilyId=2DA43D38-DB71-4C1B-BC6A-9B6652CD92A3&displaylang=en">DirectX</a> installed and <a href="http://www.microsoft.com/downloads/details.aspx?familyid=0856EACB-4362-4B0D-8EDD-AAB15C5E04F5&displaylang=en">Microsoft .NET framework 2.0</a></li>
+<br /><li>Enjoy!</li></ol>
+<span class="up"><a href="#top"><center>back to top</center>
+</a></span>
+
+
+<h2 id="aesetup">Setting up Albion Explorer</h2>
+<ol><li>Go <a href="/forum/index.php?start=0&amp;t=msg&amp;th=1344">here</a> and download AlbionEcplorerSetup.exe and run it.</li>
+<br /><li>Go <a href="/forum/index.php?start=0&amp;t=msg&amp;th=4451">here</a> and download templates.zip</li>
+<br /><li>Extract the files to C:\Program Files\FableTLCMod\AlbionExplorer</li>
+<br /><li>Done!</li></ol><span class="up"><a href="#top"><center>back to top
+</center></a></span>
+<h1 id="section2">Section 2: Big & Bin Modding</h1><hr />
+<h2 id="fenut">Fable Explorer in a Nutshell</h2>
+<p>Fable Explorer will edit the .big and .bin files. It will also allow for .wad exporting, but I'll get into that later.
+<br /><br />FE uses a linking system so that if two objects link to the same CDef (a property of an object) they will have the same properties. For example:
+<br /><br />&nbsp;&nbsp;If you make five weapons with the same text enty, then they will all be called the same thing. Therefore if you change the name of one weapon, all the other weapons using that text entry will be re-named too, so always make new text entries. This brings me to my next point...
+<span class="up"><br /><br /><a href="#top"><center>back to top</center></a></span>
+<h2 id="entry">Creating New Game Entries</h2>
+<p>This is fairly simple. Edit already existing entries, rename the "Symbol Name", then save them in an fmp. Close FE, then re-open, and load the fmp. There you go! New game entries. There are other ways to do it, but this is by far the least time-consuming when you do several.
+<br /><br /><span class="up"><a href="#top"><center>back to top</center></a></span>
+<h1 id="sec3">Section 3: Using FE</h1><hr />
+<h2 id="oldage">Removing Old Age Effects</h2>
+<ol><li>Open Fable Explorer [figure 9]<br />
+    <br />
+    <b>Figure 9:</b><br />
+    <img src="http://img254.imageshack.us/img254/2985/wpn1ch4.jpg" alt="" />
+    <br />
+    </li>
+<li>Scroll down untill you find CREATURES and click the box to expand it. [figure 10]<br />
+  <br />
+  <b>Figure 10:</b><br />
+  <img src="http://img182.imageshack.us/img182/6370/age5lj8.jpg" alt="" />
+  <br />
+  </li>
+<li>Now scroll down until you find the entry for CREATURE_HERO. Double click CREATURE_HERO to open a new Window. [figure 11]<br />
+  <br />
+  <b>Figure 11:</b><br />
+  <img src="http://img88.imageshack.us/img88/7379/age2qo4.jpg" alt="" />
+  <br />
+  </li>
+<li>Expand CREATURE in your new window and click CDefs. Then scroll down until you find CHereoMorphDef. Look for blue text that says Links to (GameBINEntryID). Click that. [figure 12]</li>
+<br /><b>Figure 12:</b><br /><img src="http://img509.imageshack.us/img509/1994/age4tr4.jpg" alt="" />
+<br /><br /><li>A New Window Will open and there will be a large list of links click DEL to get rid of them but BE CAREFUL. You can get rid of any of them but to get rid of Ageing affects on delete ones with OLD in them. This is the table controls hero morphs I.E.light or dark changes, will tattoos and getting buffed up. [figure 13]</li>
+<br /><b>Figure 13:</b><br /><img src="http://img136.imageshack.us/img136/7906/age6ws0.jpg" alt="" />
+<br /><br /><li>Go to Actions and Save mods and run Fable. This may take a minute or two so go get a cup of coffee or something.</li>
+<br /><b>Figure 14:</b><br /><img src="http://img254.imageshack.us/img254/8131/wpn10rh1.jpg" alt="" /><span class="up"><br />
+<a href="#top"></a></span>
+</ol>
+<span class="up"><a href="#top"><center>back to top</center></a></span>
+<br /><h2 id="weaponDmg">Changing Weapon Damage</h1>
+<hr />
+<ol><li>Open Fable Explorer<br />
+    <br />
+    <img src="http://img254.imageshack.us/img254/2985/wpn1ch4.jpg" />
+    <br />
+    </li>
+<li>Expand OBJECTS, and find a weapon in the list. Open it. (The weapons are near the bottom of the object listing)</li>
+<br /><br /><img src="http://img174.imageshack.us/img174/74/wpn4lw3.jpg" width="400" />
+<br /><br /><li>Expand Object, by clicking either Object, or by clicking the + sign (clicking the + sign expands the tree, making things easier to find, while clicking Object opens everything at once, making things harder to find). If you clicked the + click on CDefs, and scroll down to the last few CDef boxes</li>
+<br /><br /><li>In one of the boxes, it should say Links to (NamesBINEnum) : CWeaponDef, and there is a blue link under it. Click it.</li>
+<br /><br /><img src="http://img140.imageshack.us/img140/1807/wpn7pg9.jpg" />
+<br /><br /><li>Click on CWeaponDef in the white box in the new window, and it should show you all of the properties. Scroll down to Weapon Damage, and change it to whatever you want. Be warned that this number will be multiplied by ten in the game, so if you put in 50 it will actually come out as 500, and if you put in .1 it will come out as 1 damage.</li></ol>
+<br /><br /><img src="http://img165.imageshack.us/img165/9532/wpn8ic3.jpg" />
+<br /><br /><p>Now you're done, and you can play the game with your new rediculously powerful (or properly balanced) weapon.
+<span class="up"><br /><br /><a href="#top"><center>
+back to top
+</center></a></span>
+<h2 id="characterSwapping">Changing Your Hero</h1><hr />
+
+<p>Otherwise known as character swapping, this will let you change your hero to be somebody like Theresa, or Whisper, or Thunder or whoever you happen to feel like being.</p>
+<ol><li>Open FE and go to CREATURE>>CREATURE_HERO, then open the creature you want to swap with also. First, copy the id of the model under graphic and paste it over your hero's. Next, copy and paste the model scale over your hero's. Do this for the eye also.</li>
+<br /><br /><li>Go to CCreatureDef of the hero, and delete the facial expressions, or set them to 0. If the creature you swap with has a title, go ahead and put it in your inventory. Do this by going to OBJECT>>HERO_TITLE_(insert title here), and pasting the id into weapon1 or weapon2 on your hero, or spawn it and get it.</li>
+<br /><br /><li>Copy the id for the CEntitySoundDef of the creature and paste it over your hero's.</li>
+<br /><br /><li>If the creature you swap with has a torso texture (found next to the graphic box) then copy and paste that too. Now you are ready for the CAppearanceDef. [See Picture]</li>
+<br /><br /><a href="http://img101.imageshack.us/img101/4206/step1mp4.png"><img src="http://img101.imageshack.us/img101/4206/step1mp4.png" width="600" /></a>
+<br /><br /><li>Go to CREATURE>>CREATURE_HERO>>CAppearanceDef and click export, then save it as HERO. Then do the same thing, except with the creature of your choice. The example I will use is CREATURE_WITCH, and name it WITCH.</li>
+<br /><br /><li>After you have two files, one named HERO, one named WITCH, open two copies of the CAppearanceDef App. Put one in the upper right-hand corner of your screen, one in the bottom right. Then click "open" on one window and choose HERO, then open your names.bin. Remember which window you opened HERO with, then do the same for the other window except open WITCH.</li>
+<br /><br /><li>If you already have an error it's because you either opened the wrong kind of file, or you clicked "cancel". Doing either crashes the program, just make sure you click "quit" if that happens.</li>
+<br /><br /><a href="http://img149.imageshack.us/img149/5051/step2pw4.png"><img src="http://img149.imageshack.us/img149/5051/step2pw4.png" width="800" /></a>
+<br /><br /><li>Start patching your hero's CAppearanceDef. To do this, just open the first entry on the left in the WITCH appearanceDef by double-clicking it. Look where it says "animation id" and copy it. Note the two Names.bin offset names. Next find that same entry on your hero, and if there are multiple of them, open them one at a time until you find one with the same names.bin offsets. Once you find it, paste the animation id from the WITCH into the box you just found. Click apply, then click close. Continue this pattern with every entry from the WITCH. MAKE SURE YOU ARE CLICKING APPLY!</li>
+<br /><br /><a href="http://img444.imageshack.us/img444/5633/step3lm1.png"><img src="http://img444.imageshack.us/img444/5633/step3lm1.png" width="800" /></a>
+<br /><br /><li>Now the tricky part. If you find an animation entry that does not exist that you need there are two things you can do.</li></ol>
+<br /><br /><p><font color="blue">A. </font>Create a new entry by opening any entry and clicking "extract", save it as something, then click "create", then open the one that you just created and click "import" and choose the file you just saved. Later you will have to change your attack style to that of the creature you are using.</p>
+<br /><br /><img src="http://img254.imageshack.us/img254/4271/step4cn2.png" />
+<p><font color="red">B. </font>Preferred way, because it is less bug-prone. Find an already existing animation in the hero that you are willing to compensate for, such as blocking, and just replace that animation. Simple as that.</p>
+<p>When all is said and done, just close the program. It is highly recommended that you create a new CAppearanceDef entry in FE, just in case, but if you don't just import your new CAppearanceDef over the Hero's already existing one.</p>
+<p>You may want to also use my <a href="/forum/index.php?start=0&amp;t=msg&amp;th=3168">no sheaths mod</a> to get rid of sheathing problems.
+<span class="up"><br /><br /><a href="#top"><center>back to top</center></a></span>
+<br /><h1 id="section3">Section 3: Packaging your mod</h1><hr />
+<p>A fable mod package (fmp) is the file saved and loaded from FE, and is used for most mods, but sometimes you shouldn't use one. In this section you will learn how to use fmp's, when to use them, and when not to.
+<p>In most cases, you'll want to use an fmp, but there are rules:
+<p>1. Do not use an fmp for a CShopDef entry, that won't work right.
+<p>2. Do not use an fmp for a texture pack, use a big file.
+<p>&nbsp&nbsp&nbsp<b>Directions for using FMP's:</b>
+<p>Saving: In FE go to File>>Create Fable Mod Package and drag any modified entries into the box that appears.
+<p>Loading: In FE got to File>>Load Fable Mod Package and choose your file.
+<p>&nbsp&nbsp&nbsp<b>Directions for using BIG files:</b>
+<p>To ‘Save changes as BIG’ right click on the name of the archive in the list box in the upper left of the Fable Explorer window and click on ‘Save changes as BIG’. Fable Explorer will then open up a dialog asking you for the name of the new BIG archive. Once you press the ‘Save’ button Fable Explorer will go through all of the MODIFIED entries in that archive and ONLY save them into a new BIG archive. (Note: Any entry that has had its ‘Apply changes’ button pressed will be considered modified, even if no data was actually changed.) This method is not useful for modifying fable itself, however it is ideal for exporting your modifications for distribution. Once this BIG archive has been created if anyone wishes to apply the changes to their exisiting original archive they can use the ‘Merge BIG’ functionality with the created new BIG archive.
+<span class="up"><br /><br /><a href="#top"><center>back to top</center></a></span>
+<h1 id="section4">Section 4: Modeling</h1><hr />
+<h2 id="generalFableModeling">Modeling for Fable in General</h2><p>alright, it seems that more and more people want to model, so here is a full blown, cover-it-all tutorial for those that do not know anything about how to do it for fable.</p>
+<ol><li>Pick your favorite modeling program. I personally prefer Blender, not because it is free, but because I just like the UI a whole lot more. Some people like to use Maya, but that is really, really, expensive, I don't have an exact number, but I think it's somewhere around 8,000 us dollars. Other people I've seen use ac3d, some people use 3ds max, that's a popular one, and is necessarry, but I'll get into that later. You could also use google's SketchUp program, but I don't think you'll get anywhere with that becuase it's a different style of modeling, and I don't really know how to use it. I recommend Blender, 3ds Max 9, or Maya.</li>
+<br /><br /><li>Decide what you want to model, if it's a weapon, then you are in for an easy tutorial. If it's clothing, be prepared for hours of painstaking frustration and beating your computer to death.</li>
+<br /><br /><li>Modeling for fable in general (excluding clothing) involves three main steps:
+<br /><br /><ul><li>Model your object</li><br /><br /><li>Texture your object</li><br /><br /><li>Mix with similar fable model</li></ul></ol>
+<h3 id="weapons4Fable">Weapons in Particular</h3>
+<ol><li>Export a weapon from FE by going into FE, go to the top left corner and double-click Graphics.big, scroll down to near the very bottom until you find the mesh entry of a weapon similar to yours, if you made an double-bladed axe, choose a double-bladed axe. If you made a regular axe, just pick a sword. If you made a double-sided hammer, pick a double-sided hammer, regular hammer then get a sword. Basically, get a sword if it's single-sided, a double-sided if it's double-sided.</li>
+<br /><li>For this part, you need 3ds Max, <a href="http://www.andytather.co.uk/Panda/directxmax_downloads.aspx">Panda Exporter</a> (get the panda exporter version that DOES need the November 2007 Direct SDK to be installed before they will operate!!), and <a href="http://mofo.pns.to/wibs/?cmd=file_download&id=31">Xporter</a>.</li>
+<br /><li>Open 3ds max, and go to File>>Import>> and choose to import X-FILE, and find the mesh you exported from fable. Next, import the weapon you made.</li>
+<br /><li>Go into vertice select mode (over in the right, find the button with the blue dots while in the editing tab), and select all of the vertices. Move, rotate, and scale your weapon so it is in proportion with the fable weapon (however much bigger or smaller you want it compared to that weapon, and make sure the rotation is correct and that it is in the right spot).</li>
+<br /><li>Exit vertice select mode (re-click the button that activated it)<br />
+  </li>
+<li>Go to list view, and select all but one of the sub-meshes of the fable weapon, and delete it (unless it is the only one, if it's the only one skip this step)</li>
+<br /><li>Go to list view, and select the remaining fable mesh, then go into vertice select mode.</li>
+<br /><li>Select all of the vertices, and delete them all.</li>
+<br /><li>Leave vertice select mode and select the mesh of your weapon, then over in the editing column look for a button that says "Attach List" and click it. Select the mesh of the fable weapon, and click attach. If a box appears, then click ok.</li>
+<br /><br /><li>If you already have a texture, then skip to the next part, otherwise...
+<br /><br /><h3 id="texture">Texturing Your Weapon</h3>
+<ul><li>If you used blender, check out this tutorial, or this tutorial.</li>
+<br /><li>If you used 3ds Max, you'll want to get Texporter, and you can use one of these tutorials: click this one or click me instead. The first one is probably better though.  <br />
+</li>
+<li>I'm not the person to ask about Maya or anything else (like AC3D), so google is your friend with these, but my personal favorite modeling/UV mapping program is Blender (I also do animation in it, but this is not an animation tutorial, and FE doesn't currently support new animations).</li></ul>
+<br /><li>Go to File>>Export and choose to export with Panda Direct X, then save it as something.</li>
+<br /><li>Open Graphics.big in FE, and find a weapon mesh entry (near the bottom) to use, and click the materials tab.</li>
+<br /><li>Find the button that says "Load" next to the "Save LOD" button. Click it (duh).</li>
+<br /><li>Find the mesh you exported.</li>
+<br /><li>After clicking ok, without closing the mesh window, go to textures.big.</li>
+<br /><li>Scroll down to the very bottom, and find one of the UI entries. Open one of them. Change the name to TEXTURE_OBJECT_(name of object)_TEXTURE.</li>
+<br /><li>Click on "open new", and load the texture for your weapon, setting the box to DXT3 if it uses transparency. If it doesn't use transparency keep it at DXT1.</li>
+<br /><li>If you used DXT1 then find "alpha" with a little box next to it that has a 1 in it, and change it to 0, but if you used DXT3, then leave it at 1.</li>
+<br /><li>Click "Apply Changes" (do this every time you change an entry before closing the window, otherwise changes will not be saved, this is the only time I will remind you).</li>
+<br /><li>Copy the id up near the title, then close the window.</li>
+<br /><li>Go back to the mesh window, and if you see text in the white box in the materials tab, then click it, otherwise click the top-left corner of the white box (inside the white, don't click the gray), and make sure that a small space becomes highlighted.</li>
+<br /><li>Erase anything from the "texture" box, and paste the id that you copied earlier in there.</li>
+<br /><li>Change max texture layers to 1, and use alpha to (0 if no transparency, 1 if transparency)</li>
+<br /><li>Click apply changes at the bottom, then apply changes at the top.</li>
+<br /><li>Where it says "lod" at a little box that has a 0, and click the arrow and go to 1.</li>
+<br /><li>If text appears in the materials box, then repeat steps 12-15, and 20-25, except go from lod 1-2 if it is there, and continue until the lod does not have a mesh.</li>
+<br /><li>When you get to the lod without a mesh, do not load a mesh there. Instead, just make sure you applied changes and go back to the preview tab.</li>
+<br /><li>Look at all of the lod's, and make sure they look pretty close to how they should. If the textures look weird, you did something wrong in the materials tab. If the mesh looks weird, then you did something wrong in 3ds.</li>
+<br /><li>Make sure that you do not change anything I haven't said to change! This is important, because I will tell you to change them later if neccesary, and if you are reading this you probably don't know what you are doing yet.</li></ol>
+<p>Once you know how to make weapons, you can probably make just about anything else, except unless you can make a collision mesh (you can't yet) then you can walk through it (this doesn't matter for weapons and other things like that because you wouldn't walk through it anyway :p ).
+
+<h3 id="advanceFableModel">Advanced Material Settings</h3>
+<p>In this part, I am only going to tell you what things do, not exactly baby steps here. You should have a good idea about how this works by now.
+<br />
+<br />If you want shiny parts of your weapon, then seperate the shiny parts in 3ds by selecting the shiny vertices and clicking detach in the right column. Exit vertice select, select the new detached mesh, go into scale mode, [MAKE SURE YOU ARE NOT IN ANY OF THE EDIT MODES] and look down at the 3 boxes on the bottom of the screen. Turn the numbers to 1's. Go into move mode, and change the numbers to 0's. Go into rotate mode, change the numbers to 0's.
+<br /><br />You may have noticed that it looks pretty messed up, so now go into vertice select mode and fix it, all in vertice select mode.
+<br /><br />Now you should have two sub-meshes, one of the shiny parts and one of the not-shiny parts.
+<br /><br />After you have it looking right, just export with panda.
+<br /><br />In the mesh entry in FE, on the shiny sub-mesh, put 27 for the specular id, or some other texture to act as one, and make the max texture layers be 5. Supposedly you can use a specualar map and a normal map for the same submesh by changing max texture layers to 7, but that never seems to work for me. I'll explain normal maps here:
+<br /><br />To make a normal map, get the normal map filter for either Gimp or Photoshop, and run your texture through it. In gimp, go to Dialogs>>Channels or something like that, and select the blue channel, then go to colors>>invert. If in photoshop, find the box with the color channels (probably lower-right side of the window), select blue channel, and go to edit>>modify>>invert or something like that. If it looks green now, then you did it right. If it doesn't look somewhat green, then you did it wrong. Save it as a .png, then import into FE as DXT3. This will be your normal map texture, so enter it into the normal map id of your mesh.
+<br /><br />Hopefully that will work for you.
+<br /><br />Making clothing is much more complicated, and will not be covered here, but <a href="/forum/index.php?start=0&amp;t=msg&amp;th=3112">here is a link</a> to a good tutorial
+<br /><br />If there is anything I missed let me know.
+<span class="up"><br /><br /><a href="#top"><center>back to top</center></a></span>
+
+
+<div style="text-align: center;"><img src="http://img521.imageshack.us/img521/3964/morerunespc7.gif" alt="morerunes"><p>© morerunes 2008-2009</div>
+</body>
+</html>
